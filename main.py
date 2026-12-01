@@ -107,6 +107,11 @@ def parse_args() -> argparse.Namespace:
         help="Ne pas conserver les concerts précédents d'une source en cas d'erreur",
     )
     parser.add_argument(
+        "--skip-images",
+        action="store_true",
+        help="Désactive l'enrichissement des photos d'artistes via Deezer",
+    )
+    parser.add_argument(
         "-v",
         "--verbose",
         action="store_true",
@@ -138,6 +143,7 @@ def main() -> int:
         include_past=args.include_past,
         previous_concerts=previous_concerts,
         max_batch_sources=max(1, args.batch_size),
+        enrich_images=not args.skip_images,
     )
 
     export_concerts(concerts, args.output)

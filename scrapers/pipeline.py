@@ -1,15 +1,21 @@
 from __future__ import annotations
 
 import logging
+import re
 from typing import Optional
+from urllib.parse import parse_qs, urljoin, urlparse
+
+from bs4 import BeautifulSoup
 
 from models.concert import Concert, SourceConfig
 from scrapers.fetcher import PoliteFetcher
+from scrapers.image_enricher import enrich_concerts_with_images
 from scrapers.jsonld_extractor import extract_concerts_from_jsonld
 from scrapers.llm_extractor import (
     DEFAULT_GEMINI_MODEL,
     DEFAULT_MAX_BATCH_CHARS,
     DEFAULT_MAX_BATCH_SOURCES,
+    DEFAULT_MAX_SOURCE_CHARS,
     DailyQuotaExceededError,
     PendingLlmItem,
     build_llm_batches,
@@ -22,6 +28,101 @@ from utils.cleaning import deduplicate_and_sort
 logger = logging.getLogger(__name__)
 
 
+def find_next_page_url(
+    html: str,
+    current_url: str,
+    *,
+    page_number: int,
+    visited_urls: set[str],
+) -> Optional[str]:
+    """
+    Détecte le lien vers la page suivante sur les agendas paginés (Drupal ?page=N,
+    WordPress /page/N/, ou balise rel='next') tout en restant sur le même domaine.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    base_host = urlparse(current_url).netloc.lower()
+
+    def _valid_candidate(raw_href: Optional[str]) -> Optional[str]:
+        if not raw_href:
+            return None
+        href = raw_href.strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
+            return None
+        resolved = urljoin(current_url, href)
+        parsed = urlparse(resolved)
+        if parsed.scheme not in {"http", "https"} or parsed.netloc.lower() != base_host:
+            return None
+        lowered = resolved.lower()
+        if "eventdisplay=past" in lowered or "evenementspasses" in lowered:
+            return None
+        if resolved in visited_urls:
+            return None
+        return resolved
+
+    # 1. Balise standard rel="next" (<link> ou <a>)
+    for tag in soup.find_all(["link", "a"], rel=True, href=True):
+        rels = [r.lower() for r in (tag.get("rel") or [])]
+        if "next" in rels:
+            candidate = _valid_candidate(str(tag["href"]))
+            if candidate:
+                return candidate
+
+    # 2. Pagination Drupal (?page=1, ?page=2, ...) — indexé à partir de 0
+    target_drupal_page = str(page_number)
+    # 3. Pagination WordPress (/page/2/, /page/3/, ...) — indexé à partir de 1
+    target_wp_pattern = re.compile(rf"/page/{page_number + 1}/?(?:\?.*)?$", re.IGNORECASE)
+
+    for anchor in soup.find_all("a", href=True):
+        raw_href = str(anchor["href"])
+        candidate = _valid_candidate(raw_href)
+        if not candidate:
+            continue
+
+        parsed = urlparse(candidate)
+        query_params = parse_qs(parsed.query)
+        if query_params.get("page") == [target_drupal_page]:
+            return candidate
+        if target_wp_pattern.search(parsed.path):
+            return candidate
+
+    return None
+
+
+def _fetch_paginated_source(
+    source: SourceConfig,
+    fetcher: PoliteFetcher,
+) -> list[tuple[str, str]]:
+    """Télécharge jusqu'à source.max_pages pages consécutives pour une source."""
+    pages: list[tuple[str, str]] = []
+    visited: set[str] = set()
+    next_url: Optional[str] = source.url
+
+    for page_idx in range(1, source.max_pages + 1):
+        if not next_url or next_url in visited:
+            break
+        if page_idx == 1:
+            logger.info("[%s] Téléchargement de %s ...", source.source, next_url)
+        else:
+            logger.info("[%s] Pagination page %d/%d : %s", source.source, page_idx, source.max_pages, next_url)
+
+        html, final_url = fetcher.fetch(next_url)
+        visited.add(next_url)
+        visited.add(final_url)
+        pages.append((html, final_url))
+
+        if page_idx < source.max_pages:
+            next_url = find_next_page_url(
+                html,
+                final_url,
+                page_number=page_idx,
+                visited_urls=visited,
+            )
+        else:
+            next_url = None
+
+    return pages
+
+
 def scrape_source(
     source: SourceConfig,
     fetcher: PoliteFetcher,
@@ -30,29 +131,40 @@ def scrape_source(
     gemini_model: str = DEFAULT_GEMINI_MODEL,
 ) -> list[Concert]:
     """Scrape une source unique (mode unitaire) : JSON-LD d'abord, Gemini en fallback."""
-    logger.info("[%s] Téléchargement de %s ...", source.source, source.url)
     try:
-        html, final_url = fetcher.fetch(source.url)
+        pages = _fetch_paginated_source(source, fetcher)
     except Exception as exc:
         logger.error("[%s] Échec HTTP sur %s : %s", source.source, source.url, exc)
         return []
 
-    try:
-        jsonld_concerts = extract_concerts_from_jsonld(html, source, final_url)
-        if jsonld_concerts:
-            logger.info("[%s] %d concert(s) extrait(s) via JSON-LD.", source.source, len(jsonld_concerts))
-            return jsonld_concerts
-    except Exception as exc:
-        logger.warning("[%s] Erreur durant l'extraction JSON-LD (%s) — passage au fallback IA.", source.source, exc)
+    jsonld_all: list[Concert] = []
+    for html, final_url in pages:
+        try:
+            jsonld_all.extend(extract_concerts_from_jsonld(html, source, final_url))
+        except Exception as exc:
+            logger.warning("[%s] Erreur durant l'extraction JSON-LD (%s).", source.source, exc)
 
+    if jsonld_all:
+        logger.info("[%s] %d concert(s) extrait(s) via JSON-LD.", source.source, len(jsonld_all))
+        return jsonld_all
+
+    cleaned_chunks = [extract_clean_content(html, final_url) for html, final_url in pages]
+    combined_html_fallback = pages[0][0] if len(pages) == 1 else ""
     try:
-        llm_concerts = extract_concerts_with_gemini(
-            html,
-            source,
-            final_url,
-            api_key=api_key,
-            model=gemini_model,
-        )
+        if len(pages) == 1:
+            llm_concerts = extract_concerts_with_gemini(
+                combined_html_fallback,
+                source,
+                pages[0][1],
+                api_key=api_key,
+                model=gemini_model,
+            )
+        else:
+            combined_text = "\n\n".join(c for c in cleaned_chunks if len(c) >= 50)[:DEFAULT_MAX_SOURCE_CHARS]
+            item = PendingLlmItem(source=source, base_url=pages[0][1], cleaned_text=combined_text)
+            llm_concerts = extract_concerts_batch_with_gemini([item], api_key=api_key, model=gemini_model).get(
+                source.source, []
+            )
         logger.info("[%s] %d concert(s) extrait(s) via Gemini.", source.source, len(llm_concerts))
         return llm_concerts
     except Exception as exc:
@@ -70,12 +182,14 @@ def run_pipeline(
     previous_concerts: Optional[list[Concert]] = None,
     max_batch_chars: int = DEFAULT_MAX_BATCH_CHARS,
     max_batch_sources: int = DEFAULT_MAX_BATCH_SOURCES,
+    enrich_images: bool = True,
 ) -> list[Concert]:
     """
-    Exécute le scraping en 3 phases :
-    1. Téléchargement poli + extraction JSON-LD prioritaire sur toutes les sources.
+    Exécute le scraping en 4 phases :
+    1. Téléchargement poli (avec pagination automatique) + extraction JSON-LD prioritaire.
     2. Extraction Gemini groupée par lots (batching) pour les sources sans JSON-LD.
-    3. Fusion avec le cache précédent pour les sources en échec, puis dédoublonnage et tri.
+    3. Fusion avec le cache précédent pour les sources en échec, uniformisation casse, dédoublonnage et tri.
+    4. Enrichissement des photos d'artistes via l'API publique Deezer (avec cache).
     """
     active_sources = [s for s in sources if s.enabled]
     logger.info("Démarrage du scraping sur %d source(s) active(s).", len(active_sources))
@@ -84,42 +198,53 @@ def run_pipeline(
     failed_sources: set[str] = set()
     pending_llm: list[PendingLlmItem] = []
 
-    # --- Phase 1 : Téléchargement & JSON-LD prioritaire ---
+    # --- Phase 1 : Téléchargement (paginé) & JSON-LD prioritaire ---
     with PoliteFetcher(delay_seconds=delay_seconds) as fetcher:
         for source in active_sources:
-            logger.info("[%s] Téléchargement de %s ...", source.source, source.url)
             try:
-                html, final_url = fetcher.fetch(source.url)
+                pages = _fetch_paginated_source(source, fetcher)
             except Exception as exc:
                 logger.error("[%s] Échec HTTP sur %s : %s", source.source, source.url, exc)
                 failed_sources.add(source.source)
                 continue
 
-            try:
-                jsonld_concerts = extract_concerts_from_jsonld(html, source, final_url)
-                if jsonld_concerts:
-                    logger.info(
-                        "[%s] %d concert(s) extrait(s) via JSON-LD.",
+            jsonld_concerts: list[Concert] = []
+            for html, final_url in pages:
+                try:
+                    jsonld_concerts.extend(extract_concerts_from_jsonld(html, source, final_url))
+                except Exception as exc:
+                    logger.warning(
+                        "[%s] Erreur durant l'extraction JSON-LD (%s) — mise en file d'attente Gemini.",
                         source.source,
-                        len(jsonld_concerts),
+                        exc,
                     )
-                    fresh_by_source[source.source] = jsonld_concerts
-                    continue
-            except Exception as exc:
-                logger.warning(
-                    "[%s] Erreur durant l'extraction JSON-LD (%s) — mise en file d'attente Gemini.",
-                    source.source,
-                    exc,
-                )
 
-            cleaned_text = extract_clean_content(html, final_url)
+            if jsonld_concerts:
+                logger.info(
+                    "[%s] %d concert(s) extrait(s) via JSON-LD (%d page(s)).",
+                    source.source,
+                    len(jsonld_concerts),
+                    len(pages),
+                )
+                fresh_by_source[source.source] = jsonld_concerts
+                continue
+
+            # Nettoie et concatène les pages paginées pour Gemini
+            per_page_limit = max(4_000, DEFAULT_MAX_SOURCE_CHARS // max(1, len(pages)))
+            cleaned_parts: list[str] = []
+            for html, final_url in pages:
+                part = extract_clean_content(html, final_url, max_chars=per_page_limit)
+                if len(part) >= 50:
+                    cleaned_parts.append(part)
+
+            cleaned_text = "\n\n".join(cleaned_parts)[:DEFAULT_MAX_SOURCE_CHARS]
             if len(cleaned_text) < 50:
                 logger.warning("[%s] Contenu trop court (%d chars) — aucun concert extrait.", source.source, len(cleaned_text))
                 fresh_by_source[source.source] = []
                 continue
 
             pending_llm.append(
-                PendingLlmItem(source=source, base_url=final_url, cleaned_text=cleaned_text)
+                PendingLlmItem(source=source, base_url=pages[0][1], cleaned_text=cleaned_text)
             )
 
     # --- Phase 2 : Fallback Gemini groupé par lots ---
@@ -178,7 +303,13 @@ def run_pipeline(
                             failed_sources.add(item.source.source)
                     break
                 except Exception as exc:
-                    logger.error("Échec du lot Gemini %d/%d (%s) : %s", batch_idx, len(batches), ", ".join(batch_names), exc)
+                    logger.error(
+                        "Échec du lot Gemini %d/%d (%s) : %s",
+                        batch_idx,
+                        len(batches),
+                        ", ".join(batch_names),
+                        exc,
+                    )
                     for src_name in batch_names:
                         failed_sources.add(src_name)
 
@@ -206,6 +337,11 @@ def run_pipeline(
                 preserved_count += len(cached)
 
     cleaned = deduplicate_and_sort(all_concerts, include_past=include_past)
+
+    # --- Phase 4 : Enrichissement des photos d'artistes (Deezer public API) ---
+    if enrich_images:
+        cleaned = enrich_concerts_with_images(cleaned, previous_concerts=previous_concerts)
+
     logger.info(
         "Terminé : %d concert(s) collecté(s) (dont %d issu(s) du cache) -> %d concert(s) propres et uniques.",
         len(all_concerts),

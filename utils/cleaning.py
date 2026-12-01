@@ -51,12 +51,174 @@ UNKNOWN_PRICE_MARKERS = {
 }
 
 
+LOWERCASE_PARTICLES = {
+    "de",
+    "du",
+    "des",
+    "la",
+    "le",
+    "les",
+    "et",
+    "ou",
+    "a",
+    "à",
+    "au",
+    "aux",
+    "en",
+    "sur",
+    "sous",
+    "par",
+    "pour",
+    "avec",
+    "sans",
+    "dans",
+    "of",
+    "the",
+    "and",
+    "in",
+    "on",
+    "at",
+    "by",
+    "to",
+    "for",
+    "from",
+    "vs",
+    "vs.",
+    "feat",
+    "feat.",
+    "ft",
+    "ft.",
+}
+
+UPPERCASE_EXCEPTIONS = {
+    "DJ",
+    "MC",
+    "TV",
+    "FM",
+    "UK",
+    "US",
+    "USA",
+    "EP",
+    "LP",
+    "BPM",
+    "UBM",
+    "NTO",
+    "PNL",
+    "SCH",
+    "PLK",
+    "SDM",
+    "MHD",
+    "AC/DC",
+    "II",
+    "III",
+    "IV",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+}
+
+
 def clean_text(value: Optional[str]) -> str:
     """Nettoie les entités HTML et normalise les espaces."""
     if not value:
         return ""
     unescaped = html.unescape(str(value))
     return re.sub(r"\s+", " ", unescaped).strip()
+
+
+def _capitalize_alpha(token: str) -> str:
+    """Met en majuscule la première lettre alphabétique d'un jeton et le reste en minuscules."""
+    lowered = token.lower()
+    for idx, ch in enumerate(lowered):
+        if ch.isalpha():
+            return lowered[:idx] + ch.upper() + lowered[idx + 1 :]
+    return lowered
+
+
+def _format_single_word(word: str, *, force_capitalize: bool) -> str:
+    if not word:
+        return word
+
+    # Ponctuation pure (&, -, :, /, +)
+    if not any(ch.isalpha() for ch in word):
+        return word
+
+    # Initiales avec points (ex: D.C., J.B.)
+    if re.fullmatch(r"(?:[A-Za-zÀ-ÖØ-öø-ÿ]\.){2,}", word):
+        return word.upper()
+
+    # Exceptions connues à conserver en majuscules (DJ, MC, NTO, IV, etc.)
+    stripped_punct = word.strip("()[]{}\"'.,!?")
+    if stripped_punct.upper() in UPPERCASE_EXCEPTIONS:
+        return word.replace(stripped_punct, stripped_punct.upper(), 1)
+
+    # Mots composés avec tiret (ex: Jean-Michel, Saint-Émilion)
+    if "-" in word and len(word) > 1:
+        parts = word.split("-")
+        return "-".join(
+            _format_single_word(part, force_capitalize=(force_capitalize or i > 0))
+            for i, part in enumerate(parts)
+        )
+
+    # Élisions avec apostrophe (ex: L'Arbre, D'Or, L'Impératrice)
+    apo_match = re.match(r"^([A-Za-zÀ-ÖØ-öø-ÿ]{1,2})(['’])(.+)$", word)
+    if apo_match:
+        prefix, apo, rest = apo_match.groups()
+        prefix_fmt = _capitalize_alpha(prefix) if force_capitalize else prefix.lower()
+        rest_fmt = _format_single_word(rest, force_capitalize=True)
+        return f"{prefix_fmt}{apo}{rest_fmt}"
+
+    # Casse mixte intentionnelle (ex: Biga*Ranx, McAnuff) : on préserve la casse interne
+    has_upper = any(ch.isupper() for ch in word)
+    has_lower = any(ch.islower() for ch in word)
+    if has_upper and has_lower:
+        if not force_capitalize and word.lower() in LOWERCASE_PARTICLES:
+            return word.lower()
+        # Assure une majuscule sur la première lettre si le mot commençait par une minuscule
+        for idx, ch in enumerate(word):
+            if ch.isalpha():
+                if ch.islower() and (force_capitalize or idx == 0):
+                    return word[:idx] + ch.upper() + word[idx + 1 :]
+                break
+        return word
+
+    # Particules (de, du, la, le, of, the, and...) en minuscules hors début de segment
+    if not force_capitalize and word.lower() in LOWERCASE_PARTICLES:
+        return word.lower()
+
+    # Ordinaux français (1ère, 2e, 3ème)
+    if re.fullmatch(r"\d+(?:er|ere|ère|e|eme|ème)", word.lower()):
+        return word.lower()
+
+    return _capitalize_alpha(word)
+
+
+def normalize_artist_name(raw: Optional[str]) -> str:
+    """
+    Uniformise la casse d'un nom d'artiste ou d'un plateau multi-artistes :
+    première lettre en majuscule, reste en minuscules, sauf particules, acronymes et initiales (D.C., DJ, IV…).
+    """
+    cleaned = clean_text(raw)
+    if not cleaned:
+        return ""
+
+    acts = re.split(r"\s+\+\s+", cleaned)
+    formatted_acts: list[str] = []
+
+    for act in acts:
+        words = act.split(" ")
+        formatted_words: list[str] = []
+        force_next = True
+        for word in words:
+            if not word:
+                continue
+            formatted = _format_single_word(word, force_capitalize=force_next)
+            formatted_words.append(formatted)
+            force_next = word in {"-", "–", ":", "/", "&"} or word.endswith((":", "(", "["))
+        formatted_acts.append(" ".join(formatted_words))
+
+    return " + ".join(formatted_acts)
 
 
 def _strip_accents(text: str) -> str:
@@ -226,6 +388,8 @@ def _completeness_score(concert: Concert) -> int:
     score = 0
     if concert.price:
         score += 2
+    if concert.image_url:
+        score += 2
     if not concert.date.endswith("T20:00:00"):
         score += 1
     if concert.url and len(concert.url) > 30:
@@ -238,11 +402,18 @@ def deduplicate_and_sort(
     *,
     include_past: bool = False,
 ) -> list[Concert]:
-    """Filtre les concerts passés, dédoublonne par ID et trie chronologiquement."""
+    """Filtre les concerts passés, uniformise la casse, dédoublonne par ID et trie chronologiquement."""
     today_start = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
     by_id: dict[str, Concert] = {}
 
-    for concert in concerts:
+    for raw_concert in concerts:
+        normalized_artist = normalize_artist_name(raw_concert.artist)
+        concert = (
+            raw_concert.model_copy(update={"artist": normalized_artist})
+            if normalized_artist and normalized_artist != raw_concert.artist
+            else raw_concert
+        )
+
         if not include_past:
             try:
                 concert_dt = datetime.fromisoformat(concert.date)
@@ -252,7 +423,16 @@ def deduplicate_and_sort(
                 continue
 
         existing = by_id.get(concert.id)
-        if existing is None or _completeness_score(concert) > _completeness_score(existing):
+        if existing is None:
             by_id[concert.id] = concert
+        else:
+            best = concert if _completeness_score(concert) > _completeness_score(existing) else existing
+            other = existing if best is concert else concert
+            by_id[concert.id] = best.model_copy(
+                update={
+                    "price": best.price or other.price,
+                    "image_url": best.image_url or other.image_url,
+                }
+            )
 
     return sorted(by_id.values(), key=lambda c: (c.date, c.artist.lower()))

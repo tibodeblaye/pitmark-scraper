@@ -21,6 +21,7 @@ from models.concert import (
 from utils.cleaning import (
     clean_text,
     generate_concert_id,
+    normalize_artist_name,
     normalize_date,
     normalize_price,
     normalize_url,
@@ -362,7 +363,7 @@ def extract_concerts_batch_with_gemini(
             continue
 
         source = matched_item.source
-        artist = clean_text(extracted.artist)
+        artist = normalize_artist_name(extracted.artist)
         iso_date = normalize_date(extracted.date)
         if not artist or not iso_date:
             continue

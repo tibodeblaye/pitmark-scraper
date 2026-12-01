@@ -10,6 +10,7 @@ from models.concert import Concert, SourceConfig
 from utils.cleaning import (
     clean_text,
     generate_concert_id,
+    normalize_artist_name,
     normalize_date,
     normalize_price,
     normalize_url,
@@ -257,6 +258,27 @@ def _extract_price_and_offer_url(event: dict[str, Any]) -> tuple[Optional[str], 
     return None, offer_url
 
 
+def _extract_image_url(event: dict[str, Any], base_url: str) -> Optional[str]:
+    raw_img = event.get("image")
+    candidate: Optional[str] = None
+    if isinstance(raw_img, str):
+        candidate = raw_img
+    elif isinstance(raw_img, dict):
+        candidate = raw_img.get("url") or raw_img.get("contentUrl")
+    elif isinstance(raw_img, list):
+        for item in raw_img:
+            if isinstance(item, str) and item.strip():
+                candidate = item
+                break
+            if isinstance(item, dict) and (item.get("url") or item.get("contentUrl")):
+                candidate = item.get("url") or item.get("contentUrl")
+                break
+    if not candidate or not isinstance(candidate, str):
+        return None
+    resolved = normalize_url(candidate, base_url)
+    return resolved if resolved != base_url else None
+
+
 def extract_concerts_from_jsonld(
     html: str,
     source: SourceConfig,
@@ -283,7 +305,7 @@ def extract_concerts_from_jsonld(
 
     concerts: list[Concert] = []
     for event in event_nodes:
-        artist = _extract_artist(event)
+        artist = normalize_artist_name(_extract_artist(event))
         iso_date = normalize_date(event.get("startDate"))
         if not artist or not iso_date:
             continue
@@ -292,6 +314,7 @@ def extract_concerts_from_jsonld(
         price, offer_url = _extract_price_and_offer_url(event)
         raw_url = event.get("url") or offer_url
         url = normalize_url(raw_url if isinstance(raw_url, str) else None, base_url)
+        image_url = _extract_image_url(event, base_url)
 
         if not _is_likely_music_event(event, artist, url):
             logger.debug("[%s] Événement JSON-LD non musical ignoré : %s", source.source, artist)
@@ -308,6 +331,7 @@ def extract_concerts_from_jsonld(
                 price=price,
                 url=url,
                 source=source.source,
+                image_url=image_url,
             )
         )
 

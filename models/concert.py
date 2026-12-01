@@ -16,6 +16,12 @@ class SourceConfig(BaseModel):
         default="venue",
         description="Type de source : salle fixe ('venue'), producteur multi-salles ('promoter') ou festival ('festival')",
     )
+    max_pages: int = Field(
+        default=3,
+        ge=1,
+        le=10,
+        description="Nombre maximum de pages paginées à parcourir pour cette source",
+    )
     enabled: bool = Field(default=True, description="Active ou désactive cette source")
 
 
@@ -30,6 +36,7 @@ class Concert(BaseModel):
     price: Optional[str] = Field(default=None, description="Prix formaté, Gratuit, ou null si inconnu")
     url: str = Field(..., description="Lien vers la fiche concert ou la billetterie")
     source: str = Field(..., description="Nom de la source")
+    image_url: Optional[str] = Field(default=None, description="URL de la photo de l'artiste (null si inconnue)")
 
 
 class ExtractedConcert(BaseModel):

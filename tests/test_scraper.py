@@ -12,10 +12,11 @@ from scrapers.llm_extractor import (
     build_llm_batches,
     extract_clean_content,
 )
-from scrapers.pipeline import run_pipeline
+from scrapers.pipeline import find_next_page_url, run_pipeline
 from utils.cleaning import (
     deduplicate_and_sort,
     generate_concert_id,
+    normalize_artist_name,
     normalize_date,
     normalize_price,
 )
@@ -36,6 +37,37 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertEqual(normalize_date("2026-12-15"), "2026-12-15T20:00:00")
         self.assertEqual(normalize_date("15/12/2026 20h30"), "2026-12-15T20:30:00")
         self.assertEqual(normalize_date("15 décembre 2026 21:00"), "2026-12-15T21:00:00")
+
+    def test_normalize_artist_name(self) -> None:
+        self.assertEqual(normalize_artist_name("JASON MIST"), "Jason Mist")
+        self.assertEqual(normalize_artist_name("DOODSESKADER + YOUSSEF FUTUR"), "Doodseskader + Youssef Futur")
+        self.assertEqual(normalize_artist_name("FONTAINES D.C."), "Fontaines D.C.")
+        self.assertEqual(normalize_artist_name("CŒUR DE PIRATE + SUZANNE BELAUBRE"), "Cœur de Pirate + Suzanne Belaubre")
+        self.assertEqual(normalize_artist_name("L'ARBRE SANS FIN"), "L'Arbre sans Fin")
+        self.assertEqual(normalize_artist_name("RHAPSODY OF FIRE + SERIOUS BLACK"), "Rhapsody of Fire + Serious Black")
+        self.assertEqual(normalize_artist_name("aupinard"), "Aupinard")
+        self.assertEqual(normalize_artist_name("Biga*Ranx"), "Biga*Ranx")
+        self.assertEqual(normalize_artist_name("NTO"), "NTO")
+        self.assertEqual(normalize_artist_name("VINCENT PEIRANI - LIVING BEING IV"), "Vincent Peirani - Living Being IV")
+
+    def test_find_next_page_url_drupal_and_wordpress(self) -> None:
+        drupal_html = '<html><body><a href="?page=1">Suivant</a></body></html>'
+        next_drupal = find_next_page_url(
+            drupal_html,
+            "https://krakatoa.org/agenda",
+            page_number=1,
+            visited_urls={"https://krakatoa.org/agenda"},
+        )
+        self.assertEqual(next_drupal, "https://krakatoa.org/agenda?page=1")
+
+        wp_html = '<html><body><a href="https://bienpublic-bordeaux.com/programme/page/2/">2</a></body></html>'
+        next_wp = find_next_page_url(
+            wp_html,
+            "https://bienpublic-bordeaux.com/programme/",
+            page_number=1,
+            visited_urls={"https://bienpublic-bordeaux.com/programme/"},
+        )
+        self.assertEqual(next_wp, "https://bienpublic-bordeaux.com/programme/page/2/")
 
     def test_normalize_price(self) -> None:
         self.assertEqual(normalize_price(15, "EUR"), "15 €")
@@ -78,7 +110,7 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         """
         extracted = extract_concerts_from_jsonld(html, self.source, self.source.url)
         self.assertEqual(len(extracted), 1)
-        self.assertEqual(extracted[0].artist, "JASON MIST")
+        self.assertEqual(extracted[0].artist, "Jason Mist")
         self.assertEqual(extracted[0].price, "5 €")
 
     def test_jsonld_extraction_and_deduplication(self) -> None:
@@ -138,7 +170,7 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertEqual(cleaned[1].date, f"{future_a}T20:30:00")
         self.assertEqual(cleaned[1].url, "https://krakatoa.org/agenda/ibeyi")
 
-        expected_keys = {"id", "artist", "date", "venue", "city", "price", "url", "source"}
+        expected_keys = {"id", "artist", "date", "venue", "city", "price", "url", "source", "image_url"}
         for concert in cleaned:
             self.assertEqual(set(concert.model_dump().keys()), expected_keys)
             self.assertEqual(
@@ -270,6 +302,7 @@ class TestBatchingAndCachePreservation(unittest.TestCase):
                 delay_seconds=0.0,
                 previous_concerts=previous,
                 max_batch_sources=1,  # Force 2 lots pour vérifier l'arrêt immédiat au 1er 429
+                enrich_images=False,
             )
 
         # Le 2e lot Gemini ne doit JAMAIS être appelé après un DailyQuotaExceededError
