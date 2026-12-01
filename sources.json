@@ -642,5 +642,50 @@
     "type": "venue",
     "max_pages": 1,
     "enabled": true
+  },
+  {
+    "source": "la-sirene",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "url": "https://la-sirene.fr/agenda/",
+    "type": "venue",
+    "max_pages": 3,
+    "enabled": true
+  },
+  {
+    "source": "crossroad-angoulins",
+    "venue": "Crossroad",
+    "city": "Angoulins",
+    "url": "https://www.crossroad-larochelle.com/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-33-tours",
+    "venue": "Le 33 Tours",
+    "city": "Saintes",
+    "url": "https://www.le33tours.fr/programmation",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-nef-angouleme",
+    "venue": "La Nef",
+    "city": "Angoulême",
+    "url": "https://www.lanef-musiques.com/agenda/",
+    "type": "venue",
+    "max_pages": 3,
+    "enabled": true
+  },
+  {
+    "source": "les-abattoirs-cognac",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "url": "https://lesabattoirs-cognac.fr/agenda/",
+    "type": "venue",
+    "max_pages": 3,
+    "enabled": true
   }
 ]

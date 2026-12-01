@@ -1,449 +1,5 @@
 [
   {
-    "id": "b984abef962c7777",
-    "artist": "Bob Sinclar",
-    "date": "2026-12-01T19:00:00",
-    "venue": "Les Étoiles",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.etoiles.paris/evenement/strandz-2-dup-dup-dup-dup-dup/",
-    "source": "les-etoiles",
-    "genre": "Électro",
-    "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/11/Capture-decran-2026-11-25-a-173952.webp"
-  },
-  {
-    "id": "4460d85cac86e18b",
-    "artist": "Papa Roach",
-    "date": "2026-12-01T19:00:00",
-    "venue": "Adidas Arena",
-    "city": "Paris",
-    "price": "À partir de 66.8 €",
-    "url": "https://www.adidasarena.com/programmation/papa-roach--1372",
-    "source": "adidas-arena",
-    "genre": "Rock",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/0552943ebc46bc507c72bcc2135b68b8/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "35274d1673311020",
-    "artist": "Plèvre et Pénitence Onirique",
-    "date": "2026-12-01T19:30:00",
-    "venue": "Péniche Antipode",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.penicheantipode.fr/jouer-sur-la-peniche-antipode.html",
-    "source": "peniche-antipode",
-    "genre": "Metal",
-    "image_url": null
-  },
-  {
-    "id": "cf4f001e3128aa80",
-    "artist": "Solann",
-    "date": "2026-12-01T19:30:00",
-    "venue": "La Maroquinerie",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.lamaroquinerie.fr/fr/agenda/view/2420/solann-complet/?of=0",
-    "source": "la-maroquinerie",
-    "genre": "Chanson",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/5ff0aa971a15bb8993aecaeea0d7d59e/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "e102d958bdfb82c4",
-    "artist": "Amadeus",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/amadeus",
-    "source": "cabaret-sauvage",
-    "genre": null,
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b09a5e376b54f2f4a044f9c_SITE.webp"
-  },
-  {
-    "id": "34f6d3414a43dc8e",
-    "artist": "Amour Cosmique",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/amour-cosmique-hors-serie----5e-element",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6aaa8b1887195864e8eae58c_SITE.webp"
-  },
-  {
-    "id": "e480986abc275387",
-    "artist": "Boots Barn Dance",
-    "date": "2026-12-01T20:00:00",
-    "venue": "La Bellevilloise",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.labellevilloise.com/evenement/boots-barn-dance-2/",
-    "source": "la-bellevilloise",
-    "genre": "Folk / Monde",
-    "image_url": "https://www.labellevilloise.com/uploads/2026/11/boots-la-bellevilloise-3-4-1.png"
-  },
-  {
-    "id": "f4158ee361009904",
-    "artist": "Boy George, Culture Club et Shaggy",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Accor Arena",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/boy-george-culture-club-et-shaggy-3305369.html",
-    "source": "accor-arena",
-    "genre": "Pop",
-    "image_url": "https://files.offi.fr/programmation/3305369/images/1000/6014d4d84c578c65acaea0006b77ad5b.png"
-  },
-  {
-    "id": "a6c5a3477e835d02",
-    "artist": "Cabaret Perché",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/cabaret-perche-la-cour-des-miracles",
-    "source": "cabaret-sauvage",
-    "genre": "Chanson",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6a6c7bcc8fb7ea153542b332_site.webp"
-  },
-  {
-    "id": "c1decb66e11f2fdc",
-    "artist": "Carbonne",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/carbonne",
-    "source": "cabaret-sauvage",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b0ea683c79abe4b66d16b9f_SITE.webp"
-  },
-  {
-    "id": "f03a11b5b7c7acaa",
-    "artist": "Chamber Orchestra of Europe et Yannick Nézet-Séguin",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Philharmonie de Paris",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.offi.fr/concerts/grande-salle-6005/chamber-orchestra-of-europe-et-yannick-nezet-seguin-3225898.html",
-    "source": "philharmonie-1",
-    "genre": null,
-    "image_url": null
-  },
-  {
-    "id": "24067680de3f0827",
-    "artist": "Chinese Man Records",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/chinese-man-records-presente-independent",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6ae8c35a86a795b5a4efa7b6_SITE.webp"
-  },
-  {
-    "id": "c15d74cea02d330f",
-    "artist": "Chérifa l'Insoumise",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/cherifa-linsoumise",
-    "source": "cabaret-sauvage",
-    "genre": "Folk / Monde",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6ada1f04d50176b9e473565d_SITE.webp"
-  },
-  {
-    "id": "7fff355837265ae6",
-    "artist": "Grèn Sémé",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Petit Bain",
-    "city": "Paris",
-    "price": null,
-    "url": "https://petitbain.org/evenement/gren-seme/",
-    "source": "petit-bain",
-    "genre": "Folk / Monde",
-    "image_url": "https://petitbain.org/wp-content/uploads/2026/07/visuel-gs-petitbainv2-carre.jpg"
-  },
-  {
-    "id": "6cb1f1bead6290fd",
-    "artist": "Haunt Me + Alix Fernz + Tout Debord",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/haunt-me-alix-fernz-tout-debord-1st-dec-supersonic-paris-tickets/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/d0345560700002487e995985a8013f55/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "e79ade9f9938f7d4",
-    "artist": "Hommage François Castiello",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/hommage-francois-castiello",
-    "source": "cabaret-sauvage",
-    "genre": "Chanson",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6ac8c16355f3eeb4d158cfbf_SITE.webp"
-  },
-  {
-    "id": "df2cea243828988f",
-    "artist": "Horace Andy",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/horace-andy",
-    "source": "cabaret-sauvage",
-    "genre": "Reggae / Dub",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6a511df76b9dd53abc28072c_SITE.webp"
-  },
-  {
-    "id": "5c01f7adf3ee3772",
-    "artist": "Jeunes Talents de la Promotion Bartók",
-    "date": "2026-12-01T20:00:00",
-    "venue": "La Seine Musicale",
-    "city": "Boulogne-Billancourt",
-    "price": "Gratuit",
-    "url": "https://www.laseinemusicale.com/spectacles-concerts/academie-musicale-philippe-jaroussky-jeunes-talents-promotion-bartok/",
-    "source": "seine-musicale",
-    "genre": "Jazz / Soul",
-    "image_url": null
-  },
-  {
-    "id": "8584c686e8628e5f",
-    "artist": "Joyride! Trio",
-    "date": "2026-12-01T20:00:00",
-    "venue": "PopUp!",
-    "city": "Paris",
-    "price": null,
-    "url": "https://link.dice.fm/Z1af1f5bdbed",
-    "source": "popup-paris",
-    "genre": "Jazz / Soul",
-    "image_url": "https://dice-media.imgix.net/attachments/2026-11-10/c24af94b-01f8-4de7-b1c6-55b8f047b8cf.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
-  },
-  {
-    "id": "87051a0485310b02",
-    "artist": "La Meute",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/la-meute-10-ans----part-3-closing",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6a70b2082ed05930b4d1a213_site.webp"
-  },
-  {
-    "id": "b9e816f0174a0a5c",
-    "artist": "La Terrasse Latino",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/la-terrasse-latino-viva-chile-2",
-    "source": "cabaret-sauvage",
-    "genre": "Folk / Monde",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6aad12e18000fb12352015ad_site%20web%20I%20complet.webp"
-  },
-  {
-    "id": "c17138fb8042930a",
-    "artist": "Minitel - Tribute Téléphone",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Rock School Barbey",
-    "city": "Bordeaux",
-    "price": null,
-    "url": "https://www.rockschool-barbey.com/agenda/1249/minitel",
-    "source": "rock-school-barbey",
-    "genre": "Rock",
-    "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/144bbc6b4b5f3bc2a0ff4f7e432bbd25c2e16290.jpg"
-  },
-  {
-    "id": "fbceec533f81e385",
-    "artist": "Morgan Héritage",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/morgan-heritage-93lg1",
-    "source": "cabaret-sauvage",
-    "genre": "Reggae / Dub",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b0efdf5b7626d9c33aa4e67_SITE.webp"
-  },
-  {
-    "id": "2c22e99f21ec183f",
-    "artist": "NeS",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Casino de Paris",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.casinodeparis.fr/fr/Nes-En-Concert-Du-1-Au-2-Decembre-2026-Billetterie-Paris",
-    "source": "casino-de-paris",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/bdfa1f3db30bce2460801a75f44cb5b3/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "67201212a631cff7",
-    "artist": "Nohz + Turquoise + Absolu + Electric Doom Synthesis",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Le Chinois",
-    "city": "Montreuil",
-    "price": "12 €",
-    "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
-    "source": "le-chinois",
-    "genre": "Rock",
-    "image_url": null
-  },
-  {
-    "id": "adc1146c9891e7ee",
-    "artist": "Nuit Incolore",
-    "date": "2026-12-01T20:00:00",
-    "venue": "La Cigale",
-    "city": "Paris",
-    "price": null,
-    "url": "https://lacigale.fr/evenements/nuit-incolore/",
-    "source": "la-cigale",
-    "genre": "Pop",
-    "image_url": "https://lacigale.fr/wp-content/uploads/2026/04/650x650.png"
-  },
-  {
-    "id": "6e670c7edcff85d1",
-    "artist": "O.b.f Sound System",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/dubquake-paris--o-b-f-sound-system",
-    "source": "cabaret-sauvage",
-    "genre": "Reggae / Dub",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b0da5b13fb89805b4f22578_SITE.webp"
-  },
-  {
-    "id": "eb93a4772cb8ee51",
-    "artist": "Ondes X Malya X Bonjourseb",
-    "date": "2026-12-01T20:00:00",
-    "venue": "La Dame de Canton",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.billetweb.fr/ondes-x-x-malya-x-bonjoursebas-dj-set",
-    "source": "dame-de-canton",
-    "genre": "Électro",
-    "image_url": "https://www.billetweb.fr/files/page/thumb/ondes-x-x-malya-x-bonjoursebas-dj-set.png?v=1793983876"
-  },
-  {
-    "id": "31d5f8721df49794",
-    "artist": "Petit Fally",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/petit-fally",
-    "source": "cabaret-sauvage",
-    "genre": "Folk / Monde",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6ae3283214732c4c85e309f3_SITE.webp"
-  },
-  {
-    "id": "5095292f03e04f14",
-    "artist": "Sauvage W/ Offshore",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/sauvage-w-offshore",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6a996530738f1dd648249a70_SITE.webp"
-  },
-  {
-    "id": "ae421bef9769671f",
-    "artist": "Taous Arhab & Amine Amirouche & Karima Kemmache",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/taous-arhab---amine-amirouche--karima-kemmache",
-    "source": "cabaret-sauvage",
-    "genre": "Folk / Monde",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b05b779dadc018f4f696ca9_SITE.webp"
-  },
-  {
-    "id": "9f827c4558f5f5f5",
-    "artist": "The Scratch",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Le Hasard Ludique",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.offi.fr/concerts/le-hasard-ludique-6987/the-scratch-3389545.html",
-    "source": "hasard-ludique",
-    "genre": "Metal",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/87ecc8e37d657856770501a093186369/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "7652b617941be9ed",
-    "artist": "Tiffany Day",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Le Trabendo",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.letrabendo.net/programmation/tiffany-day/",
-    "source": "le-trabendo",
-    "genre": "Pop",
-    "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/07/Image-site-Trabendo-1.png"
-  },
-  {
-    "id": "d07257e956569dcd",
-    "artist": "Wild Wild",
-    "date": "2026-12-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/wild-wild",
-    "source": "cabaret-sauvage",
-    "genre": "Rock",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6afaf3a1b4419ac68a3a7e96_SITE.webp"
-  },
-  {
-    "id": "64dfe9e3517ae252",
-    "artist": "Zélie",
-    "date": "2026-12-01T20:00:00",
-    "venue": "L'Olympia",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.offi.fr/concerts/lolympia-2874/zelie-3099281.html",
-    "source": "olympia",
-    "genre": "Pop",
-    "image_url": "https://files.offi.fr/programmation/3099281/images/1000/cf7ed29429651a2e50adffcfd46e9ccf.jpg"
-  },
-  {
-    "id": "8c966d84a599b3f9",
-    "artist": "Chicago Blues Festival",
-    "date": "2026-12-01T20:30:00",
-    "venue": "New Morning",
-    "city": "Paris",
-    "price": "Gratuit",
-    "url": "https://www.newmorning.com/20261201-7806-chicago-blues-festival.html",
-    "source": "new-morning",
-    "genre": "Jazz / Soul",
-    "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8514.jpg"
-  },
-  {
-    "id": "3cdc231471a57250",
-    "artist": "Open Mic du Pulp",
-    "date": "2026-12-01T21:00:00",
-    "venue": "Pulp Club",
-    "city": "Bordeaux",
-    "price": null,
-    "url": "https://www.pulpquartierlibrebordeaux.com/details-prog+14+saison+3-298",
-    "source": "pulp",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://www.pulpquartierlibrebordeaux.com/public/img/medium/P14DEC26lightjpg_6b0577d9753e3.jpg"
-  },
-  {
     "id": "0950e4536d110099",
     "artist": "Estl",
     "date": "2026-12-02T19:30:00",
@@ -478,6 +34,18 @@
     "source": "la-maroquinerie",
     "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ffc85c656be57d244e9c7ee2ba38684b/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "5e7ed158d1d2f145",
+    "artist": "The Cinelli Brothers",
+    "date": "2026-12-02T19:30:00",
+    "venue": "Crossroad",
+    "city": "Angoulins",
+    "price": "TA 20 € – PVI 25 €* – SP 30 €",
+    "url": "https://www.crossroad-larochelle.com/agenda/?event=931",
+    "source": "crossroad-angoulins",
+    "genre": "Jazz / Soul",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/33fe8a4214286476df34d07d4d4a0b22/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "10ff3920a4d6f8eb",
@@ -924,6 +492,18 @@
     "image_url": "https://linconnue.fr/wp-content/uploads/2026/07/Damage-Cover-1024x1024.png"
   },
   {
+    "id": "6d19f0291ab1a99f",
+    "artist": "Kadavar + Scott Hepple & The Sun Band + Voodoo Queen",
+    "date": "2026-12-03T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/kadavar/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5263-carre-908.jpg"
+  },
+  {
     "id": "14c18ff2daa4ba06",
     "artist": "Keren Ann",
     "date": "2026-12-03T20:00:00",
@@ -1006,6 +586,18 @@
     "source": "philharmonie-1",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "2b133a722ec13b0c",
+    "artist": "Pony Pony Run Run",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/pony-pony-run-run/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Électro",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/06/pprr-marble-scaled.jpeg"
   },
   {
     "id": "89d29e4ac2169ce1",
@@ -1258,6 +850,18 @@
     "source": "supersonic-records",
     "genre": "Rock",
     "image_url": "https://files.offi.fr/festival/9391/images/1000/d92cfccb75b292b48679196e22a9da7e.jpg"
+  },
+  {
+    "id": "d4a4e004b6456f95",
+    "artist": "Rage Against the Peppers + Clignement 182",
+    "date": "2026-12-04T19:30:00",
+    "venue": "Crossroad",
+    "city": "Angoulins",
+    "price": "TA 15 € – PVI 18 €* – SP 25 €",
+    "url": "https://www.crossroad-larochelle.com/agenda/?event=934",
+    "source": "crossroad-angoulins",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "e5e8781b24c7557c",
@@ -2184,6 +1788,18 @@
     "image_url": null
   },
   {
+    "id": "43d0683c44d9fa4b",
+    "artist": "Magma",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/magma/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Rock",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/05/symboldemagmasvg.png"
+  },
+  {
     "id": "f4fabb64e43bda16",
     "artist": "Mantra Machine + High Mountain + Môt",
     "date": "2026-12-05T20:00:00",
@@ -2350,6 +1966,18 @@
     "source": "krakatoa",
     "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/494-field_illustration_id-1779378154.jpg?h=9439726c&itok=c1BnwMWN"
+  },
+  {
+    "id": "8c1807aad2a613e4",
+    "artist": "The Inspector Cluzo + Grimskunk",
+    "date": "2026-12-05T21:00:00",
+    "venue": "La Nef",
+    "city": "Angoulême",
+    "price": null,
+    "url": "https://www.lanef-musiques.com/concert/theinspectorcluzo/",
+    "source": "la-nef-angouleme",
+    "genre": "Rock",
+    "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/04/TIC_PRESS_2_PHOTO_cCyrilleVidal-scaled.jpg"
   },
   {
     "id": "cfbe7e3434fd4d72",
@@ -2640,6 +2268,18 @@
     "image_url": "https://scontent-cdg4-3.cdninstagram.com/v/t51.82787-19/558359975_18120081133505651_4853608431507153234_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GKflRyFzjEMnHmBAAFIh0yYne1tDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=2hIQUN0r4NUQ7kNvwF6l6LW&_nc_oc=AdpSKFWO9FzDXdmt14dqWJyP1j9LxWCFrkMzHHbU7oi1v5KadTm_xGO6jUmYF5_HwexROU_5PO42fJIulbs86dMq&_nc_zt=24&_nc_ht=scontent-cdg4-3.cdninstagram.com&_nc_gid=9sPUOWY1MFs3YxlPd3s2DQ&_nc_ss=7b70f&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVzhVQzZDLntVOd9c8-udqBwxj_LDFtC5hdObCw58WAVQ&oe=6B1510D7"
   },
   {
+    "id": "00cf930dda2a2c34",
+    "artist": "Grant Haua",
+    "date": "2026-12-07T19:30:00",
+    "venue": "Crossroad",
+    "city": "Angoulins",
+    "price": "TA 12 € – PVI 15 €* – SP 20 €",
+    "url": "https://www.crossroad-larochelle.com/agenda/?event=1330",
+    "source": "crossroad-angoulins",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/6013f557dcf91c42c146942ee190126b/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "efc28bf328154c2d",
     "artist": "Oathbreaker",
     "date": "2026-12-07T19:30:00",
@@ -2926,6 +2566,18 @@
     "source": "mac-3",
     "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
+  },
+  {
+    "id": "5241c28e6ad965a3",
+    "artist": "Michael Schack",
+    "date": "2026-12-09T19:00:00",
+    "venue": "Crossroad",
+    "city": "Angoulins",
+    "price": "Gratuit",
+    "url": "https://www.crossroad-larochelle.com/agenda/?event=1358",
+    "source": "crossroad-angoulins",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/40c23d0140f5f751f9d9796ea05b3d99/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "3b0284ef0bc3056d",
@@ -3372,6 +3024,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/Foudres26_Affiche_Line_Up_16_9_VF_b05aaf766f.jpg"
   },
   {
+    "id": "7db864c1e516cd75",
+    "artist": "Mica Millar",
+    "date": "2026-12-10T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/mica-millar/",
+    "source": "la-sirene",
+    "genre": "Jazz / Soul",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5195-carre-894.jpg"
+  },
+  {
     "id": "624050d4d24f9b83",
     "artist": "Orelsan",
     "date": "2026-12-10T20:00:00",
@@ -3646,6 +3310,18 @@
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/69b8586653ba5ca0cfbcdd0873dd2064/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "a8b12703d88f0f9c",
+    "artist": "Girls in Hawaii + Chaton Laveur + The Big Idea",
+    "date": "2026-12-11T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/girls-in-hawaii/",
+    "source": "la-sirene",
+    "genre": "Pop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/4999-carre-851.jpg"
   },
   {
     "id": "06a016dec88cbd52",
@@ -4476,6 +4152,18 @@
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/files/dates/texier--felix-seiler.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261201%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261201T174906Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=4126836f1d8c1b7e61de45c74f0e51f8f074ac5ae5b67f198bf284883ebd1121"
   },
   {
+    "id": "9e5ba1efa200490b",
+    "artist": "Hostile Takeover + Jehnny Beth (DJ Set) + Baby Berserk + Cooper T. + Pussy Miel",
+    "date": "2026-12-12T20:30:00",
+    "venue": "La Nef",
+    "city": "Angoulême",
+    "price": null,
+    "url": "https://www.lanef-musiques.com/concert/hostiletakeover_jehnnybethbaby-berserkcooper-t-pussy-miel/",
+    "source": "la-nef-angouleme",
+    "genre": "Rock",
+    "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/11/CARRE-HOSTILE-TAKEOVER.jpg"
+  },
+  {
     "id": "8934109863cca2e4",
     "artist": "Obidaya + The Strugglers",
     "date": "2026-12-12T20:30:00",
@@ -5304,6 +4992,18 @@
     "image_url": null
   },
   {
+    "id": "6190ec683c76e955",
+    "artist": "Jam Session",
+    "date": "2026-12-17T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/jam-session-dec-26/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Rock",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2023/07/electric-guitar-ga08bea327-1920-1024x678-1.jpg"
+  },
+  {
     "id": "be3c6d5c550d16d3",
     "artist": "La Ch!ck: Grinch Rave",
     "date": "2026-12-17T20:00:00",
@@ -5506,6 +5206,18 @@
     "source": "point-ephemere",
     "genre": "Folk / Monde",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/d00628445b6fddbb5225fd7043c300ae/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "fa3dafb7b9578de2",
+    "artist": "Eiffel",
+    "date": "2026-12-18T19:30:00",
+    "venue": "Crossroad",
+    "city": "Angoulins",
+    "price": "TA 22 € – PVI 25 €* – SP 30 €",
+    "url": "https://www.crossroad-larochelle.com/agenda/?event=939",
+    "source": "crossroad-angoulins",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/62cdcf54243ff68e1bd347475a3c8020/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "81da54646678777f",
@@ -5952,6 +5664,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4f369d6327471fc3887142c7e4510ed1/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "9a2dfa6eb29f09af",
+    "artist": "Ami.e-Ami.e Santa Club Bonne Nuit + Nord//noir + Droges + Maicee + No Sex Last Night + M4r4",
+    "date": "2026-12-19T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/santa-club/",
+    "source": "la-sirene",
+    "genre": "Électro",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5397-carre-939.jpg"
+  },
+  {
     "id": "8be9ea98fc07a06f",
     "artist": "As It Was",
     "date": "2026-12-19T20:00:00",
@@ -6094,6 +5818,18 @@
     "source": "accor-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3225756/images/1000/913447b13274d8caa2240130696ff489.jpg"
+  },
+  {
+    "id": "cf6bad12d4d5d1f9",
+    "artist": "Pyra Neva - Collectif Pechno",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/pyra-neva-ii/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Électro",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/10/1000014139.png"
   },
   {
     "id": "3812e39931e990e2",
@@ -6972,6 +6708,18 @@
     "image_url": "https://www.billetweb.fr/files/page/thumb/noks-x-blonk.png?v=1795205380"
   },
   {
+    "id": "ad22fb1e71606edf",
+    "artist": "NTO",
+    "date": "2027-01-08T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/nto-2/",
+    "source": "la-sirene",
+    "genre": "Électro",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5451-carre-950.jpg"
+  },
+  {
     "id": "5bdf444ec817c7e0",
     "artist": "Once Upon a Time Bowie",
     "date": "2027-01-08T20:00:00",
@@ -7246,6 +6994,18 @@
     "source": "elysee-montmartre",
     "genre": null,
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/julie-pujols-experience-elysee-montmartre.jpg"
+  },
+  {
+    "id": "4b3e6f1bb926c09c",
+    "artist": "Miossec",
+    "date": "2027-01-10T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/miossec/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5203-carre-896.jpg"
   },
   {
     "id": "64a94243944d2287",
@@ -7570,6 +7330,18 @@
     "source": "philharmonie-1",
     "genre": null,
     "image_url": "https://files.offi.fr/lieu/7027/images/1000/1bff5b3a3e7875114ad3b4c1c49fb5f6.jpg"
+  },
+  {
+    "id": "0ff6578f328cb349",
+    "artist": "Cotonete",
+    "date": "2027-01-15T20:00:00",
+    "venue": "La Coupe d’Or",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/cotonete/",
+    "source": "la-sirene",
+    "genre": "Jazz / Soul",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5229-carre-900.jpg"
   },
   {
     "id": "0dc555dda8f78f87",
@@ -7918,6 +7690,18 @@
     "source": "new-morning",
     "genre": "Jazz / Soul",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8766.jpg"
+  },
+  {
+    "id": "3f67a216b56b0314",
+    "artist": "Ever Floyd",
+    "date": "2027-01-16T21:00:00",
+    "venue": "Le 33 Tours",
+    "city": "Saintes",
+    "price": null,
+    "url": "https://www.helloasso.com/associations/nutbush/evenements/ever-floyd-en-concert-le-33-tours-saintes-13-02-2027-a-21h00-2",
+    "source": "le-33-tours",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "fc2274521d3a2ac3",
@@ -8940,6 +8724,18 @@
     "image_url": "https://files.offi.fr/programmation/3254646/images/1000/1235a7d9100e2a762089c15e15d7f594.jpg"
   },
   {
+    "id": "10d123a6a0713bfd",
+    "artist": "Miossec",
+    "date": "2027-01-27T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/miossec/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Chanson",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/06/prio2-credit-lara-herbina-scaled.jpeg"
+  },
+  {
     "id": "ac0ec45c6a131e0f",
     "artist": "Quentin Sauvé + Lola Sauvageot + Vanessee Vulcane",
     "date": "2027-01-27T20:00:00",
@@ -9888,6 +9684,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f59bd38e2114fd2daf5961a4e1077f78/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "403da9a73fd3ce7f",
+    "artist": "Dominique a",
+    "date": "2027-02-05T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/dominique-a-2/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5211-carre-897.jpg"
+  },
+  {
     "id": "c55f06d9e630ff1f",
     "artist": "Kyo",
     "date": "2027-02-05T20:00:00",
@@ -9982,6 +9790,18 @@
     "source": "krakatoa",
     "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/490-field_illustration_id-1789639958.jpg?h=5bb89fe2&itok=uIvTmLSh"
+  },
+  {
+    "id": "2fabecfc56db6dfa",
+    "artist": "Burning Heads + Not Scientists",
+    "date": "2027-02-05T21:00:00",
+    "venue": "La Nef",
+    "city": "Angoulême",
+    "price": null,
+    "url": "https://www.lanef-musiques.com/concert/burningheads-notscientists/",
+    "source": "la-nef-angouleme",
+    "genre": "Rock",
+    "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/07/burning_heads_2c-Terceltphoto-621x776.jpg"
   },
   {
     "id": "e5efe377c93b73ae",
@@ -10186,6 +10006,18 @@
     "source": "la-marbrerie",
     "genre": "Rock",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/A4-DISORDER-FESTIVAL-Full-Lineup-scaled.jpg"
+  },
+  {
+    "id": "3f08d6e4777bc120",
+    "artist": "Feldup & The Showerheads + Fyrs",
+    "date": "2027-02-07T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/feldup/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5460-carre-951.jpg"
   },
   {
     "id": "a866109dc14a7131",
@@ -10786,6 +10618,18 @@
     "source": "grand-rex",
     "genre": "Folk / Monde",
     "image_url": "http://www.legrandrex.com/images/evenements/316x4001.jpg"
+  },
+  {
+    "id": "64a26b0310b76c1e",
+    "artist": "And Also the Trees Catherine Graindorge",
+    "date": "2027-02-13T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/and-also-the-trees/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Rock",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/06/aatt-2025-01a-scaled.jpg"
   },
   {
     "id": "aa922abf1f3c1cc8",
@@ -12672,6 +12516,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/07/260202_dg-press_05_1089_2-copy-1-e1784798480841.jpg"
   },
   {
+    "id": "f294d718910a8873",
+    "artist": "Dynamite Shakers",
+    "date": "2027-03-04T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/dynamite-shakers/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Rock",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/10/713043640-18173860348418802-3395307596504068765-n.jpg"
+  },
+  {
     "id": "975f00d03b8b22cb",
     "artist": "Jungle by Night",
     "date": "2027-03-04T20:00:00",
@@ -12982,6 +12838,18 @@
     "source": "new-morning",
     "genre": null,
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8511.jpg"
+  },
+  {
+    "id": "34e77aaedf716477",
+    "artist": "Jahneration + Fnx",
+    "date": "2027-03-06T21:00:00",
+    "venue": "La Nef",
+    "city": "Angoulême",
+    "price": null,
+    "url": "https://www.lanef-musiques.com/concert/jahneration/",
+    "source": "la-nef-angouleme",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/07/Jahneration2027-Credit_ClaraJanoyer-517x776.png"
   },
   {
     "id": "c3846e60c5f16617",
@@ -13462,6 +13330,18 @@
     "source": "alhambra-paris",
     "genre": "Chanson",
     "image_url": "https://www.alhambra-paris.com/files/125/2610071135230.png"
+  },
+  {
+    "id": "94a3859d1782430c",
+    "artist": "Hippocampe Fou Felhur X Andro",
+    "date": "2027-03-11T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/hippocampe-fou-felhur-x-andro/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/07/rs-1080x1350-1.jpg"
   },
   {
     "id": "031ad76638bf260f",
@@ -14460,6 +14340,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/517-field_illustration_id-1789377400.jpg?h=59edfdc0&itok=gVseJ-9T"
   },
   {
+    "id": "5b00e2bde64cc7a2",
+    "artist": "Johnny Jane",
+    "date": "2027-03-19T21:00:00",
+    "venue": "La Nef",
+    "city": "Angoulême",
+    "price": null,
+    "url": "https://www.lanef-musiques.com/concert/johnny_jane/",
+    "source": "la-nef-angouleme",
+    "genre": "Pop",
+    "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/05/@Tipa-scaled.jpg"
+  },
+  {
     "id": "d0535cbd292091f2",
     "artist": "Secrets d’Instrument : Les Trompettes d’Aïda",
     "date": "2027-03-20T15:30:00",
@@ -14950,6 +14842,18 @@
     "source": "accor-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3265715/images/1000/facdaaad32a87d1999a0f09bf0aacf13.jpg"
+  },
+  {
+    "id": "92f768bc2cc4c689",
+    "artist": "Ladaniva",
+    "date": "2027-03-25T20:00:00",
+    "venue": "La Nef",
+    "city": "Angoulême",
+    "price": null,
+    "url": "https://www.lanef-musiques.com/concert/ladaniva/",
+    "source": "la-nef-angouleme",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/04/lada-photo.png"
   },
   {
     "id": "cbc0c0326fbc4268",
@@ -15982,6 +15886,18 @@
     "source": "krakatoa",
     "genre": "Jazz / Soul",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-12/4-c-pedro-summer-3-web.jpg?h=a469e014&itok=PwXtJO8_"
+  },
+  {
+    "id": "2eebda214b254a32",
+    "artist": "Edouard Bielle",
+    "date": "2027-04-08T20:00:00",
+    "venue": "Les Abattoirs (West Rock)",
+    "city": "Cognac",
+    "price": null,
+    "url": "https://lesabattoirs-cognac.fr/evenement/edouard-bielle/",
+    "source": "les-abattoirs-cognac",
+    "genre": "Chanson",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/09/edouard0035-copie2-credits-olivia-schenker-scaled.jpg"
   },
   {
     "id": "c7f0523dc4405e0f",
