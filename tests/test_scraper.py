@@ -328,6 +328,76 @@ class TestBatchingAndCachePreservation(unittest.TestCase):
         self.assertIn("Cached Future Artist", artists)
         self.assertNotIn("Cached Past Artist", artists)
 
+    def test_pipeline_skips_gemini_when_content_hash_is_unchanged(self) -> None:
+        from scrapers.pipeline import compute_content_hash
+        from scrapers.llm_extractor import extract_clean_content
+
+        future_date = (datetime.now() + timedelta(days=20)).strftime("%Y-%m-%dT20:00:00")
+        sources = [
+            SourceConfig(source="src-same", venue="Salle Same", city="Paris", url="https://same.test"),
+            SourceConfig(source="src-changed", venue="Salle Changed", city="Paris", url="https://changed.test"),
+        ]
+        same_html = "<html><body><main>" + ("Concert inchangé à Paris le 20 janvier " * 8) + "</main></body></html>"
+        changed_html = "<html><body><main>" + ("Nouveau concert fraîchement annoncé à Paris " * 8) + "</main></body></html>"
+
+        same_hash = compute_content_hash(extract_clean_content(same_html, "https://same.test"))
+
+        cached_same = Concert(
+            id=generate_concert_id("Cached Same Artist", future_date, "Salle Same"),
+            artist="Cached Same Artist",
+            date=future_date,
+            venue="Salle Same",
+            city="Paris",
+            price="25 €",
+            url="https://same.test/concert",
+            source="src-same",
+            genre="Rock",
+        )
+        fresh_changed = Concert(
+            id=generate_concert_id("Fresh Changed Artist", future_date, "Salle Changed"),
+            artist="Fresh Changed Artist",
+            date=future_date,
+            venue="Salle Changed",
+            city="Paris",
+            price="30 €",
+            url="https://changed.test/concert",
+            source="src-changed",
+            genre="Électro",
+        )
+
+        def fake_fetch(self_fetcher, url: str) -> tuple[str, str]:
+            return (same_html, url) if "same.test" in url else (changed_html, url)
+
+        called_sources: list[str] = []
+
+        def fake_gemini_batch(batch, *, api_key, model, exhausted_models=None):
+            for item in batch:
+                called_sources.append(item.source.source)
+            return {"src-changed": [fresh_changed]}
+
+        updated_hashes: dict[str, str] = {}
+        with patch("scrapers.fetcher.PoliteFetcher.fetch", fake_fetch), patch(
+            "scrapers.pipeline.extract_concerts_batch_with_gemini",
+            side_effect=fake_gemini_batch,
+        ):
+            result = run_pipeline(
+                sources,
+                api_key="dummy-key",
+                delay_seconds=0.0,
+                previous_concerts=[cached_same],
+                previous_hashes={"src-same": same_hash, "src-changed": "outdated-hash"},
+                updated_hashes=updated_hashes,
+                enrich_images=False,
+            )
+
+        # Seule la source modifiée doit être envoyée à Gemini
+        self.assertEqual(called_sources, ["src-changed"])
+        artists = {c.artist for c in result}
+        self.assertIn("Cached Same Artist", artists)
+        self.assertIn("Fresh Changed Artist", artists)
+        self.assertEqual(updated_hashes.get("src-same"), same_hash)
+        self.assertIn("src-changed", updated_hashes)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -34,14 +34,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python main.py
 
-      - name: Commit updated concerts.json
+      - name: Commit updated concerts.json and content_hashes.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet concerts.json; then
-            echo "Aucun changement détecté dans concerts.json."
+          if git diff --quiet concerts.json content_hashes.json; then
+            echo "Aucun changement détecté dans concerts.json ni content_hashes.json."
           else
-            git add concerts.json
+            git add concerts.json content_hashes.json
             git commit -m "chore(data): update concerts.json ($(date -u +'%Y-%m-%d'))"
             git push
           fi

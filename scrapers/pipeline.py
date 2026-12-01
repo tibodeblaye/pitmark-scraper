@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import logging
 import re
 from typing import Optional
@@ -174,6 +175,11 @@ def scrape_source(
         return []
 
 
+def compute_content_hash(cleaned_text: str) -> str:
+    """Calcule l'empreinte SHA-256 du contenu nettoyé d'une source."""
+    return hashlib.sha256(cleaned_text.encode("utf-8")).hexdigest()
+
+
 def run_pipeline(
     sources: list[SourceConfig],
     *,
@@ -182,23 +188,36 @@ def run_pipeline(
     delay_seconds: float = 2.0,
     include_past: bool = False,
     previous_concerts: Optional[list[Concert]] = None,
+    previous_hashes: Optional[dict[str, str]] = None,
+    updated_hashes: Optional[dict[str, str]] = None,
+    force_llm: bool = False,
     max_batch_chars: int = DEFAULT_MAX_BATCH_CHARS,
     max_batch_sources: int = DEFAULT_MAX_BATCH_SOURCES,
     enrich_images: bool = True,
 ) -> list[Concert]:
     """
     Exécute le scraping en 4 phases :
-    1. Téléchargement poli (avec pagination automatique) + extraction JSON-LD prioritaire.
-    2. Extraction Gemini groupée par lots (batching) pour les sources sans JSON-LD.
+    1. Téléchargement poli (avec pagination automatique), extraction JSON-LD prioritaire
+       et saut automatique de Gemini si le contenu nettoyé n'a pas changé (content hash).
+    2. Extraction Gemini groupée par lots (batching) uniquement pour les sources modifiées.
     3. Fusion avec le cache précédent pour les sources en échec, uniformisation casse, dédoublonnage et tri.
-    4. Enrichissement des photos d'artistes via l'API publique Deezer (avec cache).
+    4. Enrichissement des photos d'artistes (og:image + API publique Deezer, avec cache).
     """
     active_sources = [s for s in sources if s.enabled]
     logger.info("Démarrage du scraping sur %d source(s) active(s).", len(active_sources))
 
+    previous_by_source: dict[str, list[Concert]] = {}
+    for concert in previous_concerts or []:
+        previous_by_source.setdefault(concert.source, []).append(concert)
+
+    prev_hashes = dict(previous_hashes or {})
+    new_hashes: dict[str, str] = {}
+    pending_hashes: dict[str, str] = {}
+
     fresh_by_source: dict[str, list[Concert]] = {}
     failed_sources: set[str] = set()
     pending_llm: list[PendingLlmItem] = []
+    skipped_unchanged_count = 0
 
     # --- Phase 1 : Téléchargement (paginé) & JSON-LD prioritaire ---
     with PoliteFetcher(delay_seconds=delay_seconds) as fetcher:
@@ -245,9 +264,34 @@ def run_pipeline(
                 fresh_by_source[source.source] = []
                 continue
 
+            content_hash = compute_content_hash(cleaned_text)
+            cached_for_source = previous_by_source.get(source.source, [])
+            if (
+                not force_llm
+                and cached_for_source
+                and prev_hashes.get(source.source) == content_hash
+            ):
+                logger.info(
+                    "[%s] Contenu inchangé (hash %s) — %d concert(s) réutilisé(s) sans appel Gemini.",
+                    source.source,
+                    content_hash[:10],
+                    len(cached_for_source),
+                )
+                fresh_by_source[source.source] = cached_for_source
+                new_hashes[source.source] = content_hash
+                skipped_unchanged_count += 1
+                continue
+
+            pending_hashes[source.source] = content_hash
             pending_llm.append(
                 PendingLlmItem(source=source, base_url=pages[0][1], cleaned_text=cleaned_text)
             )
+
+    if skipped_unchanged_count:
+        logger.info(
+            "Cache hash : %d source(s) inchangée(s) dispensée(s) d'appel Gemini.",
+            skipped_unchanged_count,
+        )
 
     # --- Phase 2 : Fallback Gemini groupé par lots ---
     if pending_llm:
@@ -294,6 +338,8 @@ def run_pipeline(
                     for src_name in batch_names:
                         extracted = batch_results.get(src_name, [])
                         fresh_by_source[src_name] = extracted
+                        if extracted and src_name in pending_hashes:
+                            new_hashes[src_name] = pending_hashes[src_name]
                         logger.info("[%s] %d concert(s) extrait(s) via Gemini.", src_name, len(extracted))
                 except DailyQuotaExceededError as exc:
                     logger.error(
@@ -316,10 +362,6 @@ def run_pipeline(
                         failed_sources.add(src_name)
 
     # --- Phase 3 : Fusion avec le cache précédent pour les sources en échec ---
-    previous_by_source: dict[str, list[Concert]] = {}
-    for concert in previous_concerts or []:
-        previous_by_source.setdefault(concert.source, []).append(concert)
-
     all_concerts: list[Concert] = []
     preserved_count = 0
 
@@ -337,6 +379,12 @@ def run_pipeline(
                 )
                 all_concerts.extend(cached)
                 preserved_count += len(cached)
+            if src_name in prev_hashes:
+                new_hashes[src_name] = prev_hashes[src_name]
+
+    if updated_hashes is not None:
+        updated_hashes.clear()
+        updated_hashes.update(new_hashes)
 
     cleaned = deduplicate_and_sort(all_concerts, include_past=include_past)
 

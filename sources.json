@@ -174,5 +174,194 @@
     "url": "https://www.festival666.com/",
     "type": "festival",
     "enabled": true
+  },
+  {
+    "source": "zenith-paris",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "url": "https://le-zenith.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "bataclan",
+    "venue": "Le Bataclan",
+    "city": "Paris",
+    "url": "https://www.bataclan.fr/sitemap.xml",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "elysee-montmartre",
+    "venue": "Élysée Montmartre",
+    "city": "Paris",
+    "url": "https://www.elyseemontmartre.com/fr/programmation",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-trianon",
+    "venue": "Le Trianon",
+    "city": "Paris",
+    "url": "https://www.letrianon.fr/fr/programmation",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-cigale",
+    "venue": "La Cigale",
+    "city": "Paris",
+    "url": "https://www.lacigale.fr/programmation/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-machine",
+    "venue": "La Machine du Moulin Rouge",
+    "city": "Paris",
+    "url": "https://www.lamachinedumoulinrouge.com/evenements/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-trabendo",
+    "venue": "Le Trabendo",
+    "city": "Paris",
+    "url": "https://www.letrabendo.net/programmation",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "petit-bain",
+    "venue": "Petit Bain",
+    "city": "Paris",
+    "url": "https://petitbain.org/programmation/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "point-ephemere",
+    "venue": "Point Éphémère",
+    "city": "Paris",
+    "url": "https://www.pointephemere.org/agenda",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "supersonic",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "url": "https://supersonic-club.fr/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-boule-noire",
+    "venue": "La Boule Noire",
+    "city": "Paris",
+    "url": "https://laboule-noire.fr/programmation/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "cabaret-sauvage",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "url": "https://www.cabaretsauvage.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "salle-pleyel",
+    "venue": "Salle Pleyel",
+    "city": "Paris",
+    "url": "https://www.sallepleyel.com/concerts-spectacles/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "gaite-lyrique",
+    "venue": "La Gaîté Lyrique",
+    "city": "Paris",
+    "url": "https://www.gaite-lyrique.net/agenda",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "new-morning",
+    "venue": "New Morning",
+    "city": "Paris",
+    "url": "https://www.newmorning.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-bellevilloise",
+    "venue": "La Bellevilloise",
+    "city": "Paris",
+    "url": "https://www.labellevilloise.com/evenements/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "adidas-arena",
+    "venue": "Adidas Arena",
+    "city": "Paris",
+    "url": "https://www.adidasarena.com/programmation",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-defense-arena",
+    "venue": "Paris La Défense Arena",
+    "city": "Nanterre",
+    "url": "https://www.parisladefense-arena.com/billetterie/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "seine-musicale",
+    "venue": "La Seine Musicale",
+    "city": "Boulogne-Billancourt",
+    "url": "https://www.laseinemusicale.com/programmation/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-marbrerie",
+    "venue": "La Marbrerie",
+    "city": "Montreuil",
+    "url": "https://lamarbrerie.fr/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-triton",
+    "venue": "Le Triton",
+    "city": "Les Lilas",
+    "url": "https://www.letriton.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
   }
 ]
