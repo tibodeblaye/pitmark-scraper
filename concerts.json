@@ -576,6 +576,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/65094273ce26f015638a9fa0f6ebc675/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "5150def5c5aa8ba5",
+    "artist": "Odonata X-1 + Angel of Suicide",
+    "date": "2026-12-03T20:00:00",
+    "venue": "CCM Jean-Gagnant - Petite salle",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/odonata-x-1-angel-suicide",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/182f1ba7be4947c18afbb0d1ee7fb890.full.image_4.jpg"
+  },
+  {
     "id": "39ecee2f79c51f0b",
     "artist": "Olyn Two",
     "date": "2026-12-03T20:00:00",
@@ -1044,6 +1056,18 @@
     "image_url": null
   },
   {
+    "id": "5442def38b984db2",
+    "artist": "Horace Andy & Dub Asante Band ft. Matic Horns",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/horace-andy-dub-asante-band-ft-matic-horns",
+    "source": "cc-john-lennon",
+    "genre": "Reggae / Dub",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/b6c2978f5f7446cbb8605ae744488f2a.full.image_2.jpg"
+  },
+  {
     "id": "ff0b6fe80dcbaa92",
     "artist": "Infektious",
     "date": "2026-12-04T20:00:00",
@@ -1402,6 +1426,18 @@
     "source": "la-centrifugeuse",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "6ecf2c178e80c346",
+    "artist": "Sourdurent + Hazel Trio",
+    "date": "2026-12-04T20:30:00",
+    "venue": "Des Lendemains Qui Chantent",
+    "city": "Tulle",
+    "price": null,
+    "url": "https://deslendemainsquichantent.org/agenda/befaure-sourdurent-hazel-trio/",
+    "source": "des-lendemains-qui-chantent",
+    "genre": "Folk / Monde",
+    "image_url": "https://deslendemainsquichantent.org/wp-content/uploads/2026/09/Hazel-Trio-Fond-loupiotes-dore-HiRes-scaled.jpg"
   },
   {
     "id": "6667e190f92ddc71",
@@ -2112,6 +2148,18 @@
     "image_url": null
   },
   {
+    "id": "0e62493cee627ce7",
+    "artist": "Ü-Tone #8",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/u-tone-8",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/fae6c39f01ba43318dafc531cced9384.full.image_1.jpg"
+  },
+  {
     "id": "1d7717669a5879d4",
     "artist": "Amadou et Mariam",
     "date": "2026-12-05T20:30:00",
@@ -2146,6 +2194,18 @@
     "source": "krakatoa",
     "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/494-field_illustration_id-1779378154.jpg?h=9439726c&itok=c1BnwMWN"
+  },
+  {
+    "id": "bc533c8a5ee471a6",
+    "artist": "La Malene + Cocanha + La Ciguë",
+    "date": "2026-12-05T20:30:00",
+    "venue": "Des Lendemains Qui Chantent",
+    "city": "Tulle",
+    "price": null,
+    "url": "https://deslendemainsquichantent.org/agenda/befaure-la-malene-cocanha-la-cigue/",
+    "source": "des-lendemains-qui-chantent",
+    "genre": "Folk / Monde",
+    "image_url": "https://deslendemainsquichantent.org/wp-content/uploads/2026/09/COCANHA-2025_Flame-Folclore_2@Amic-Bedel.jpg"
   },
   {
     "id": "2bb5db5d23fd5543",
@@ -2568,6 +2628,18 @@
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-07/fe93c72b-9b00-4898-bce3-7f8db9f8f04e.jpg?rect=0%2C473%2C14173%2C8504&w=1300&h=630&auto=compress"
   },
   {
+    "id": "d8c607647358dc16",
+    "artist": "Pink Turtle",
+    "date": "2026-12-07T20:00:00",
+    "venue": "CCM Jean-Gagnant",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/pink-turtle",
+    "source": "cc-john-lennon",
+    "genre": "Jazz / Soul",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/a163fd1a5aba44c586c8cee7327fcfd1.full.image_2.jpg"
+  },
+  {
     "id": "3bea677419e9e61b",
     "artist": "Strauss : Zarathoustra",
     "date": "2026-12-07T20:00:00",
@@ -2890,6 +2962,18 @@
     "source": "la-marbrerie",
     "genre": "Rock",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/NERVY-DECEMBRE-26-MRB.webp"
+  },
+  {
+    "id": "f3c15f6726f5e783",
+    "artist": "Nicolas Horvath",
+    "date": "2026-12-09T20:00:00",
+    "venue": "CCM Jean-Gagnant",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/nicolas-horvath",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/119e0cf995184f398e99eaddf75c977c.full.image.jpg"
   },
   {
     "id": "49c29a260684c078",
@@ -3576,6 +3660,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/69b8586653ba5ca0cfbcdd0873dd2064/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "305f988b95eadb50",
+    "artist": "Festival de Noël",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/festival-de-noel-xxxiv",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/16814d4f6a6d41e9852f1c3d5921356d.full.image_2.jpg"
+  },
+  {
     "id": "a8b12703d88f0f9c",
     "artist": "Girls in Hawaii + Chaton Laveur + The Big Idea",
     "date": "2026-12-11T20:00:00",
@@ -4210,6 +4306,18 @@
     "source": "la-bellevilloise",
     "genre": null,
     "image_url": "http://www.labellevilloise.com/uploads/2026/09/affiche-format-4-5-v2.jpg"
+  },
+  {
+    "id": "4a1ecad0b5bac63f",
+    "artist": "Festival de Noël",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/festival-de-noel-xxxiv-0",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/7f32561d5ab044f690e928acaf3c1989.full.image_2.jpg"
   },
   {
     "id": "f5023bf6e8ffb4a7",
@@ -5736,6 +5844,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/84efd9a33f3aa569774a1449b1c5b063/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "56c32ccf0d913622",
+    "artist": "Festival de Noël",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/festival-de-noel-xxxiv-1",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/4358fe43a9394178a3e396da8a0b608d.full.image_2.jpg"
+  },
+  {
     "id": "fd777ea815b46d2a",
     "artist": "Flash Cocotte",
     "date": "2026-12-18T20:00:00",
@@ -6190,6 +6310,18 @@
     "source": "zenith-paris",
     "genre": "Électro",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6915b125e76a3701115059.jpg"
+  },
+  {
+    "id": "0e72c6a9b5308e6b",
+    "artist": "Festival de Noël",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/festival-de-noel-xxxiv-2",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/7fe7e0b450604f1dbb522a6f53ee8be2.full.image_2.jpg"
   },
   {
     "id": "50eed5fb3b366d24",
@@ -7080,6 +7212,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c9b8446abc85538c344e2dd665bb1a50/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "697f52b0e6f58f12",
+    "artist": "Concert de l'Harmonie Municipal de Limoges",
+    "date": "2027-01-06T20:00:00",
+    "venue": "CCM Jean-Gagnant",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/concert-de-lharmonie-municipal-de-limoges",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/5c60ea349f684240b781453bb6b6fe49.full.image.jpg"
+  },
+  {
     "id": "90cc506fdfbd1772",
     "artist": "Florent Pagny",
     "date": "2027-01-06T20:00:00",
@@ -7462,6 +7606,18 @@
     "source": "elysee-montmartre",
     "genre": "Électro",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/lacchesi-macdeclos-elysee-montmartre-1.jpg"
+  },
+  {
+    "id": "dbfa75856caf2c98",
+    "artist": "Melting Drops",
+    "date": "2027-01-09T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/melting-drops-2",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/7d4814f0ea014350bdc47d5c03497717.full.image_0.jpg"
   },
   {
     "id": "a41bec07bd2158cb",
@@ -8232,6 +8388,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/photo_1920x1080_0_a95cb01ca5.jpg"
   },
   {
+    "id": "908f6da601f46b91",
+    "artist": "Motocultor Across Europ Tour",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/motocultor-across-europ-tour-2027",
+    "source": "cc-john-lennon",
+    "genre": "Metal",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/5361dcf802da42c79f6c5e22bc75823a.full.image_1.jpg"
+  },
+  {
     "id": "b2e94c17130a4c14",
     "artist": "Pact",
     "date": "2027-01-16T20:00:00",
@@ -8386,6 +8554,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": null
+  },
+  {
+    "id": "c8f9501d9c9171e9",
+    "artist": "Bernd Lhotzky",
+    "date": "2027-01-18T20:00:00",
+    "venue": "CCM Jean-Gagnant",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/bernd-lhotzky",
+    "source": "cc-john-lennon",
+    "genre": "Jazz / Soul",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/cbb42400367841f09dfe7e35bf6231fd.full.image_0.jpg"
   },
   {
     "id": "72b5125d35a84f17",
@@ -8698,6 +8878,18 @@
     "source": "new-morning",
     "genre": null,
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8500.jpg"
+  },
+  {
+    "id": "08905a378d06c2c0",
+    "artist": "Sophie Alour",
+    "date": "2027-01-21T21:00:00",
+    "venue": "Théatre de Tulle",
+    "city": "Tulle",
+    "price": null,
+    "url": "https://deslendemainsquichantent.org/agenda/sophie-alour-festival-du-bleu-en-hiver/",
+    "source": "des-lendemains-qui-chantent",
+    "genre": "Jazz / Soul",
+    "image_url": "https://deslendemainsquichantent.org/wp-content/uploads/2026/12/WEB_6276.jpg"
   },
   {
     "id": "e4085c008ee6c504",
@@ -9024,6 +9216,18 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/rock-tribute-night-6-minitel-the-po-liss-men-atabal-concert-biarritz.jpg"
   },
   {
+    "id": "aed503aeabe46c13",
+    "artist": "Tribute Elvis",
+    "date": "2027-01-23T20:00:00",
+    "venue": "CCM Jean-Gagnant",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/tribute-elvis",
+    "source": "cc-john-lennon",
+    "genre": "Rock",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/fb439e6d039647a99c3f1916881f3ee0.full.image_3.jpg"
+  },
+  {
     "id": "e2c417b5516f26ba",
     "artist": "Wildfire",
     "date": "2027-01-23T20:00:00",
@@ -9034,6 +9238,18 @@
     "source": "sortie-13",
     "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_5352017361954890bbedc37780e4d919~mv2.jpg/v1/fill/w_5000,h_2617,al_c,q_90/Wildfire%20-%20Release%20party.jpg"
+  },
+  {
+    "id": "9ade3b23f119f331",
+    "artist": "Yaniss Odua",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/yaniss-odua",
+    "source": "cc-john-lennon",
+    "genre": "Reggae / Dub",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/fa8c4761cee4418eaa78b57f08ce20f6.full.image_1.jpg"
   },
   {
     "id": "3c974ca2ef935364",
@@ -9094,6 +9310,18 @@
     "source": "grand-rex",
     "genre": null,
     "image_url": "http://www.legrandrex.com/images/evenements/Metaphor_Paris26_4x5.jpg"
+  },
+  {
+    "id": "74a19c8735fc6512",
+    "artist": "Resolve",
+    "date": "2027-01-24T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/resolve",
+    "source": "cc-john-lennon",
+    "genre": "Metal",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/8ee99376dabc4ed696c4a1a5ec81eb03.full.image_2.jpg"
   },
   {
     "id": "3ab2311046f6bae5",
@@ -10692,6 +10920,18 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/ugly-kid-joe-elysee-montmartre.jpg"
   },
   {
+    "id": "4503f6e978337e00",
+    "artist": "Vanille & Chocolat",
+    "date": "2027-02-06T20:00:00",
+    "venue": "CCM Jean Le Bail",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/vanille-chocolat-0",
+    "source": "cc-john-lennon",
+    "genre": null,
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/4e8f12f3c2ce4ea4998aa349cfff5e65.full.image.jpg"
+  },
+  {
     "id": "55910212b88e0355",
     "artist": "Hello Québec + Chest. + Pamela",
     "date": "2027-02-06T20:30:00",
@@ -11268,6 +11508,18 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2609231113410.png"
   },
   {
+    "id": "dff04728865792de",
+    "artist": "Alma Flamenka",
+    "date": "2027-02-12T20:00:00",
+    "venue": "CCM Jean-Gagnant",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/alma-flamenka-1",
+    "source": "cc-john-lennon",
+    "genre": "Folk / Monde",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/eada78f3c54240fdaafed6d0e26ae572.full.image_0.jpg"
+  },
+  {
     "id": "3492867ccd60d6a9",
     "artist": "Amorphis",
     "date": "2027-02-12T20:00:00",
@@ -11326,6 +11578,18 @@
     "source": "le-trabendo",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo-10.jpg"
+  },
+  {
+    "id": "50ebd62bbcdf565b",
+    "artist": "Shred Fest",
+    "date": "2027-02-12T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/shred-fest-2027",
+    "source": "cc-john-lennon",
+    "genre": "Metal",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/172b76ae2fb3419a8376ac081e7afd37.full.image_0.jpg"
   },
   {
     "id": "ae05c2d63ef3fe49",
@@ -12072,6 +12336,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/85828e27e4072fd3947647d573c16ab6/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "263214d4058fad23",
+    "artist": "Les Ramoneurs de Menhirs",
+    "date": "2027-02-19T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/les-ramoneurs-de-menhirs",
+    "source": "cc-john-lennon",
+    "genre": "Rock",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/0a574095b34849e8a56c65786cb67d41.full.image_1.jpg"
+  },
+  {
     "id": "4dcfbe614081a857",
     "artist": "Mothica",
     "date": "2027-02-19T20:00:00",
@@ -12274,6 +12550,18 @@
     "source": "nouveau-casino",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4aa70e7c7022cb6c53232600e132e3e9/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "324fe748494198bb",
+    "artist": "Tagada Jones",
+    "date": "2027-02-20T20:00:00",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/tagada-jones",
+    "source": "cc-john-lennon",
+    "genre": "Rock",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/fe11ffafc312455592a5972c0d2719ba.full.image_0.jpg"
   },
   {
     "id": "52989dbc48481d32",
@@ -13126,6 +13414,18 @@
     "source": "la-cigale",
     "genre": "Folk / Monde",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/cristina_brancofado1_@augusto_brazio-scaled.jpg"
+  },
+  {
+    "id": "cb9fe44b4dfb1e8d",
+    "artist": "Fapy Lafertin Trio",
+    "date": "2027-03-01T20:00:00",
+    "venue": "CCM Jean-Gagnant",
+    "city": "Limoges",
+    "price": null,
+    "url": "https://centresculturels.limoges.fr/agenda/fapy-lafertin-trio",
+    "source": "cc-john-lennon",
+    "genre": "Jazz / Soul",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/ac6f28134deb429c9703f2e464406503.full.image_1.jpg"
   },
   {
     "id": "0990bc7b0482e010",
@@ -15586,6 +15886,18 @@
     "source": "bataclan",
     "genre": "Électro",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_2f6a7f6e9a.jpg"
+  },
+  {
+    "id": "9bafdf2596d1eba5",
+    "artist": "Coilguns + Violent Sadie Mode + Lila Ehjä",
+    "date": "2027-03-20T20:30:00",
+    "venue": "Des Lendemains Qui Chantent",
+    "city": "Tulle",
+    "price": null,
+    "url": "https://deslendemainsquichantent.org/agenda/coilguns-violent-sadie-mode-lila-ehja/",
+    "source": "des-lendemains-qui-chantent",
+    "genre": "Rock",
+    "image_url": "https://deslendemainsquichantent.org/wp-content/uploads/2026/11/0-MAIN-Andy-Ford-624696.png"
   },
   {
     "id": "7b0e2e8b327b59a9",
@@ -18766,6 +19078,18 @@
     "source": "le-trabendo",
     "genre": "Pop",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/11/Image-site-Trabendo-9.jpg"
+  },
+  {
+    "id": "943e755b0e96e734",
+    "artist": "Piers Faccini",
+    "date": "2027-04-29T20:00:00",
+    "venue": "Théatre de Tulle",
+    "city": "Tulle",
+    "price": null,
+    "url": "https://deslendemainsquichantent.org/agenda/piers-faccini/",
+    "source": "des-lendemains-qui-chantent",
+    "genre": "Folk / Monde",
+    "image_url": "https://deslendemainsquichantent.org/wp-content/uploads/2026/09/PaysagePhoto-c-Julien-Mignot-copie.jpg"
   },
   {
     "id": "1d6544c43f45159b",

@@ -831,5 +831,59 @@
     "type": "venue",
     "max_pages": 1,
     "enabled": true
+  },
+  {
+    "source": "cc-john-lennon",
+    "venue": "Centre Culturel John Lennon",
+    "city": "Limoges",
+    "url": "https://centresculturels.limoges.fr/agenda",
+    "type": "promoter",
+    "max_pages": 4,
+    "enabled": true
+  },
+  {
+    "source": "le-rok-panazol",
+    "venue": "Le Rok (Espace Filature)",
+    "city": "Panazol",
+    "url": "https://www.mairie-panazol.fr/panazol-attractive/culture/la-saison-culturelle/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "cafe-de-lespace",
+    "venue": "Café de l'Espace",
+    "city": "Flayat",
+    "url": "https://cafedelespace.com/index.php/les-concerts-a-venir/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "larchipel23",
+    "venue": "L'Archipèl",
+    "city": "Guéret",
+    "url": "https://www.larchipel23.fr/agenda/",
+    "type": "promoter",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "des-lendemains-qui-chantent",
+    "venue": "Des Lendemains Qui Chantent",
+    "city": "Tulle",
+    "url": "https://deslendemainsquichantent.org/agenda/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "limproviste-brive",
+    "venue": "L'Improviste",
+    "city": "Brive-la-Gaillarde",
+    "url": "https://www.limproviste-brive.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
   }
 ]
