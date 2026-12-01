@@ -885,5 +885,230 @@
     "type": "venue",
     "max_pages": 1,
     "enabled": true
+  },
+  {
+    "source": "art-cade",
+    "venue": "Art'Cade",
+    "city": "Sainte-Croix-Volvestre",
+    "url": "https://www.art-cade.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "chapeau-rouge",
+    "venue": "Salle du Chapeau Rouge",
+    "city": "Carcassonne",
+    "url": "https://www.chapeaurouge.carcassonne.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-club-rodez",
+    "venue": "Le Club",
+    "city": "Rodez",
+    "url": "https://leclubrodez.com/",
+    "type": "promoter",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "paloma-nimes",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "url": "https://paloma-nimes.fr/agenda/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "la-moba",
+    "venue": "La Moba",
+    "city": "Bagnols-sur-Cèze",
+    "url": "https://www.la-moba.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-bikini",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "url": "https://lebikini.com/programmation",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-metronum",
+    "venue": "Le Metronum",
+    "city": "Toulouse",
+    "url": "https://lemetronum.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "interference-balma",
+    "venue": "Interference",
+    "city": "Balma",
+    "url": "https://www.interference-toulouse.fr/programmation/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-cabane-toulouse",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "url": "https://lacabane.bleucitron.net/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-rex-toulouse",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "url": "https://www.lerextoulouse.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "salle-nougaro",
+    "venue": "Salle Nougaro",
+    "city": "Toulouse",
+    "url": "https://sallenougaro.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-bijou-toulouse",
+    "venue": "Le Bijou",
+    "city": "Toulouse",
+    "url": "https://www.le-bijou.net/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-cri-art",
+    "venue": "Le Cri'Art (IMAJ')",
+    "city": "Auch",
+    "url": "https://www.cri-art.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "victoire-2",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "url": "https://www.victoire2.com/programmation/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "rockstore",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "url": "https://rockstore.fr/concerts/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "secret-place",
+    "venue": "Secret Place",
+    "city": "Saint-Jean-de-Védas",
+    "url": "https://www.toutafond.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-jam-montpellier",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "url": "https://www.lejam.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "halle-tropisme",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "url": "https://www.tropisme.coop/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-sonambule",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "url": "https://www.lesonambule.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "les-docks-cahors",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "url": "https://lesdocks-cahors.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "scenes-croisees",
+    "venue": "Scènes Croisées de Lozère",
+    "city": "Mende",
+    "url": "https://scenescroisees.fr/",
+    "type": "promoter",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-gespe",
+    "venue": "SMAC La Gespe",
+    "city": "Tarbes",
+    "url": "https://www.lagespe.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "casa-musicale",
+    "venue": "La Casa Musicale",
+    "city": "Perpignan",
+    "url": "https://www.casamusicale.net/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "lo-bolegason",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "url": "https://www.bolegason.org/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-rio-grande",
+    "venue": "Le Rio Grande / Émergence",
+    "city": "Montauban",
+    "url": "https://www.rio-grande.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
   }
 ]

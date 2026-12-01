@@ -1,5 +1,29 @@
 [
   {
+    "id": "4677e88c1031fa2b",
+    "artist": "Petit Ruisseau",
+    "date": "2026-12-02T18:00:00",
+    "venue": "Théâtre O(L)tto Ladusch",
+    "city": "Bagnols-les-bains",
+    "price": null,
+    "url": "https://www.vostickets.net/billet?ID=SCENES_CROISEES&SPC=33919",
+    "source": "scenes-croisees",
+    "genre": null,
+    "image_url": null
+  },
+  {
+    "id": "bc0621774980e5e7",
+    "artist": "Mercredizm - Farci",
+    "date": "2026-12-02T19:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/mercredizm-farci",
+    "source": "halle-tropisme",
+    "genre": "Électro",
+    "image_url": "http://www.tropisme.coop/i/agenda/b365a4b35ad73f38a17e79a3c0c5a3f8f67f902e8e429f083583d7b5cea4863e0d86fa6a5f00eaaf7e88129ac0e7628122141992fa72692a55317207295ebdf2/SITE1-640X480-Tropisme.jpg"
+  },
+  {
     "id": "0950e4536d110099",
     "artist": "Estl",
     "date": "2026-12-02T19:30:00",
@@ -24,6 +48,18 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/06/1800x1800-1024x1024.png"
   },
   {
+    "id": "55f62d06c01a95fd",
+    "artist": "Kadavar + Scott Hepple & The Sun Band",
+    "date": "2026-12-02T19:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "27 €",
+    "url": "https://lebikini.com/2026/12/02/kadavar-scott-hepple-and-the-sun-band",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e3d9bf319cf4d53f44e5c755139887f51e5d0a3e-1320x900.png"
+  },
+  {
     "id": "981b4ae5dcf2abd3",
     "artist": "Modestep",
     "date": "2026-12-02T19:30:00",
@@ -34,6 +70,18 @@
     "source": "la-maroquinerie",
     "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ffc85c656be57d244e9c7ee2ba38684b/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "703de36cb1a5a7ff",
+    "artist": "Rosa Crux + Malefino + Gaouta",
+    "date": "2026-12-02T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/rosa-crux-malefino-gaouta/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/95bec22a421111a7e45b4a6287f5f3fd/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "5e7ed158d1d2f145",
@@ -58,6 +106,18 @@
     "source": "salle-des-fetes-grand-parc",
     "genre": "Chanson",
     "image_url": "https://www.bdxc.fr/media/events/concert-rencontre-3734feca.webp"
+  },
+  {
+    "id": "1bd02a4da076e0b8",
+    "artist": "Disiz",
+    "date": "2026-12-02T20:00:00",
+    "venue": "Zénith Toulouse Métropole",
+    "city": "Toulouse",
+    "price": "38 €",
+    "url": "https://lebikini.com/2026/12/02/disiz-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7c4769b53d520d99e740879ac36b092416ce31dd-4000x2094.jpg"
   },
   {
     "id": "d2fea1125b66dfb4",
@@ -166,6 +226,18 @@
     "source": "le-cafemusic",
     "genre": "Chanson",
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-07/photo_impro.jpg?h=d67e29a9&itok=-4KamE9S"
+  },
+  {
+    "id": "fb690081529f8de8",
+    "artist": "Les Nuisances",
+    "date": "2026-12-02T20:00:00",
+    "venue": "Le Bijou",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.le-bijou.net/events/les-nuisances-soiree-atlas",
+    "source": "le-bijou-toulouse",
+    "genre": null,
+    "image_url": "https://static.wixstatic.com/media/b25c34_5a8ffb5a90674feb9e87f1a7fa9e328e~mv2.jpg/v1/fill/w_1080,h_1080,al_c,q_85/b25c34_5a8ffb5a90674feb9e87f1a7fa9e328e~mv2.jpg"
   },
   {
     "id": "a4eaa39aa5d6149d",
@@ -348,6 +420,18 @@
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/11/VISUEL-LES-ETOILES-2-1.webp"
   },
   {
+    "id": "91e112cafd4ad7c6",
+    "artist": "Brocante Club",
+    "date": "2026-12-03T19:30:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/brocante-club-soiree-underground-90-s-decembre",
+    "source": "halle-tropisme",
+    "genre": "Électro",
+    "image_url": "http://www.tropisme.coop/i/agenda/ac5819058c7f88746e312c0476b91e68da2186ea101033a722a95541d189cee340d55398960d94cb1786850546bfefda37a4d5c9b8b75d2f917c857dcd140ca4/Frame_39.png"
+  },
+  {
     "id": "8e3f8aab31631f6e",
     "artist": "Changeline",
     "date": "2026-12-03T19:30:00",
@@ -370,6 +454,42 @@
     "source": "la-boule-noire",
     "genre": null,
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/09/1800_1800-1024x1024.png"
+  },
+  {
+    "id": "29612c25b0f16c6b",
+    "artist": "Sniper + Mona Guba",
+    "date": "2026-12-03T19:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/03/sniper",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/091b68195f3e583016e868fe1173d158547e8b31-4117x6175.jpg"
+  },
+  {
+    "id": "363179f816a42384",
+    "artist": "Soen + Tribulation",
+    "date": "2026-12-03T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/soen-tribulation/",
+    "source": "le-rex-toulouse",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/da20571c1465d54631d6d7338f5cc1db/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "7173507e62f6f298",
+    "artist": "Alma Rechtman + Augusta",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Music Box",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://billetterie.lemetronum.fr/agenda/290-ALMA-RECHTMAN-AUGUSTA?session=290",
+    "source": "le-metronum",
+    "genre": "Pop",
+    "image_url": "https://billetterie.lemetronum.fr/sites/billetterie.lemetronum.fr/files/styles/ratio_1x1_1920/public/multiseances/290-field_illustration_id-1790080107.png?itok=GnEeDd7E"
   },
   {
     "id": "7bac5b0b5872fbe0",
@@ -418,6 +538,30 @@
     "source": "zenith-paris",
     "genre": "Rock",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6997038d6071d787538635.jpg"
+  },
+  {
+    "id": "b6c2abd048c70a67",
+    "artist": "Camille Lorente",
+    "date": "2026-12-03T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/camille-lorente-toulouse-cabane-cartoucherie/8845",
+    "source": "la-cabane-toulouse",
+    "genre": null,
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/d7f1c4172a491230af2aaadd47a47e8a7046e003.png"
+  },
+  {
+    "id": "133e8435020c4ef9",
+    "artist": "Claudine Lebègue & Pierrot de la Rue Kétanou",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Le Bijou",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.le-bijou.net/events/claudine-lebegue-pierrot-de-la-rue-ketanou",
+    "source": "le-bijou-toulouse",
+    "genre": "Chanson",
+    "image_url": "https://static.wixstatic.com/media/b25c34_2bf37bf79bb941fa9c22460fd2cd1596~mv2.jpg/v1/fill/w_1080,h_1080,al_c,q_85/b25c34_2bf37bf79bb941fa9c22460fd2cd1596~mv2.jpg"
   },
   {
     "id": "7c1e3bc489f0d6bb",
@@ -552,6 +696,30 @@
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/10/CHICK0312-VF-BANNER.png"
   },
   {
+    "id": "65b7b4067d4327dc",
+    "artist": "La p'Tite Fumée",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/la-ptite-fumee-03-decembre-2026",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/03/2026-12-03-fumee-tv.webp"
+  },
+  {
+    "id": "a22661eaf56eebc6",
+    "artist": "Leóni",
+    "date": "2026-12-03T20:00:00",
+    "venue": "ORRIS",
+    "city": "Saint-Girons",
+    "price": null,
+    "url": "https://www.art-cade.fr/agenda/st-girons-orris-leoni-table-de-rencontre-avec-nos-petites-faiblesses/",
+    "source": "art-cade",
+    "genre": null,
+    "image_url": "https://www.art-cade.fr/wp-content/uploads/2026/09/LEÓNI_2026-1024x293.png"
+  },
+  {
     "id": "d1291038811220d0",
     "artist": "Mazingo",
     "date": "2026-12-03T20:00:00",
@@ -634,6 +802,18 @@
     "source": "backstage-btm",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/fd38db22ccbe13c328ce0613e20c933b/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "edaa9f2e732ac6dd",
+    "artist": "Saez",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Zénith Toulouse Métropole",
+    "city": "Toulouse",
+    "price": "60 €",
+    "url": "https://lebikini.com/2026/12/03/saez-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/763e857f525491addf90b3ba5657aa56f90b8338-1240x420.jpg"
   },
   {
     "id": "bbf8311e53420257",
@@ -792,6 +972,18 @@
     "image_url": "https://cdn.prod.website-files.com/68b8bb20b654d1bdd80e1a25/6b002e7425194b811756bd5d_Collectif%202035%2003%2012%202026.avif"
   },
   {
+    "id": "43e504cc28bbb9d1",
+    "artist": "Mojo, the Spirit of Dr John",
+    "date": "2026-12-03T21:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/mojo-the-spirit-of-dr-john-le-03-12-jam-decouverte/",
+    "source": "le-jam-montpellier",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.lejam.com/wp-content/uploads/261203-Banniere-site-web.jpg"
+  },
+  {
     "id": "f7149d86e88cdb94",
     "artist": "Radio Sofa X Parodia",
     "date": "2026-12-04T00:00:00",
@@ -826,6 +1018,18 @@
     "source": "point-ephemere",
     "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a9efe235bb66e563f75b4b1f176ba9db/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "09f0bf987145f4a6",
+    "artist": "Som & Sabor Do Brasil",
+    "date": "2026-12-04T17:30:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/som-sabor-do-brasil-26",
+    "source": "halle-tropisme",
+    "genre": "Folk / Monde",
+    "image_url": "http://www.tropisme.coop/i/agenda/9f0ed5bcace865248581740aa8a99a0bf022a84dad1eacbcadd52683215e54ba0982e460ec5ebb25ce51e5d5e74995b25ad8b8de3b2449c9084cb34faa95d7b5/CARNAVAL_DO_BRASIL-12.jpg"
   },
   {
     "id": "fb3256a52639eac0",
@@ -1104,6 +1308,30 @@
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/plateaux/wsI5fiKbxlcW6q3ZpVl5Ztv0ArglwqbtQbPn59Oy.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261201%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261201T214003Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0325615307231ae3d4e03d729bb80d104f96f700a73ffb4c631e6134dc620306"
   },
   {
+    "id": "4ca4a29dfe634d03",
+    "artist": "Karpatt",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Bijou",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.le-bijou.net/events/karpatt-3",
+    "source": "le-bijou-toulouse",
+    "genre": "Chanson",
+    "image_url": "https://static.wixstatic.com/media/b25c34_12db08cc6d9540e69a9e99c70113c216~mv2.jpg/v1/fill/w_1080,h_1080,al_c,q_85/b25c34_12db08cc6d9540e69a9e99c70113c216~mv2.jpg"
+  },
+  {
+    "id": "983878df18c13f6a",
+    "artist": "Kid Francescoli",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/kid-francescoli-04-decembre-2026/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/03/2026-12-04-kidfrancescoli-tv_proc.webp"
+  },
+  {
     "id": "5ad7a47eb80abb72",
     "artist": "La Creole",
     "date": "2026-12-04T20:00:00",
@@ -1270,6 +1498,42 @@
     "source": "elysee-montmartre",
     "genre": "Rock",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/portugal-the-man-elysee-montmartre.jpg"
+  },
+  {
+    "id": "71b53d5fddba380a",
+    "artist": "Sarāb + El Djara",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Metronum",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://billetterie.lemetronum.fr/agenda/261-SARAB?session=261",
+    "source": "le-metronum",
+    "genre": "Rock",
+    "image_url": "https://billetterie.lemetronum.fr/sites/billetterie.lemetronum.fr/files/styles/ratio_1x1_1920/public/multiseances/261-field_illustration_id-1783427568.jpg?itok=A7rey8uo"
+  },
+  {
+    "id": "4210540b78a21173",
+    "artist": "Sarāb + El Djara",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Music Box",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lemetronum.fr/evenement/sarab/",
+    "source": "le-metronum",
+    "genre": "Rock",
+    "image_url": "https://lemetronum.fr/wp-content/uploads/2026/07/Sarab-PRINT_5948_20X30-©Sylvain-Gripoix.jpg"
+  },
+  {
+    "id": "e82df8ce2c92481d",
+    "artist": "Skarra Mucci X Manudigital Zongo Sound",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Cri'Art (IMAJ')",
+    "city": "Auch",
+    "price": null,
+    "url": "https://www.cri-art.fr/event/skarra-mucci-x-manudigital-zongo-sound/",
+    "source": "le-cri-art",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.cri-art.fr/wp-content/uploads/2026/05/skarra-mucci-manudigital-1920-800.jpg"
   },
   {
     "id": "038f8d364f7557bb",
@@ -1452,6 +1716,18 @@
     "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/09/FLOX-PRESSE-09-scaled-e1788871335649.jpg"
   },
   {
+    "id": "04905334d407e7b9",
+    "artist": "The Inspector Cluzo",
+    "date": "2026-12-04T21:00:00",
+    "venue": "SMAC La Gespe",
+    "city": "Tarbes",
+    "price": null,
+    "url": "https://www.lagespe.com/p23-concert-c588-the-inspector-cluzo.html",
+    "source": "la-gespe",
+    "genre": "Rock",
+    "image_url": "https://www.lagespe.com/assets/images/concert/588.png"
+  },
+  {
     "id": "430ef4ca384bbcfe",
     "artist": "The Mojo Hounds",
     "date": "2026-12-04T21:30:00",
@@ -1476,6 +1752,30 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/16adf6f34415a5cdb0d95a5c74740256/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "006a6273e2bec162",
+    "artist": "Banger #2 W/ Area One - Moustakore - Hu Bee",
+    "date": "2026-12-04T23:55:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/banger-2-w-area-one-moustakore-hu-bee/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
+    "id": "5968938df033bd86",
+    "artist": "Creeds + Gonzi + Barbara Lago + Alexa Røse",
+    "date": "2026-12-04T23:55:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "23,70 €",
+    "url": "https://lebikini.com/2026/12/04/rave-on-creeds-gonzi-barbara-lago-alexa-rose",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/a2fee0f8310cf91c386af11bf7635600f5d9a5d2-1320x900.png"
+  },
+  {
     "id": "d04c1177b75a8e91",
     "artist": "Mini Club",
     "date": "2026-12-04T23:55:00",
@@ -1486,6 +1786,18 @@
     "source": "les-etoiles",
     "genre": "Électro",
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/08/5-mini-club-vertical.webp"
+  },
+  {
+    "id": "01d0f53f6145fa7d",
+    "artist": "Pact : Joachim Pastor, Joris Delacroix & Teho + Aalson + Polygraph",
+    "date": "2026-12-04T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/pact",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/364_landscape_700x350.jpg?v=8"
   },
   {
     "id": "71db70b31e600e2e",
@@ -1522,6 +1834,18 @@
     "source": "philharmonie-1",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6dfbed4befd2d719ac2123b02dd8f5fb/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "37f0b9b9c7e28fc6",
+    "artist": "Magie Noire Residency",
+    "date": "2026-12-05T16:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/magie-noire-residency-6",
+    "source": "halle-tropisme",
+    "genre": "Électro",
+    "image_url": "http://www.tropisme.coop/i/agenda/3c1714af7cfc824e101cc703a9ad510e47f69fd4a0fc685a83559b1547ca93548eb7f2985466a27bef39bc87262e289d1361447bf56d88695c70dbb2d0072aee/01_post_instagram-facebook_1080x1350.png"
   },
   {
     "id": "f089ac5423cd21f1",
@@ -1596,6 +1920,18 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/09/carre-1024x1024.png"
   },
   {
+    "id": "346ecad35abd8184",
+    "artist": "Ben Plg + Unisature",
+    "date": "2026-12-05T19:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/05/ben-plg",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2f675ea66d2a823b87dad3fc03db53b524c20184-1320x900.png"
+  },
+  {
     "id": "5d978b4f5f24685c",
     "artist": "Broken Back",
     "date": "2026-12-05T19:30:00",
@@ -1618,6 +1954,30 @@
     "source": "cirque-electrique",
     "genre": "Rock",
     "image_url": "https://cdn.prod.website-files.com/68b8bb20b654d1bdd80e1a25/6af5a400a915ef838ff99fba_Calathea%20%2B%20Coven%20%2B%20Griseville%2005%2012%202026.avif"
+  },
+  {
+    "id": "da4cae0ac1d083c4",
+    "artist": "Changeline",
+    "date": "2026-12-05T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/changeline/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/a352e6ab435218d6b2d5adecf0447304/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "41b3dd35a1531f5b",
+    "artist": "Java McANUFF",
+    "date": "2026-12-05T19:30:00",
+    "venue": "La Cabane",
+    "city": "Ramonville-Saint-Agne",
+    "price": "34,90 €",
+    "url": "https://lebikini.com/2026/12/05/java-mcanuff",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/cd7822ac482d41594c8366b0dc51fe8ab6793efc-571x571.png"
   },
   {
     "id": "a586dd5b8e57ddc8",
@@ -1702,6 +2062,18 @@
     "source": "la-machine",
     "genre": "Pop",
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/11/rest-00cea9d3f5f5e5d4467f5cbc507f43b7-cezrazun.jpg"
+  },
+  {
+    "id": "30555160bd27f30d",
+    "artist": "Concert Tutti : Chorale du Club",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Combelles",
+    "city": "Rodez",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/concert-tutti-chorale-du-club-7/",
+    "source": "le-club-rodez",
+    "genre": "Chanson",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/11/LECLUB-RL-91-1024x683.jpg"
   },
   {
     "id": "c081ff213e8d8fc0",
@@ -1834,6 +2206,18 @@
     "source": "rock-school-barbey",
     "genre": "Reggae / Dub",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/b5f3874e4024fe700eed06fe790f6191f31f2fc6.png"
+  },
+  {
+    "id": "920fdabb662ff525",
+    "artist": "Jeanne",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/jeanne/",
+    "source": "victoire-2",
+    "genre": "Chanson",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/06/1200x1200.jpg"
   },
   {
     "id": "e5c9c139f4a6b3ec",
@@ -2028,6 +2412,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/8c96c1c1aba368b534540d84e94b6065/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "af2a10b1e7d99ed1",
+    "artist": "Martin Dupont + Estetica Noir + August Angst",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Grande Salle",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lemetronum.fr/evenement/martin-dupont-estetica-noir-august-angst/",
+    "source": "le-metronum",
+    "genre": "Rock",
+    "image_url": "https://lemetronum.fr/wp-content/uploads/2026/09/f83857664-1-1024x683.jpg"
+  },
+  {
     "id": "506dcb281b22d795",
     "artist": "Mezigue All Night Long",
     "date": "2026-12-05T20:00:00",
@@ -2100,6 +2496,18 @@
     "image_url": "https://www.billetweb.fr/files/page/thumb/rage-against-chili-peppers1.png?v=1793984228"
   },
   {
+    "id": "53f547b76b8510dd",
+    "artist": "Skarra Mucci X Manudigital + Giramundo",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/05-12-2026",
+    "source": "lo-bolegason",
+    "genre": "Reggae / Dub",
+    "image_url": "http://www.bolegason.org/images/sem_sep_26_jan_27/thumb_dec-2026-skarra-mucci-manudigitalstephane-buttigieg-3-250px.jpg"
+  },
+  {
     "id": "e04cd562de889dc0",
     "artist": "Skip the Use",
     "date": "2026-12-05T20:00:00",
@@ -2122,6 +2530,18 @@
     "source": "relache",
     "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/e1723f_c7fd851efaae4ab2b46d96dc477438f5~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/e1723f_c7fd851efaae4ab2b46d96dc477438f5~mv2.jpg"
+  },
+  {
+    "id": "5c4215fa9e94c624",
+    "artist": "Tété",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/tete-05-decembre-2026/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/04/2026-12-05-tete2-tv_proc.webp"
   },
   {
     "id": "ea7e6c7630478f28",
@@ -2208,6 +2628,18 @@
     "image_url": "https://deslendemainsquichantent.org/wp-content/uploads/2026/09/COCANHA-2025_Flame-Folclore_2@Amic-Bedel.jpg"
   },
   {
+    "id": "8883436c9d3b60a1",
+    "artist": "Kaleyah Soul System",
+    "date": "2026-12-05T21:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/kaleyah-soul-system-le-05-12-association-mao-production-presente/",
+    "source": "le-jam-montpellier",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.lejam.com/wp-content/uploads/261205-Banniere-site-web.jpg"
+  },
+  {
     "id": "2bb5db5d23fd5543",
     "artist": "Pony Pony Run Run + Marnie",
     "date": "2026-12-05T21:00:00",
@@ -2268,6 +2700,18 @@
     "image_url": null
   },
   {
+    "id": "e9ad14d73c41e5f5",
+    "artist": "Afem Syko + DJ Football + Justin Jay + Paralich + Zorza",
+    "date": "2026-12-05T23:55:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "13,70 €",
+    "url": "https://lebikini.com/2026/12/05/2much-2nd-birthday-afem-syko-dj-football-justin-jay-paralich-zorza",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5896615d1452bb012ceb2ce06bcddeb3a99e1db1-1398x786.png"
+  },
+  {
     "id": "9aea3413d780eace",
     "artist": "La Dancing",
     "date": "2026-12-05T23:55:00",
@@ -2278,6 +2722,30 @@
     "source": "les-etoiles",
     "genre": "Pop",
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/08/6-horizontal.webp"
+  },
+  {
+    "id": "b13ddacc9477f771",
+    "artist": "Thunder : El Desperado, Xina Mora, Blaame & More",
+    "date": "2026-12-05T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/thunder-el-desperado-rouge-blaame-more",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/463_landscape_700x350.jpg?v=4"
+  },
+  {
+    "id": "ec60f868d05daa58",
+    "artist": "Turbulence W/ Rekkt, Juria, K!ssy",
+    "date": "2026-12-05T23:55:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/turbulence-w-rekkt-juria-k-ssy/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": null
   },
   {
     "id": "332884677698b079",
@@ -2302,6 +2770,18 @@
     "source": "philharmonie-1",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/b4a9febf05f1c5a10ec8633f0d303cc8/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "eb079e567d448a14",
+    "artist": "Folle de Rage",
+    "date": "2026-12-06T17:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/folle-de-rage-montpellier-forever",
+    "source": "halle-tropisme",
+    "genre": "Électro",
+    "image_url": "http://www.tropisme.coop/i/agenda/2ba58e9b288929b7d7abc6a37e596d5365a2107e4dd9cf5551c0b720a7dce26eb70c4cfe9b8937e354d847930f5e464255f94d59fd14b65c6d046fd830dfd5c9/Capture_d_e_cran_2026-11-20_a_12.00.12.png"
   },
   {
     "id": "b4bd9a342cb13bde",
@@ -2424,6 +2904,18 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/dede-saint-prix-trianon.jpg"
   },
   {
+    "id": "9fc0e401e2bf8851",
+    "artist": "Giedré",
+    "date": "2026-12-06T20:00:00",
+    "venue": "La Cabane",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/06/giedre-la-cabane",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/95008764f1109b83008b2d8f8e18a8adda69ffa7-1320x900.png"
+  },
+  {
     "id": "3d7b65e8c7f7c27f",
     "artist": "Karaoké Zouk by Feelings - Édition Spéciale",
     "date": "2026-12-06T20:00:00",
@@ -2482,6 +2974,18 @@
     "source": "dame-de-canton",
     "genre": "Rock",
     "image_url": "https://www.billetweb.fr/files/page/thumb/the-darts-x-the-cleopatras-x-megahex.jpg?v=1795195689"
+  },
+  {
+    "id": "291c9de4f876711e",
+    "artist": "The Wackids",
+    "date": "2026-12-06T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/the-wackids-%c2%b7-futur-2000/",
+    "source": "le-sonambule",
+    "genre": "Rock",
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/THE_WACKIDS_FUTUR2000_VISUEL1_cFlorentLarronde.jpeg"
   },
   {
     "id": "763950e53b62f456",
@@ -2676,6 +3180,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/00f8d591d581eaf24ed44f756fb604f9/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "434e1c8d0a040e08",
+    "artist": "Axel Bauer",
+    "date": "2026-12-08T19:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "30,50 €",
+    "url": "https://lebikini.com/2026/12/08/axel-bauer",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/c78319cee07943b5e664c9ca14c4ea811f26f28b-1320x900.png"
+  },
+  {
     "id": "da1bdba8133edf42",
     "artist": "Minitel",
     "date": "2026-12-08T19:30:00",
@@ -2856,6 +3372,18 @@
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
+    "id": "22446f2cabf84eea",
+    "artist": "Mercredizm - DJ 16:9",
+    "date": "2026-12-09T19:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/mercredizm-dj-169",
+    "source": "halle-tropisme",
+    "genre": "Électro",
+    "image_url": "http://www.tropisme.coop/i/agenda/27616bb7e031029916d0b1973902ed351dbe0d7f8e525570dee907728e8dbd16ea43445a34666b6a4073bdbf461d58c9f00b1fbba5d35434fbd9a0b8b358bb82/SITE-640x480-Tropisme.jpg"
+  },
+  {
     "id": "5241c28e6ad965a3",
     "artist": "Michael Schack",
     "date": "2026-12-09T19:00:00",
@@ -2904,6 +3432,18 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/08/Design-sans-titre-11.png"
   },
   {
+    "id": "f132a0b776e2e2ba",
+    "artist": "Bandit Bandit",
+    "date": "2026-12-09T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/bandit-bandit-09-decembre-2026/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/05/2026-12-09-banditbandit-tv_proc.webp"
+  },
+  {
     "id": "598c05a71250f79c",
     "artist": "Eternal Buildup",
     "date": "2026-12-09T20:00:00",
@@ -2926,6 +3466,18 @@
     "source": "popup-paris",
     "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-17/bbe8d381-6566-4407-a6cb-b46d2b5a83a5.jpg?rect=0%2C496%2C2479%2C1487&w=1300&h=630&auto=compress"
+  },
+  {
+    "id": "c4d9a42a4594faed",
+    "artist": "Foolbazard + Grife + Holyfish",
+    "date": "2026-12-09T20:00:00",
+    "venue": "Music Box",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lemetronum.fr/evenement/foolbazard-grife-holyfish/",
+    "source": "le-metronum",
+    "genre": "Rock",
+    "image_url": "https://lemetronum.fr/wp-content/uploads/2026/10/20261209-METRONOME-VIGNETTE.png"
   },
   {
     "id": "4b16b59594315e58",
@@ -3180,6 +3732,18 @@
     "image_url": "https://osuny-1b4da.kxcdn.com/sitz1xa7o46wmmvgypkahecb1j4v?width=1200&height=0&fit=inside&quality=80"
   },
   {
+    "id": "098b73157dd001b3",
+    "artist": "Camille",
+    "date": "2026-12-10T19:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "38 €",
+    "url": "https://lebikini.com/2026/12/10/camille",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/bfa1e0e6eb1bfdbd0c8c8c9760efcc39cc0fcb6f-4608x2592.jpg"
+  },
+  {
     "id": "c4ed82f6b7fa79a9",
     "artist": "Lakna",
     "date": "2026-12-10T19:30:00",
@@ -3348,6 +3912,18 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5195-carre-894.jpg"
   },
   {
+    "id": "7752192c5d49021b",
+    "artist": "Minitel",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/minitel-10-decembre-2026/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2026-12-10-minitel-tv_proc.webp"
+  },
+  {
     "id": "2def47ecb410137e",
     "artist": "Ona Mae",
     "date": "2026-12-10T20:00:00",
@@ -3396,6 +3972,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/56e00694fa2dfbf71bd1b798aaedd798/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "b85078796e2bea05",
+    "artist": "Princess Og + Mel + Mauve",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Music Box",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lemetronum.fr/evenement/princess-og-mel-mauve/",
+    "source": "le-metronum",
+    "genre": "Pop",
+    "image_url": "https://lemetronum.fr/wp-content/uploads/2026/10/Banniere-site-1.png"
+  },
+  {
     "id": "cefcb3d158a5e544",
     "artist": "Sublime Club",
     "date": "2026-12-10T20:00:00",
@@ -3442,6 +4030,18 @@
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/9c951424db1c5a95593a08734a70fb0c/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "0e1c9e63cedcdf75",
+    "artist": "Web",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/web/",
+    "source": "victoire-2",
+    "genre": "Rock",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/1-noenlm-1-web.jpg"
   },
   {
     "id": "48c105bd9db0ac15",
@@ -3528,6 +4128,18 @@
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M1KTVWQQBEZH4JBFM305RQGS.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261201%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261201T170306Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8d724b3408d681f1c4cefc41560ae93f58dc8f0df3e60c676b82d1e9bde5c63"
   },
   {
+    "id": "c2bb4c7475ee2d0b",
+    "artist": "Naïma Quartet",
+    "date": "2026-12-10T21:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/naima-quartet-10-12-jam-decouverte-2/",
+    "source": "le-jam-montpellier",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.lejam.com/wp-content/uploads/261210-Banniere-site-web.jpg"
+  },
+  {
     "id": "d4819d94aebea102",
     "artist": "Blood Xmas",
     "date": "2026-12-11T00:00:00",
@@ -3552,6 +4164,18 @@
     "image_url": null
   },
   {
+    "id": "d6f860412c003336",
+    "artist": "Le Tropi'Club",
+    "date": "2026-12-11T19:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/le-tropiclub",
+    "source": "halle-tropisme",
+    "genre": "Reggae / Dub",
+    "image_url": "http://www.tropisme.coop/i/agenda/940b6363e1b0f8e7b8a4be22e9a4bb7f815a96b164ec79b85147245ed5fb80be86aba6510e7f745cc13b1d7500c8bedf1a91726e42645baab0d25c29f4c507fc/Visu_TROPI_CLUB.jpeg"
+  },
+  {
     "id": "69fac175016e721b",
     "artist": "Tiou, le Méchant Très Méchant Roi et la Tour d’Ivoire en Plastique",
     "date": "2026-12-11T19:00:00",
@@ -3574,6 +4198,30 @@
     "source": "peniche-antipode",
     "genre": "Rock",
     "image_url": null
+  },
+  {
+    "id": "5821aa613c9c2136",
+    "artist": "Esthesis + Solventis",
+    "date": "2026-12-11T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/esthesis-solventis/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/7e46bf54843f6e656004c6356a9943cc/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "a237649bdae2243a",
+    "artist": "Les Fatals Picards + Les Michels",
+    "date": "2026-12-11T19:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "30 €",
+    "url": "https://lebikini.com/2026/12/11/les-fatals-picards",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7926a9c661955309abb9581e6dc0772594ab1ac5-1920x1080.jpg"
   },
   {
     "id": "91fa4b01711f2ae7",
@@ -3624,6 +4272,42 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2023/11/anestesia-atabal-concert-biarritz.jpg"
   },
   {
+    "id": "4322a74958cdab4e",
+    "artist": "Applause Show avec Artem + Mabrada + Lorkestra",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Le Metronum",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lemetronum.fr/evenement/applause-show-avec-artem-mabrada-lorkestra/",
+    "source": "le-metronum",
+    "genre": "Électro",
+    "image_url": "https://lemetronum.fr/wp-content/uploads/2026/05/Banniere-site-1024x683.png"
+  },
+  {
+    "id": "edbdcaa3cb564102",
+    "artist": "Applause Show avec Artem + Mabrada + Lorkestra",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Grande Salle",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://billetterie.lemetronum.fr/agenda/252-ONDA-MIX-APPLAUSE-SHOW-AVEC-ARTEM-MABRADA-LORKESTRA?session=252",
+    "source": "le-metronum",
+    "genre": "Électro",
+    "image_url": "https://billetterie.lemetronum.fr/sites/billetterie.lemetronum.fr/files/styles/ratio_1x1_1920/public/multiseances/252-illustration_id-1779198404.png?itok=NMfoXgg2"
+  },
+  {
+    "id": "456ee71b9c48331a",
+    "artist": "Charly Fiasco + Big Time + Rotofil Khonäar",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/clubv2/",
+    "source": "victoire-2",
+    "genre": "Rock",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/07/2025-10-22-17-32-02-235.jpg"
+  },
+  {
     "id": "5a99a7d190090a49",
     "artist": "Dakeez + Ozzy",
     "date": "2026-12-11T20:00:00",
@@ -3672,6 +4356,18 @@
     "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/16814d4f6a6d41e9852f1c3d5921356d.full.image_2.jpg"
   },
   {
+    "id": "e8edb73c9906550b",
+    "artist": "Fulu",
+    "date": "2026-12-11T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/vend-111226-concertot-fulu-emergence/",
+    "source": "le-rio-grande",
+    "genre": null,
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/10/260424-concert-electrbrass-afrobeat-fulu-terrasseko-eurythmie-le-rio-montauban.jpg"
+  },
+  {
     "id": "a8b12703d88f0f9c",
     "artist": "Girls in Hawaii + Chaton Laveur + The Big Idea",
     "date": "2026-12-11T20:00:00",
@@ -3682,6 +4378,18 @@
     "source": "la-sirene",
     "genre": "Pop",
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/4999-carre-851.jpg"
+  },
+  {
+    "id": "ec42657adf3bb8fa",
+    "artist": "Grèn Sémé + Iaross",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Art'Cade",
+    "city": "Sainte-Croix-Volvestre",
+    "price": null,
+    "url": "https://www.art-cade.fr/agenda/ste-croix-volvestre-gren-seme-iaross/",
+    "source": "art-cade",
+    "genre": null,
+    "image_url": "https://www.art-cade.fr/wp-content/uploads/2026/07/GRÈN_3.12.26.png"
   },
   {
     "id": "3254b0c21bbfc88a",
@@ -3720,6 +4428,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/NYOKOBOP_FESTIVAL_2026_FOCUS_16-9-shotgun.jpg"
   },
   {
+    "id": "9a6733b869af46e7",
+    "artist": "Ivan Smagghe B2b Chloé",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/ivan-smagghe-b2b-chloe-11-decembre-2026/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/07/2026-12-11-clubsand-tv_proc.webp"
+  },
+  {
     "id": "42aa9986260f0dcd",
     "artist": "Java & Winston McAnuff",
     "date": "2026-12-11T20:00:00",
@@ -3754,6 +4474,18 @@
     "source": "la-machine",
     "genre": "Électro",
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/11/rest-dcd0436e6b071af013b26c701ebe167c-jmmuomde.jpg"
+  },
+  {
+    "id": "3805a23310d1ebb5",
+    "artist": "Les DJ Ont du Coeur",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Le Cri'Art (IMAJ')",
+    "city": "Auch",
+    "price": null,
+    "url": "https://www.cri-art.fr/event/les-dj-ont-du-coeur/",
+    "source": "le-cri-art",
+    "genre": "Rock",
+    "image_url": "https://www.cri-art.fr/wp-content/uploads/2025/03/les-dj-ont-du-coeur-1920-800.webp"
   },
   {
     "id": "6693102e6f098712",
@@ -3814,6 +4546,18 @@
     "source": "accor-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3078739/images/1000/913447b13274d8caa2240130696ff489.jpg"
+  },
+  {
+    "id": "4c0b32319e540ab5",
+    "artist": "Piche + La Barbi B",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/11-12-2026",
+    "source": "lo-bolegason",
+    "genre": "Pop",
+    "image_url": "http://www.bolegason.org/images/sem_sep_26_jan_27/thumb_dec-2026-pichemeryem-papillon-250px.jpg"
   },
   {
     "id": "e398e9e0e8fdf649",
@@ -3922,6 +4666,18 @@
     "source": "badaboum",
     "genre": "Électro",
     "image_url": null
+  },
+  {
+    "id": "f97d6b7e97be71b5",
+    "artist": "Zone Libre et Marc Nammour + Fredd",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-11-12-26-zone-libre-et-marc-nammour-fredd/",
+    "source": "les-docks-cahors",
+    "genre": "Rock",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/05/arton192-f3b03.jpg"
   },
   {
     "id": "98f1d79c9832ec9b",
@@ -4044,6 +4800,18 @@
     "image_url": null
   },
   {
+    "id": "c6cc420e862477c8",
+    "artist": "Jetlag : Reggaeton Y Perreo #9",
+    "date": "2026-12-11T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/jetlag-movimiento",
+    "source": "interference-balma",
+    "genre": "Reggae / Dub",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/457_landscape_700x350.jpg?v=5"
+  },
+  {
     "id": "6a4da50475712165",
     "artist": "Mini Club",
     "date": "2026-12-11T23:55:00",
@@ -4054,6 +4822,30 @@
     "source": "les-etoiles",
     "genre": "Électro",
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/08/1-mini-club-vertical.webp"
+  },
+  {
+    "id": "14203a19cc6c877c",
+    "artist": "Plein Phare X Rave 90'S",
+    "date": "2026-12-11T23:55:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/plein-phare-x-rave-90-s/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
+    "id": "8d782d84ff31f282",
+    "artist": "Sickmode + Kenai + Schlot + Stv + Micella",
+    "date": "2026-12-11T23:55:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "25,70 €",
+    "url": "https://lebikini.com/2026/12/11/fearz-karnage",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e1e9a24c75e1f58c5b4e192f764e875688e44107-1320x900.png"
   },
   {
     "id": "bc6b4ea5de3d37f2",
@@ -4080,6 +4872,18 @@
     "image_url": null
   },
   {
+    "id": "ac2cd7481432ba96",
+    "artist": "Echos & Merveilles Festival",
+    "date": "2026-12-12T17:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "49,80 €",
+    "url": "https://lebikini.com/2026/12/12/echos-and-merveilles-festival-soiree-solidaire",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ba1a737153ea2452d1765945fadc05e3a118d48f-1320x900.png"
+  },
+  {
     "id": "869b092c02617c65",
     "artist": "Magnificat",
     "date": "2026-12-12T18:00:00",
@@ -4090,6 +4894,18 @@
     "source": "seine-musicale",
     "genre": "Chanson",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/75e717557e1cd9dd8d07c3b712e5e930/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "108691c9c53036f5",
+    "artist": "Christmas Extravaganza",
+    "date": "2026-12-12T19:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/christmas-extravaganza",
+    "source": "halle-tropisme",
+    "genre": "Chanson",
+    "image_url": "http://www.tropisme.coop/i/agenda/b409d77c2639dccc1ffcf21fb9b6e7f16404137e4c8347cbe0bd3852441032334c4e1c46965a9e4b22e4cb13a9e5a4e1b44595b9ee8dff85dffee7eb50cf4a6b/Post___xmas_musique_et_dancefloor_26.png"
   },
   {
     "id": "f10aad6776abd510",
@@ -4162,6 +4978,30 @@
     "source": "mac-3",
     "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2025/07/banniere-le-Bus-des-curiosites.png"
+  },
+  {
+    "id": "419551ea710773ee",
+    "artist": "Theo Juice & The Sexy Music Live Band",
+    "date": "2026-12-12T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/theo-juice-et-the-sexy-music-live-band/",
+    "source": "le-rex-toulouse",
+    "genre": "Jazz / Soul",
+    "image_url": null
+  },
+  {
+    "id": "0c51fc49334726f0",
+    "artist": "After Now : Henrik Schwarz + Frankey & Sandrino",
+    "date": "2026-12-12T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/after-now-henrik-schwarz-live-la-cabane-toulouse/10163",
+    "source": "la-cabane-toulouse",
+    "genre": "Électro",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/486fc1ee6a4a1c2ec1eff2206cc4343f4f52ae40.png"
   },
   {
     "id": "b3891147e51a186a",
@@ -4270,6 +5110,18 @@
     "source": "philharmonie-2",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/01da88b706f587ae582f02c51c0e4d56/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "c61a81dd8db875d5",
+    "artist": "Concert Tutti : Chorale du Club",
+    "date": "2026-12-12T20:00:00",
+    "venue": "La Doline",
+    "city": "Sébazac",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/concert-tutti-chorale-du-club-9/",
+    "source": "le-club-rodez",
+    "genre": "Chanson",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/06/Publication-Instagram-11.png"
   },
   {
     "id": "9816bdb7c0095732",
@@ -4416,6 +5268,18 @@
     "image_url": "https://www.labellevilloise.com/uploads/2026/11/5aetbwsq.jpeg"
   },
   {
+    "id": "5565b850b03d53ba",
+    "artist": "La Mère Noël Est Une Rockeuse",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Salle René Rieux",
+    "city": "Millau",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/la-mere-noel-est-une-rockeuse/",
+    "source": "le-club-rodez",
+    "genre": "Rock",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/06/Publication-Instagram-16.png"
+  },
+  {
     "id": "421a509ea74d091a",
     "artist": "Les Musiciennes du Concert des Nations",
     "date": "2026-12-12T20:00:00",
@@ -4522,6 +5386,18 @@
     "source": "accor-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3078739/images/1000/913447b13274d8caa2240130696ff489.jpg"
+  },
+  {
+    "id": "ad3ae571ecf0e3a3",
+    "artist": "Psykup + Manimal",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Grande Salle",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://shotgun.live/events/psykup",
+    "source": "le-metronum",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/7bd1641f2d134a8e684e1953688ad715/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "54a045f8d292eca3",
@@ -4656,6 +5532,18 @@
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/259-field_illustration_id-1783342471.png?h=7eabb7da&itok=bx9JDu5W"
   },
   {
+    "id": "579e6ac675466ea0",
+    "artist": "The Amy Winehouse Band",
+    "date": "2026-12-12T21:00:00",
+    "venue": "SMAC La Gespe",
+    "city": "Tarbes",
+    "price": null,
+    "url": "https://www.lagespe.com/p23-concert-c587-the-amy-winehouse-band.html",
+    "source": "la-gespe",
+    "genre": "Jazz / Soul",
+    "image_url": null
+  },
+  {
     "id": "adccd7dde5c2f197",
     "artist": "Famous Rogues",
     "date": "2026-12-12T21:30:00",
@@ -4680,6 +5568,18 @@
     "image_url": null
   },
   {
+    "id": "2cae618cefe01683",
+    "artist": "Kasra + Waeys + Gino + Fade Black + Visla",
+    "date": "2026-12-12T23:55:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "18,50 €",
+    "url": "https://lebikini.com/2026/12/12/critical-sound-kasra-waeys-gino-fade-black-visla",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/4aa9583c623f01b5ad6e06c41cad57da193ba082-1320x900.jpg"
+  },
+  {
     "id": "98cb861bd18f7587",
     "artist": "La Dancing",
     "date": "2026-12-12T23:55:00",
@@ -4690,6 +5590,42 @@
     "source": "les-etoiles",
     "genre": "Pop",
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/08/7-horizontal.webp"
+  },
+  {
+    "id": "9f80f0b9d4daa6b8",
+    "artist": "The Shelter Disco W/ Sam Ruffilo (Toy Tonic), Gabby, E Darta",
+    "date": "2026-12-12T23:55:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/the-shelter-disco-w-sam-ruffilo-toy-tonic-gabby-e-darta/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
+    "id": "394e2a2d17e15674",
+    "artist": "Thunder X Interference : Onlynumbers, William Luck, Daisy",
+    "date": "2026-12-12T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/amnexia-onlynumbers-william-luck-flymeon-mosmoz-predacid",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/440_landscape_700x350.jpg?v=2"
+  },
+  {
+    "id": "384059d30f02663d",
+    "artist": "La Gayguette de Noël",
+    "date": "2026-12-13T14:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "10 €",
+    "url": "https://lebikini.com/2026/12/13/la-gayguette-de-noel",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/15165f58ff35df0647c2009bb543593b1b467ed2-1320x900.jpg"
   },
   {
     "id": "6466fff7de58eda4",
@@ -4716,6 +5652,18 @@
     "image_url": null
   },
   {
+    "id": "1e0b1fa4e8edb82e",
+    "artist": "Teki Latex / Miley Serious",
+    "date": "2026-12-13T18:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/clubism-teki-latex-miley-serious",
+    "source": "halle-tropisme",
+    "genre": "Électro",
+    "image_url": "http://www.tropisme.coop/i/agenda/ece54dbb693a300142fd40a611e59fc1ca7e59cfe588c28ca84fc9ec5c34510850a758547e5e6b87ab2f6fef1dcd9660c6e52913b07857cfe13a01d776da8d22/SITE_4_.jpg"
+  },
+  {
     "id": "ab46217ed37128ad",
     "artist": "Kinga Głyk",
     "date": "2026-12-13T18:30:00",
@@ -4738,6 +5686,18 @@
     "source": "le-circus-capbreton",
     "genre": "Folk / Monde",
     "image_url": "https://scontent-cdg4-2.xx.fbcdn.net/v/t39.30808-1/911723516_2084856289227483_3432348159082818507_n.avif?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=b-JXka2ojrAQ7kNvwGtBU__&_nc_oc=AdpjodaqKEavLpLkAM9d6ZR9EtujTi0Pn12-P96WUgusqPYyTz4Cb8jHgVF4FXyvyG7m0H0IhkJaW0ISW8CFBHVd&_nc_zt=24&_nc_ht=scontent-cdg4-2.xx&_nc_gid=3neSm0Egv_kb2jAh6JJTvA&_nc_ss=7b30f&oh=00_AQUtV8UjrRb50Y9iaHRZyd1phzAu5nNiq3CfE_WALszDZg&oe=6B1518EE"
+  },
+  {
+    "id": "56a3eef8673267d0",
+    "artist": "Dimanche Carte Blanche : Jim's Prophecy",
+    "date": "2026-12-13T19:00:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/dimanche-carte-blanche-jim-s-prophecy/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": null
   },
   {
     "id": "ed4023f976efca47",
@@ -5220,6 +6180,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/9571df3d23db8f6ce72451749a7b1b95/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "dc7789103328067f",
+    "artist": "Mercredizm - Garfld et Madame Boubou",
+    "date": "2026-12-16T19:00:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/mercredizm-grfld-et-madame-boubou",
+    "source": "halle-tropisme",
+    "genre": "Électro",
+    "image_url": "http://www.tropisme.coop/i/agenda/5754e650d8d088967a3d28feca030554b4274b3d9406374bb7428e388b208eea6af6b53162951a698a2b9099385150d41a27cb1d4c2245c7ef0171f928ff4b50/SITE-640x480-Tropisme.jpg"
+  },
+  {
     "id": "eb7ab2d44cbe8568",
     "artist": "34Murphy",
     "date": "2026-12-16T19:30:00",
@@ -5448,6 +6420,18 @@
     "image_url": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-19/573751111_17887287990387951_7786252965711013991_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GEe-MiLvhKnGZIw-AGdoiajRUw5sbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=B8yq5UF781wQ7kNvwFwczI9&_nc_oc=Adq6OLipoBsTEF4r_31FMAVv7VszPert4A2-B1x-EO-cvXpOEUSg7DDxwlCAJc807EmXk6GndLMN8qSBltHCewEX&_nc_zt=24&_nc_ht=scontent-cdg4-2.cdninstagram.com&_nc_gid=GPsDUy_IggpXM2sneLZjXg&_nc_ss=7b70f&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVthDvVm5xEzDd6M15updmd6RZBe0fY782ic6cTXNwY2g&oe=6B1535F0"
   },
   {
+    "id": "3403bb0dc783d2d1",
+    "artist": "Concerts des Élèves",
+    "date": "2026-12-17T19:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/concerts-des-eleves-les-17-et-18-12-jam-decouverte/",
+    "source": "le-jam-montpellier",
+    "genre": null,
+    "image_url": "https://www.lejam.com/wp-content/uploads/26121718-Banniere-site-web.jpg"
+  },
+  {
     "id": "e2b91f73a42d8be4",
     "artist": "Frizzy P & Mr Cole",
     "date": "2026-12-17T19:30:00",
@@ -5554,6 +6538,18 @@
     "source": "badaboum",
     "genre": "Électro",
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/10/EVENT-1712-BADABOUM2026-1024x537.png"
+  },
+  {
+    "id": "0e7530f15d04d66a",
+    "artist": "La Rue Ketanou + Hyl",
+    "date": "2026-12-17T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/jeu-171226-la-rue-ketanou-hyl-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Chanson",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/011026-concert-la-rue-ketanou-hyl-chanson-rap-emergence-le-rio-montauban.jpg"
   },
   {
     "id": "0badd53a84c13dcf",
@@ -5700,6 +6696,30 @@
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/2035-field_illustration_id-1780050456.jpg?h=a1cfd576&itok=18AeGYOZ"
   },
   {
+    "id": "c6d79e965a47fe70",
+    "artist": "Le Père Noël Est Un Rockeur",
+    "date": "2026-12-17T21:00:00",
+    "venue": "SMAC La Gespe",
+    "city": "Tarbes",
+    "price": null,
+    "url": "https://www.lagespe.com/p23-concert-c595-le-pere-noel-est-un-rockeur.html",
+    "source": "la-gespe",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
+    "id": "9c9149cc5b6070f6",
+    "artist": "Soirée 2000 vs 2010",
+    "date": "2026-12-17T22:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "7,50 €",
+    "url": "https://lebikini.com/2026/12/17/soiree-2000-vs-2010",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f27f28a3b0a1b3b974666e89097caca1720bc1ef-1320x900.png"
+  },
+  {
     "id": "48065c5fb65fc144",
     "artist": "Mush",
     "date": "2026-12-18T00:00:00",
@@ -5712,6 +6732,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/e23066163f21176a822b54001ee648a2/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "aa108d66471f9fe8",
+    "artist": "Concerts des Élèves",
+    "date": "2026-12-18T19:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/concerts-des-eleves-les-17-et-18-12-jam-decouverte/",
+    "source": "le-jam-montpellier",
+    "genre": null,
+    "image_url": "https://www.lejam.com/wp-content/uploads/26121718-Banniere-site-web.jpg"
+  },
+  {
     "id": "80b2eacbe58ee55c",
     "artist": "Programme Phare",
     "date": "2026-12-18T19:00:00",
@@ -5722,6 +6754,18 @@
     "source": "la-cigale",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/11/programmephare-affiche-scaled.jpg"
+  },
+  {
+    "id": "c0ed7e7b1a1e0ec3",
+    "artist": "Baile Sound Sistema",
+    "date": "2026-12-18T19:30:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/al3ph-baile-sound-sistem-edition-hiver",
+    "source": "halle-tropisme",
+    "genre": "Folk / Monde",
+    "image_url": "http://www.tropisme.coop/i/agenda/8f90e31c33f87a6d036f8751703f65f291e34e44c4d9231d7322f266fbbac930cc8eee5327c4754764aa19a2913364765d8a1c0e689b7719c7b600e51fe12239/BSS_Family__Galmy.jpg"
   },
   {
     "id": "9636df23939aecbb",
@@ -5770,6 +6814,18 @@
     "source": "la-maroquinerie",
     "genre": "Reggae / Dub",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a23d9a4a54f54385075d43ca44b5fc4e/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "0fa8d7ca51d9495d",
+    "artist": "La Rvfleuze + Shippeur",
+    "date": "2026-12-18T19:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "36 €",
+    "url": "https://lebikini.com/2026/12/18/la-rvfleuze",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5996ed2fc8881ee258277125d996e93256b0cba8-1320x900.png"
   },
   {
     "id": "abf6a535795da648",
@@ -5928,6 +6984,18 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2611171516310.png"
   },
   {
+    "id": "e1b7be4ddedee037",
+    "artist": "Madam + Treaks + Cernia",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/18-12-2026",
+    "source": "lo-bolegason",
+    "genre": "Rock",
+    "image_url": "http://www.bolegason.org/images/sem_sep_26_jan_27/thumb_dec-26-madamclemence-catherine-250px.jpg"
+  },
+  {
     "id": "0c1c92ae863d0731",
     "artist": "Nosebone Inc + Daag + Little Big Karma",
     "date": "2026-12-18T20:00:00",
@@ -6010,6 +7078,18 @@
     "source": "casino-de-paris",
     "genre": "Jazz / Soul",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/0efdcb20fae41c6bd9d7d931d4d6b6bc/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "e424b667d0d57134",
+    "artist": "The Avener",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/the-avener-dj-set-vendredi-18-decembre-2026/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/08/2026-12-18-avener-tv_proc.webp"
   },
   {
     "id": "55bb3d728e355a1f",
@@ -6156,6 +7236,30 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a1620ffbee920b31c2500e7f125004f8/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "3e317af8ca18e124",
+    "artist": "L.zwo + Promis3 + Belladonna + Sohier",
+    "date": "2026-12-18T23:55:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "12 €",
+    "url": "https://lebikini.com/2026/12/18/la-qlub-l-zwo-promis3-belladonna-sohier",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e19a78723c5101b56d7ebb1a3bdf9e867407cb6e-4404x3000.jpg"
+  },
+  {
+    "id": "686f18977403576a",
+    "artist": "Plein Phare Inv. Reinier Zonneveld (4H Live)",
+    "date": "2026-12-18T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/plein-phare-inv-reinier-zonneveld-4h-live",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/466_landscape_700x350.jpg?v=2"
+  },
+  {
     "id": "d3baf6aa0c513df8",
     "artist": "Less Drama More Techno",
     "date": "2026-12-19T00:00:00",
@@ -6226,6 +7330,18 @@
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/446fa50ecee312e85849738bc6527a75/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "58bef384c6793513",
+    "artist": "After Now : Andhim",
+    "date": "2026-12-19T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/after-now-andhim-la-cabane-toulouse/10161",
+    "source": "la-cabane-toulouse",
+    "genre": "Électro",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/9b46b4bfbce45d37ffcbea8aa4180ed7ae4601db.png"
   },
   {
     "id": "f18ae9f88252dc32",
@@ -6312,6 +7428,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6915b125e76a3701115059.jpg"
   },
   {
+    "id": "a8657d7b997de43c",
+    "artist": "DJ Pone",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/dj-pone-friends-19-decembre-2026/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2026-12-19-djpone-tv_proc.webp"
+  },
+  {
     "id": "0e72c6a9b5308e6b",
     "artist": "Festival de Noël",
     "date": "2026-12-19T20:00:00",
@@ -6322,6 +7450,18 @@
     "source": "cc-john-lennon",
     "genre": null,
     "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/7fe7e0b450604f1dbb522a6f53ee8be2.full.image_2.jpg"
+  },
+  {
+    "id": "056e04ad80f3c947",
+    "artist": "Feu à Volonté : Yoshi Di Original + Hippocampe Fou + Kacem Wapalek + Deadi + Groove Sparkz / La Cercleuse : Ozna + Kyara + Babsi + DJ Babzilla",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Au 7/77",
+    "city": "Olemps",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/feu-a-volonte-soiree-hip-hop-avec-yoshi-di-original-hippocampe-fou-kacem-wapalek-deadi-groove-sparkz/",
+    "source": "le-club-rodez",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/06/P1000328-scaled.jpg"
   },
   {
     "id": "50eed5fb3b366d24",
@@ -6358,6 +7498,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "8da7344e8eda42c4",
+    "artist": "La Grande Chorale du Rio",
+    "date": "2026-12-19T20:00:00",
+    "venue": "ESPLANADE DES FONTAINES",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/sam-191226-la-grande-chorale-du-rio-esplanade-des-fontaines-montauban/",
+    "source": "le-rio-grande",
+    "genre": "Chanson",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/191226-concert-la-grande-chorale-du-rio-esplanade-des-fontaines-le-rio-montauban-1.jpg"
   },
   {
     "id": "8d5fc3b0389a4c26",
@@ -6528,6 +7680,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8725.jpg"
   },
   {
+    "id": "6eeccfab06e5e701",
+    "artist": "Marla & The Cool Chicken",
+    "date": "2026-12-19T20:30:00",
+    "venue": "Halle Tropisme",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.tropisme.coop/agenda/swing-sous-les-tropismes-decembre",
+    "source": "halle-tropisme",
+    "genre": "Jazz / Soul",
+    "image_url": "http://www.tropisme.coop/i/agenda/8b5aa82afaab599ef890ca7f294233f350f21100ce571f077fea444440d9d5fd8d80b6984595dd97380ba15eece5964ffdd041e71fbdab073e482d69ca1e462a/top_dec_26.jpeg"
+  },
+  {
     "id": "e3ec4ecfcd1c73e4",
     "artist": "AzB",
     "date": "2026-12-19T21:30:00",
@@ -6538,6 +7702,30 @@
     "source": "cafe-le-baryton",
     "genre": "Jazz / Soul",
     "image_url": "https://cafelebaryton.com/photos_events/179197225922424.jpg"
+  },
+  {
+    "id": "d957ff8d0b469653",
+    "artist": "23:59 : Lekkerfaces, Rooler, Dimitri K feat MC Robs & More",
+    "date": "2026-12-19T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/23-59-lekkerfaces-rooler-dimitri-k-feat-mc-robs-more",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/465_landscape_700x350.jpg?v=2"
+  },
+  {
+    "id": "e0afbc18335e2451",
+    "artist": "Kendal + Vel + Europe",
+    "date": "2026-12-19T23:55:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "12,50 €",
+    "url": "https://lebikini.com/2026/12/19/christmas-rave-x-ritmo-fatale-kendal-vel-europe",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b7ba71f72d9f81430a92820d936653a433f4b4a3-7680x4320.png"
   },
   {
     "id": "bff3de5e06f6b464",
@@ -6562,6 +7750,18 @@
     "source": "philharmonie-1",
     "genre": "Folk / Monde",
     "image_url": null
+  },
+  {
+    "id": "e6a5902d2c43113f",
+    "artist": "Amor + Sowa + Miro + Ekiz + Félix + Sola + Ouass B2b Fasol",
+    "date": "2026-12-20T15:30:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "7,70 €",
+    "url": "https://lebikini.com/2026/12/20/biiig-sunday-is-back-amor-sowa-miro-ekiz-felix-sola-ouass-b2b-fasol",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b55103df0c437be2b8723944c8e3a762354c7338-1320x900.jpg"
   },
   {
     "id": "4a9ca19655db0f19",
@@ -6924,6 +8124,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8520.jpg"
   },
   {
+    "id": "2586eff282dc8372",
+    "artist": "Jingle Rave : Moontrip X Interference",
+    "date": "2026-12-26T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/jingle-rave-moontrip-x-interference",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/454_landscape_700x350.jpg?v=4"
+  },
+  {
     "id": "9b023609c9f9faac",
     "artist": "Ada",
     "date": "2026-12-27T20:00:00",
@@ -7140,6 +8352,42 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8736.jpg"
   },
   {
+    "id": "92aa0662be6a8b20",
+    "artist": "New Year 2027 W/ Friends",
+    "date": "2026-12-31T22:00:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/new-year-2027-w-friends",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/467_landscape_700x350.jpg?v=2"
+  },
+  {
+    "id": "07e04db4fc71b34f",
+    "artist": "Old John's Radio",
+    "date": "2026-12-31T22:30:00",
+    "venue": "Le Bijou",
+    "city": "Toulouse",
+    "price": "10 €",
+    "url": "https://www.le-bijou.net/experience-details/nouvel-an-2026-repas-complet",
+    "source": "le-bijou-toulouse",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
+    "id": "5ee494b99637bd27",
+    "artist": "Réveillon : 44 Ans de Musique au Bikini",
+    "date": "2026-12-31T23:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": "20,50 € avec une conso",
+    "url": "https://lebikini.com/2026/12/31/reveillon-44-ans-de-musique-au-bikini",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/9b2da14d8de7ac19fa1f6c280bab356829db6c36-1320x900.jpg"
+  },
+  {
     "id": "261e6ba3caf8eee1",
     "artist": "Cavalli Mongoli",
     "date": "2027-01-03T20:00:00",
@@ -7210,6 +8458,18 @@
     "source": "la-maroquinerie",
     "genre": "Chanson",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c9b8446abc85538c344e2dd665bb1a50/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "7dea3359b31435ae",
+    "artist": "Ana Godefroy on s'Accroche",
+    "date": "2027-01-06T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/ana-godefroy-lacabane-toulouse/8499",
+    "source": "la-cabane-toulouse",
+    "genre": null,
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/261895caec45e7a5c06cfecfd4a79c2086e078f0.jpg"
   },
   {
     "id": "697f52b0e6f58f12",
@@ -7320,6 +8580,18 @@
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/3de35abe-85a8-4430-b169-5fe12434b44e.jpeg"
   },
   {
+    "id": "db526385e6cf2e50",
+    "artist": "Parade",
+    "date": "2027-01-07T20:00:00",
+    "venue": "ORRIS",
+    "city": "Saint-Girons",
+    "price": null,
+    "url": "https://www.art-cade.fr/agenda/st-girons-orris-parade-table-de-rencontre-avec-ecorce/",
+    "source": "art-cade",
+    "genre": null,
+    "image_url": "https://www.art-cade.fr/wp-content/uploads/2026/08/PARADE_27_01_07-1024x293.png"
+  },
+  {
     "id": "ec67d8bc2668dd4a",
     "artist": "Sweat #5",
     "date": "2027-01-08T00:00:00",
@@ -7342,6 +8614,30 @@
     "source": "la-boule-noire",
     "genre": null,
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/11/1800x1800-1-scaled.jpg"
+  },
+  {
+    "id": "c44a9b220bf3baeb",
+    "artist": "Acid Arab",
+    "date": "2027-01-08T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/acid-arab-live-08-janvier-2027/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-01-08-acidarab-tv_proc.webp"
+  },
+  {
+    "id": "521e71857e98774a",
+    "artist": "Animal Random",
+    "date": "2027-01-08T20:00:00",
+    "venue": "théâtre Gérard Philipe",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/animal-random-sortie-de-residence/",
+    "source": "victoire-2",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/d68fa95734fe0c2abf2a29a265444529/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "e5fb3642435fbb92",
@@ -7488,6 +8784,18 @@
     "image_url": null
   },
   {
+    "id": "14d041fd43f05cb4",
+    "artist": "Badlands - Uprising : Mutilator, Dither, Eraized..",
+    "date": "2027-01-08T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/uprising-badland",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/462_landscape_700x350.jpg?v=2"
+  },
+  {
     "id": "2dcb2831abdac143",
     "artist": "Emo Night Brooklyn",
     "date": "2027-01-09T18:30:00",
@@ -7558,6 +8866,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a31a05373da4ae88764f8a9c699d6485/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "fc5c9891280586c8",
+    "artist": "Dub Shack",
+    "date": "2027-01-09T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/dub-shack-5-cabane-toulouse-cartoucherie/10923",
+    "source": "la-cabane-toulouse",
+    "genre": "Reggae / Dub",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/0682b3f5f0e9f6d7e28ff41094d2e2a07e41249c.jpg"
   },
   {
     "id": "915bf4f752a2cbc0",
@@ -7632,6 +8952,18 @@
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/07/PSP4.png"
   },
   {
+    "id": "b1f4f58071fb53b2",
+    "artist": "Soirée Back to the 80",
+    "date": "2027-01-09T20:00:00",
+    "venue": "ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/sam-090127-soiree-back-to-the-80-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Pop",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/090127-concert-back-to-the-80-flash-gordon-dj-ca-monte-en-bas-emergence-le-rio-montauban.jpg"
+  },
+  {
     "id": "89e4fa2d9dd32e20",
     "artist": "The Musical Story of Elvis",
     "date": "2027-01-09T20:00:00",
@@ -7666,6 +8998,18 @@
     "source": "cafe-le-baryton",
     "genre": "Folk / Monde",
     "image_url": "https://cafelebaryton.com/photos_events/2027-01-09-winay-masi-6180-248123.png"
+  },
+  {
+    "id": "64d0e96c1aaeedb8",
+    "artist": "Thunder : Anime, Ragetrain, 25Emeheure",
+    "date": "2027-01-09T23:55:00",
+    "venue": "Interference",
+    "city": "Balma",
+    "price": null,
+    "url": "https://www.interference-toulouse.fr/event/thunder-anime-ragetrain-25emeheure",
+    "source": "interference-balma",
+    "genre": "Électro",
+    "image_url": "https://static.interference-toulouse.fr/event_covers/474_landscape_700x350.jpg?v=2"
   },
   {
     "id": "d2b25b621f6a707b",
@@ -7884,6 +9228,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8747.jpg"
   },
   {
+    "id": "dab5812dce2778bb",
+    "artist": "Juste Shani",
+    "date": "2027-01-14T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/juste-shani/",
+    "source": "le-rex-toulouse",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/496-field_illustration_id-1789812066.jpg?h=4ab845fb&itok=BVVX-dht"
+  },
+  {
     "id": "fd56c667e3fc258d",
     "artist": "LinLin",
     "date": "2027-01-14T19:30:00",
@@ -7980,6 +9336,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/2d1c56dc92a3d3ab3d721910f71125ab/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "bab19869c3ebe7d7",
+    "artist": "Starting Block",
+    "date": "2027-01-14T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/14-01-2027",
+    "source": "lo-bolegason",
+    "genre": null,
+    "image_url": "http://www.bolegason.org/images/trim_3_2019/thumb_07-visuel-starting-block-2019-carre-250px.jpg"
+  },
+  {
     "id": "0ca80323a049e208",
     "artist": "Éternels",
     "date": "2027-01-14T20:00:00",
@@ -8038,6 +9406,18 @@
     "source": "la-machine",
     "genre": "Électro",
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/11/facebook-1.jpg"
+  },
+  {
+    "id": "29f275cbff018489",
+    "artist": "Atrides + Exhausted",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/studio-club-atrides-exhausted/",
+    "source": "victoire-2",
+    "genre": "Metal",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/TGP-1024x1024.png"
   },
   {
     "id": "5173e7f2c30844f4",
@@ -8182,6 +9562,18 @@
     "source": "le-magneto",
     "genre": "Metal",
     "image_url": "https://loco-motive.fr/wp-content/uploads/2026/11/Violent-Sadie-Mode.jpeg"
+  },
+  {
+    "id": "6b30d5f17915146d",
+    "artist": "Zaoui",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/zaoui-15-janvier-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/04/2027-01-15-zaoui-tv_proc.webp"
   },
   {
     "id": "a69cc625d9f1f5db",
@@ -8376,6 +9768,18 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/janus-lester-27-atabal-concert-biarritz.jpg"
   },
   {
+    "id": "86d7d15397ba3d5d",
+    "artist": "Juan Carlos Arrechea Quartet + Azahar",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Art'Cade",
+    "city": "Sainte-Croix-Volvestre",
+    "price": null,
+    "url": "https://www.art-cade.fr/agenda/ste-croix-volvestre-juan-carlos-arrechea-quartet-azahar/",
+    "source": "art-cade",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.art-cade.fr/wp-content/uploads/2026/08/JAQ_27_16_01-1024x293.png"
+  },
+  {
     "id": "3c46aadcb51b2d5a",
     "artist": "Les Legendes Arabes",
     "date": "2027-01-16T20:00:00",
@@ -8398,6 +9802,18 @@
     "source": "cc-john-lennon",
     "genre": "Metal",
     "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/5361dcf802da42c79f6c5e22bc75823a.full.image_1.jpg"
+  },
+  {
+    "id": "0ba821dd2ed747ff",
+    "artist": "Myd + Tatyana Jane",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/myd-tatyana-jane-16-janvier-2027/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-01-16-myd.webp"
   },
   {
     "id": "b2e94c17130a4c14",
@@ -8496,6 +9912,18 @@
     "image_url": null
   },
   {
+    "id": "f478503a49f618ce",
+    "artist": "Kandi Guira",
+    "date": "2027-01-16T21:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/gip-invite-les-musiques-du-monde-kandi-guira-le-16-01-association-jordelan-presente/",
+    "source": "le-jam-montpellier",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.lejam.com/wp-content/uploads/270116-Banniere-site-web.jpg"
+  },
+  {
     "id": "fc2274521d3a2ac3",
     "artist": "Bass Paradize X Tabass Sound System Chimpo feat. Chunky Chinese Daughter K-Mi Soolek Raxx",
     "date": "2027-01-16T23:00:00",
@@ -8542,6 +9970,18 @@
     "source": "point-ephemere",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c1d091a33b3a198dc56b57e70075a403/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "ddecc61e07cd33f4",
+    "artist": "La Joconde Parle Enfin",
+    "date": "2027-01-17T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/la-joconde-parle-enfin-la-cabane-toulouse-cartoucherie-2027/9303",
+    "source": "la-cabane-toulouse",
+    "genre": null,
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/ee45a53adcf3f4e28b62dd4a37639f77d220ea25.jpg"
   },
   {
     "id": "6d23917dc592104d",
@@ -8820,6 +10260,18 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2606301044330.png"
   },
   {
+    "id": "5681bb80fe6c5024",
+    "artist": "Kkc Orchestra",
+    "date": "2027-01-21T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/jeu-210127-concertot-kkc-orchestra-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/270121-concertot-kkc-orchestra-chanson-alternative-cfm-radio-emergence-le-rio-montauban-1.jpg"
+  },
+  {
     "id": "6d441aa0ea7ba4bd",
     "artist": "Nono la Grinta",
     "date": "2027-01-21T20:00:00",
@@ -8842,6 +10294,30 @@
     "source": "olympia",
     "genre": "Folk / Monde",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/7a2574c23a7b0e4f89ba41e4bfa437d7/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "bc68208d4bd0d1aa",
+    "artist": "Rhapsody of Fire + Serious Black + Silver Dust + Aeon Gods + Rock Out",
+    "date": "2027-01-21T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/motocultor-accross-europe-tour-2027/",
+    "source": "victoire-2",
+    "genre": "Metal",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/Poster_Nodate_lineup2-web.jpg"
+  },
+  {
+    "id": "dd20fa034b2f58b5",
+    "artist": "Sheldon + Etane + Open Mic",
+    "date": "2027-01-21T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/21-01-2027",
+    "source": "lo-bolegason",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "http://www.bolegason.org/images/sem_sep_26_jan_27/thumb_jan-2027-sheldonrebibshki-7-250px.jpg"
   },
   {
     "id": "f290674c88e55aaf",
@@ -8928,6 +10404,18 @@
     "image_url": "https://petitbain.org/wp-content/uploads/2026/11/colleen-portrait.png"
   },
   {
+    "id": "a89cc642daa4b8d7",
+    "artist": "Spicy Box (+ Mooan Exis)",
+    "date": "2027-01-22T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/spicy-box-mooan-exis-/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/bbcd7066565fe0c2012e2598426084b9/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "0c5de8050959a859",
     "artist": "Adela",
     "date": "2027-01-22T20:00:00",
@@ -8976,6 +10464,18 @@
     "image_url": null
   },
   {
+    "id": "49edd6db43a71e93",
+    "artist": "Eiga",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": "Gratuit",
+    "url": "https://rockstore.fr/eiga-22-janvier-2027/",
+    "source": "rockstore",
+    "genre": null,
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-01-22-eiga.webp"
+  },
+  {
     "id": "09b18f5cd28ed356",
     "artist": "Grand Corps Malade",
     "date": "2027-01-22T20:00:00",
@@ -8986,6 +10486,18 @@
     "source": "arkea-arena",
     "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_462276cba5.jpg"
+  },
+  {
+    "id": "a29bb3a026c40110",
+    "artist": "Madam + Violent Sadie Mode + Pussy Miel",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/madam-violent-sadie-mode-pussy-miel/",
+    "source": "victoire-2",
+    "genre": "Rock",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/MADAM-credit-BOBY-5-scaled.jpg"
   },
   {
     "id": "1bf4e68a802aa8d1",
@@ -9010,6 +10522,30 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/cf3131cc886d2466c43ea7eb0193fa0f/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "80e6451e5141ade0",
+    "artist": "The Muse Experience",
+    "date": "2027-01-22T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/the-muse-experience-toulouse-cartoucherie-cabane/9227",
+    "source": "la-cabane-toulouse",
+    "genre": "Rock",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/a518dfb2bab292f7462fa331c868d0d4104ce4fc.jpg"
+  },
+  {
+    "id": "e4ce3b47e23adb77",
+    "artist": "Track",
+    "date": "2027-01-22T20:00:00",
+    "venue": "AX-LES-THERMES",
+    "city": "Sainte-Croix-Volvestre",
+    "price": null,
+    "url": "https://www.art-cade.fr/agenda/ax-les-thermes-track-dans-le-cadre-de-maaax/",
+    "source": "art-cade",
+    "genre": null,
+    "image_url": "https://www.art-cade.fr/wp-content/uploads/2026/09/TRACK_2026-1024x293.png"
   },
   {
     "id": "255d66b28aedeb41",
@@ -9094,6 +10630,18 @@
     "source": "nouveau-casino",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/51f77d766f2cf630b2a130b42664b827/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "077b58bd3d83764c",
+    "artist": "Marta + Ultragama",
+    "date": "2027-01-23T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/marta-ultragama/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/431848b4f01c7f5254a2f36567779e71/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "7202e33d3bc7a1f9",
@@ -9204,6 +10752,30 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/wampas-trianon.jpg"
   },
   {
+    "id": "b077c41b9720e68a",
+    "artist": "Pi Ja Ma",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/festival-mots-parleurs/",
+    "source": "le-sonambule",
+    "genre": "Pop",
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/PORTRAITS-CROISES_Morgane-Guilbaud-026.jpeg"
+  },
+  {
+    "id": "8bb973ec02b6d1c9",
+    "artist": "Resolve + Silent Planet + Spleen",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/resolve-silent-planet-spleen-23-janvier-2027/",
+    "source": "rockstore",
+    "genre": "Metal",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/04/2027-01-23-resolve-tv_proc.webp"
+  },
+  {
     "id": "0401248439201fd6",
     "artist": "Rock Tribute Night",
     "date": "2027-01-23T20:00:00",
@@ -9262,6 +10834,18 @@
     "source": "la-cigale",
     "genre": "Folk / Monde",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/06/le-noise-la-cigale-650x650px.jpg"
+  },
+  {
+    "id": "23179dce7066c288",
+    "artist": "Shalosh Trio",
+    "date": "2027-01-23T21:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/shalosh-trio-le-23-01-manifesto-presente/",
+    "source": "le-jam-montpellier",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.lejam.com/wp-content/uploads/270123-Banniere-evenement-FB-aplati.png"
   },
   {
     "id": "99d5d47fae239aae",
@@ -9406,6 +10990,18 @@
     "source": "nouveau-casino",
     "genre": "Rock",
     "image_url": null
+  },
+  {
+    "id": "22fbccddf65b1dcd",
+    "artist": "Electric Pyramid",
+    "date": "2027-01-26T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/electric-pyramid/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/c1d091a33b3a198dc56b57e70075a403/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "10a0c9f67cb04f02",
@@ -9696,6 +11292,18 @@
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/PHOTO-OFFICIELLE-PARKING--e1786913036346.jpg"
   },
   {
+    "id": "744b38ca05f7fc3d",
+    "artist": "Grand Ensemble Koa",
+    "date": "2027-01-28T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/grand-ensemble-koa-festival-koa-jazz/",
+    "source": "victoire-2",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/07/GEK-©Laura-Plateau.jpeg"
+  },
+  {
     "id": "94104586ebfe1af5",
     "artist": "Jean-Francois Pauzé",
     "date": "2027-01-28T20:00:00",
@@ -9756,6 +11364,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69fb1c761c600196610016.jpg"
   },
   {
+    "id": "99460cffc5d71be2",
+    "artist": "Zed Yun Pavarotti",
+    "date": "2027-01-28T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/zed-yun-pavarotti-28-janvier-2027/",
+    "source": "rockstore",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-01-28-zed-yun-pavarotti.webp"
+  },
+  {
     "id": "d123cc135c1d22c7",
     "artist": "Altın Gün",
     "date": "2027-01-28T20:30:00",
@@ -9804,6 +11424,18 @@
     "image_url": "https://osuny-1b4da.kxcdn.com/xkqnn5xhz7e464pef0546uaiep4y?width=1200&height=0&fit=inside&quality=80"
   },
   {
+    "id": "8928e9426d405c92",
+    "artist": "Tonique & Man",
+    "date": "2027-01-29T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/tonique-et-man/",
+    "source": "le-rex-toulouse",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/05/Image-site-Trabendo-3.png"
+  },
+  {
     "id": "3ab4cfa4c71b756f",
     "artist": "Gauvain Sers",
     "date": "2027-01-29T20:00:00",
@@ -9814,6 +11446,18 @@
     "source": "olympia",
     "genre": "Chanson",
     "image_url": "https://files.offi.fr/programmation/3169722/images/1000/9c7af331f0f71ebef723c4eebff0d8e5.jpg"
+  },
+  {
+    "id": "29fc468cc40d1829",
+    "artist": "Guillaume Perret from Silence",
+    "date": "2027-01-29T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/guillaume-perret-toulouse-la-cabane-cartoucherie/10649",
+    "source": "la-cabane-toulouse",
+    "genre": "Jazz / Soul",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/84c62c2f13ef2216b4a7a1e98944502fea8adcd9.jpg"
   },
   {
     "id": "112c54684f99e2ad",
@@ -9864,6 +11508,18 @@
     "image_url": "http://www.legrandrex.com/images/evenements/REXAFFICHE.jpg"
   },
   {
+    "id": "9ba18719882574ab",
+    "artist": "Miossec + Julien Clastres",
+    "date": "2027-01-29T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/29-01-2027",
+    "source": "lo-bolegason",
+    "genre": "Chanson",
+    "image_url": "http://www.bolegason.org/images/sem_sep_26_jan_27/thumb_jan-2027-miosseclara-herbina-2-250px.jpg"
+  },
+  {
     "id": "62f685e9beda2022",
     "artist": "Mormor",
     "date": "2027-01-29T20:00:00",
@@ -9874,6 +11530,18 @@
     "source": "point-ephemere",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4e018fc9a1611041a76d7c30c5cc7848/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "0ce772146a6d41a1",
+    "artist": "Papito Collective Combo Pacheco",
+    "date": "2027-01-29T20:00:00",
+    "venue": "Le Cri'Art (IMAJ')",
+    "city": "Auch",
+    "price": null,
+    "url": "https://www.cri-art.fr/event/papito-collective-combo-pacheco/",
+    "source": "le-cri-art",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.cri-art.fr/wp-content/uploads/2026/10/papito-collective-1920-800.webp"
   },
   {
     "id": "9a39fe7f5e0338dd",
@@ -10008,6 +11676,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/tidal-wave-sam-kristofski-press-photo-768x431.png"
   },
   {
+    "id": "aea96555e9b437ed",
+    "artist": "Drag After Show avec Mika Rambar et Belladonna",
+    "date": "2027-01-30T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/drag-after-show-la-cabane-cartoucherie-toulouse/9847",
+    "source": "la-cabane-toulouse",
+    "genre": null,
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/abc4fc1decdd8aceb3ee410a42a2987884bbb7cf.png"
+  },
+  {
     "id": "3645fa29ba7d25e6",
     "artist": "Dummy + Magasin + Freshberry",
     "date": "2027-01-30T20:00:00",
@@ -10030,6 +11710,18 @@
     "source": "arkea-arena",
     "genre": "Metal",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Electric_Callboy_4deca6e7b1.jpg"
+  },
+  {
+    "id": "4f4d23501324710a",
+    "artist": "Guts",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/guts-30-janvier-2027/",
+    "source": "rockstore",
+    "genre": "Jazz / Soul",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-01-30-guts.webp"
   },
   {
     "id": "712d5398595ec48f",
@@ -10066,6 +11758,30 @@
     "source": "bataclan",
     "genre": "Rock",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/kravboca_1920_0_fc8493ddb5.jpg"
+  },
+  {
+    "id": "5ad2e28b0e3d8dba",
+    "artist": "Le Filip",
+    "date": "2027-01-30T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/le-filip-la-cabane-cartoucherie-toulouse/9849",
+    "source": "la-cabane-toulouse",
+    "genre": null,
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/e8871abd529c5254d8a4da12bd32d9abc1f4eded.jpg"
+  },
+  {
+    "id": "8eec1a7151a1b3a4",
+    "artist": "Miossec + Prattseul",
+    "date": "2027-01-30T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/sam-300127-miossec-prattseul-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Chanson",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/270130-concert-chanson-britpop-rock-Miossec-prattseul-emergence-le-rio-grande-montauban.jpg"
   },
   {
     "id": "f8b167ed39540733",
@@ -10126,6 +11842,18 @@
     "source": "krakatoa",
     "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/491-field_illustration_id-1790604183.jpg?h=2ee0935c&itok=cOzsWHyn"
+  },
+  {
+    "id": "a863d648d93233e6",
+    "artist": "Nils Petter Molvaer",
+    "date": "2027-01-30T21:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/nils-petter-molvaer-le-30-01-manifesto-presente/",
+    "source": "le-jam-montpellier",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.lejam.com/wp-content/uploads/270130-Banniere-site-web.jpg"
   },
   {
     "id": "e55b5bb3b2d37bc7",
@@ -10464,6 +12192,18 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/bury-tomorrow-elysee-montmartre.jpg"
   },
   {
+    "id": "4cf277e0ba0e513e",
+    "artist": "Cali",
+    "date": "2027-02-03T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/cali-03-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-02-03-cali.webp"
+  },
+  {
     "id": "89f1e99edbd63f91",
     "artist": "Christophe Maé",
     "date": "2027-02-03T20:00:00",
@@ -10512,6 +12252,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/03/Image-site-Trabendo.jpg"
   },
   {
+    "id": "0d0906a67943b047",
+    "artist": "Yvan Cujious & Louis Winsberg",
+    "date": "2027-02-03T20:30:00",
+    "venue": "Salle Nougaro",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://sallenougaro.com/spectacle/yvan-cujious-louis-winsberg/",
+    "source": "salle-nougaro",
+    "genre": "Chanson",
+    "image_url": "https://sallenougaro.com/wp-content/uploads/2026/06/Yvan-Cujious.png"
+  },
+  {
     "id": "ad878a3ae343674f",
     "artist": "Adèle Castillon",
     "date": "2027-02-04T20:00:00",
@@ -10558,6 +12310,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_La_Feve_8af58aea9d.jpg"
+  },
+  {
+    "id": "b22fd2dbc78413e5",
+    "artist": "Obscura + Pestilence + Cryptic Shift + Thus + Dvrk",
+    "date": "2027-02-04T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/en-partenariat-avec-garmonboziawtf-presente-le-shred-fest-2027-europe-uk/",
+    "source": "victoire-2",
+    "genre": "Metal",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/visu-mois-web.jpg"
   },
   {
     "id": "2aeb78db8794ec69",
@@ -10644,6 +12408,30 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5211-carre-897.jpg"
   },
   {
+    "id": "8bbb902b62965575",
+    "artist": "Feldup + Showerheads + Twinstar",
+    "date": "2027-02-05T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/feldup-showerheads-twinstar-05-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-02-05-feldup-tv_proc.webp"
+  },
+  {
+    "id": "a9b7228487e7cff3",
+    "artist": "Glabre + Yarostan + Verdun",
+    "date": "2027-02-05T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/club-v2-glabre-yarostan-verdun/",
+    "source": "victoire-2",
+    "genre": "Metal",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/11/fStf4niA.jpeg"
+  },
+  {
     "id": "c55f06d9e630ff1f",
     "artist": "Kyo",
     "date": "2027-02-05T20:00:00",
@@ -10678,6 +12466,18 @@
     "source": "la-machine",
     "genre": "Électro",
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/09/paris-1080x1920-1.jpg"
+  },
+  {
+    "id": "d8c5d40ac056fbbc",
+    "artist": "Léman",
+    "date": "2027-02-05T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/leman-la-cabane-toulouse-cartoucherie/9829",
+    "source": "la-cabane-toulouse",
+    "genre": "Pop",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/2237319eec424bb8214fbc39f6efed29936f8cc6.jpg"
   },
   {
     "id": "fe871b6d4103f998",
@@ -10786,6 +12586,18 @@
     "source": "la-maroquinerie",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6da1596bc36fbe93f5c87c13c25d9cde/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "03217bbcbff74735",
+    "artist": "Bamby",
+    "date": "2027-02-06T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/bamby-06-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Reggae / Dub",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-02-06-bamby-tv_proc.webp"
   },
   {
     "id": "2d8beb1437d2fd80",
@@ -10906,6 +12718,18 @@
     "source": "le-trabendo",
     "genre": "Rock",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-19.jpg"
+  },
+  {
+    "id": "1a43590c104a1b9f",
+    "artist": "The Ocean and A.A. Williams",
+    "date": "2027-02-06T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/the-ocean-and-a-a-williams/",
+    "source": "victoire-2",
+    "genre": "Rock",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/Capture-decran-2026-10-08-120849.png"
   },
   {
     "id": "ab4c2ea8460d1ec4",
@@ -11136,6 +12960,18 @@
     "image_url": null
   },
   {
+    "id": "1626861280870caa",
+    "artist": "The Black Dahlia Murder",
+    "date": "2027-02-09T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/the-black-dahlia-murder/",
+    "source": "le-rex-toulouse",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/09e0f0fb4ee9de683fbac6f3a24200f8/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "1c155f2a71d472bf",
     "artist": "Charlotte Wessels",
     "date": "2027-02-09T20:00:00",
@@ -11158,6 +12994,18 @@
     "source": "accor-arena",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3225757/images/1000/deda49ecd35f799ef2b3fb8c1447d1cc.jpg"
+  },
+  {
+    "id": "0f12699d3c4d6cb3",
+    "artist": "Les Oreilles Rouges",
+    "date": "2027-02-09T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/mar-090227-jeune-public-les-oreilles-rouges-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Chanson",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/090227-concert-jeune-public-rock-les-oreilles-rouges-emergence-le-rio-montauban.jpg"
   },
   {
     "id": "65a914880c293917",
@@ -11316,6 +13164,18 @@
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M22R8R4QAC614AG35R10XY0J.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261201%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261201T184306Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e3df259b0b98b5d18b1ee8c6e6ec1a2d21032a9a602344131bd8d154091caaa"
   },
   {
+    "id": "14f72397ed221516",
+    "artist": "Shred Fest : Obscura & Pestilence & Cryptic Shift & Thus & Dvrk",
+    "date": "2027-02-11T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/shred-fest-obscura-et-pestilence-et-cryptic-shift-et-thus-et-dvrk/",
+    "source": "le-rex-toulouse",
+    "genre": "Metal",
+    "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/172b76ae2fb3419a8376ac081e7afd37.full.image_0.jpg"
+  },
+  {
     "id": "baf394a629c47c5a",
     "artist": "Sophia Stel",
     "date": "2027-02-11T19:30:00",
@@ -11326,6 +13186,18 @@
     "source": "gaite-lyrique",
     "genre": "Pop",
     "image_url": "https://osuny-1b4da.kxcdn.com/qnkloqp1azxnl8n6hqxldmfg7j4j?width=1200&height=0&fit=inside&quality=80"
+  },
+  {
+    "id": "47003f738723dcf5",
+    "artist": "Dynamite Shakers",
+    "date": "2027-02-11T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/dynamite-shakers-toulouse-cabane-cartoucherie/10663",
+    "source": "la-cabane-toulouse",
+    "genre": "Rock",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/9956e93c1ddd7c2ac8e3c008f079d6ec45d49df7.jpg"
   },
   {
     "id": "30a889c6558aaaf1",
@@ -11386,6 +13258,18 @@
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": null
+  },
+  {
+    "id": "ba28cb4cad9a633b",
+    "artist": "NTO",
+    "date": "2027-02-11T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/nto-11-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/07/2027-02-11-nto-tv_proc.webp"
   },
   {
     "id": "11632a7449bc9bd1",
@@ -11652,6 +13536,18 @@
     "image_url": null
   },
   {
+    "id": "8ce7bd01b138633b",
+    "artist": "Revnoir",
+    "date": "2027-02-13T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/revnoir/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://www.alhambra-paris.com/files/125/2605041636010.jpg"
+  },
+  {
     "id": "7d28b0a1faf61302",
     "artist": "Amélie et la Métaphysique des Tubes en Ciné-Concert",
     "date": "2027-02-13T20:00:00",
@@ -11772,6 +13668,18 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/sim-elysee-montmartre-1.jpg"
   },
   {
+    "id": "ccf409fdc40a3ecf",
+    "artist": "Worakls",
+    "date": "2027-02-13T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/worakls-overture-13-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-02-13-worakls.webp"
+  },
+  {
     "id": "aa3fc50709182366",
     "artist": "Young Chang MC",
     "date": "2027-02-13T20:00:00",
@@ -11890,6 +13798,18 @@
     "source": "accor-arena",
     "genre": "Metal",
     "image_url": "https://files.offi.fr/programmation/3305371/images/1000/72302727379c1011a69b02e17ccc897c.png"
+  },
+  {
+    "id": "bede4211df86b2f7",
+    "artist": "Jared James Nichols",
+    "date": "2027-02-15T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/jared-james-nichols/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/374abdea0cd1fa73ad30ab5a2ef9613b/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "8fced3100d567945",
@@ -12264,6 +14184,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8728.jpg"
   },
   {
+    "id": "d4834c6644437139",
+    "artist": "Eloiz",
+    "date": "2027-02-19T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/eloiz/",
+    "source": "le-rex-toulouse",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/388670e4d95cf29c08ba99f4125d6dc5/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "d633efd100862ee7",
     "artist": "Madra Salach",
     "date": "2027-02-19T19:30:00",
@@ -12324,6 +14256,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/92840604af1b73b5a9acd987cb4b4d19/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "942f60807941bc67",
+    "artist": "Jeanjass",
+    "date": "2027-02-19T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/jeanjass-19-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/05/2027-02-19-jeanjass-tv_proc.webp"
+  },
+  {
     "id": "66e2c771510e2338",
     "artist": "Jigitz",
     "date": "2027-02-19T20:00:00",
@@ -12370,6 +14314,18 @@
     "source": "olympia",
     "genre": null,
     "image_url": "https://files.offi.fr/programmation/3214571/images/1000/20284cf142c6ecb7cb601732b334d932.jpg"
+  },
+  {
+    "id": "089c0d934a52c913",
+    "artist": "Passi Live Band + Tanis",
+    "date": "2027-02-19T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/passi/",
+    "source": "victoire-2",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/06/Passi-Ma-BO-©-Fifou-2-1.jpeg"
   },
   {
     "id": "5759f2bcd53e12ce",
@@ -12430,6 +14386,18 @@
     "source": "la-cigale",
     "genre": "Jazz / Soul",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/tk_2027_visuelweb_salle_650x650_cigale-e1791881724421.jpg"
+  },
+  {
+    "id": "4ac8021d97a2d8ec",
+    "artist": "Telling Lies",
+    "date": "2027-02-19T20:00:00",
+    "venue": "Le Cri'Art (IMAJ')",
+    "city": "Auch",
+    "price": null,
+    "url": "https://www.cri-art.fr/event/telling-lies-les-dj-du-son-de-la-nuit/",
+    "source": "le-cri-art",
+    "genre": "Pop",
+    "image_url": "https://www.cri-art.fr/wp-content/uploads/2026/11/telling-lies-1920-800.webp"
   },
   {
     "id": "b60f2050baef14d0",
@@ -12648,6 +14616,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/06/Image-site-Trabendo-8.jpg"
   },
   {
+    "id": "a91e72554714de65",
+    "artist": "Louis Cattelat Arecibo",
+    "date": "2027-02-21T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/louis-cattelat-Toulouse-La-Cabane-2/9821",
+    "source": "la-cabane-toulouse",
+    "genre": "Folk / Monde",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/95590008fa748afe82a5b0f1daef8e6001badf77.jpg"
+  },
+  {
     "id": "34e3646230364d93",
     "artist": "Sheryfa Luna",
     "date": "2027-02-21T20:00:00",
@@ -12756,6 +14736,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/59e9f13dffef6ce3c351d5a929bfb2f5/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "701b1bbadcddb5ab",
+    "artist": "Isïa",
+    "date": "2027-02-23T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/isia/",
+    "source": "le-rex-toulouse",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/1cf5935572bc1b201f43fede1499169a/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "35ec50b7d2b2ea38",
     "artist": "Bach : Passion Selon Saint Jean",
     "date": "2027-02-23T20:00:00",
@@ -12778,6 +14770,18 @@
     "source": "point-ephemere",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/d41487c60ad117007a66953a8baa043e/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "f1585849c1bb2cbf",
+    "artist": "Henge + Destijl",
+    "date": "2027-02-23T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/henge-destijl-23-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-02-23-henge.webp"
   },
   {
     "id": "b53429e5a8da4ef9",
@@ -12852,6 +14856,18 @@
     "image_url": null
   },
   {
+    "id": "65f088eece85af9a",
+    "artist": "Yves Jamait",
+    "date": "2027-02-23T20:30:00",
+    "venue": "Salle Nougaro",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://sallenougaro.com/spectacle/yves-jamait/",
+    "source": "salle-nougaro",
+    "genre": "Chanson",
+    "image_url": "https://sallenougaro.com/wp-content/uploads/2026/06/Yves-Jamait.png"
+  },
+  {
     "id": "31f60de727dc57b1",
     "artist": "Charli Xcx",
     "date": "2027-02-24T19:30:00",
@@ -12862,6 +14878,18 @@
     "source": "accor-arena",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3358221/images/1000/cbb6dbf4444d5a0b712f07ff47d1504c.jpg"
+  },
+  {
+    "id": "4224b239af3b29bd",
+    "artist": "Noé Presznow",
+    "date": "2027-02-24T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/noe-presznow/",
+    "source": "le-rex-toulouse",
+    "genre": "Chanson",
+    "image_url": null
   },
   {
     "id": "1a14f566597a90b4",
@@ -12912,6 +14940,18 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/warhaus-trianon.jpg"
   },
   {
+    "id": "2a4d27719a9e12b7",
+    "artist": "Paolo.",
+    "date": "2027-02-25T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/paolo-/",
+    "source": "le-rex-toulouse",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/2d2c5dffebb3e71d9c9118481016fa49/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "1f229759a0a689f5",
     "artist": "Gaëtan Roussel",
     "date": "2027-02-25T20:00:00",
@@ -12948,6 +14988,18 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/myra-trianon.jpg"
   },
   {
+    "id": "86dbfc386a01796f",
+    "artist": "Noé Preszow",
+    "date": "2027-02-25T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/noe-preszow-25-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-02-25-noepreszow.webp"
+  },
+  {
     "id": "7f31de10740ae512",
     "artist": "Wishy",
     "date": "2027-02-25T20:00:00",
@@ -12958,6 +15010,18 @@
     "source": "point-ephemere",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/334ca7facaef9f0ef7e1098534998688/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "6f3f1e59f9b211ca",
+    "artist": "Ala.ni",
+    "date": "2027-02-25T20:30:00",
+    "venue": "Salle Nougaro",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://sallenougaro.com/spectacle/ala-ni/",
+    "source": "salle-nougaro",
+    "genre": "Jazz / Soul",
+    "image_url": "https://sallenougaro.com/wp-content/uploads/2026/06/ALA.NI_.png"
   },
   {
     "id": "e17ad1aa47d01830",
@@ -12994,6 +15058,18 @@
     "source": "backstage-btm",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6fe5a88ddf69bbaa27a72239ec5f74cc/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "da27207deefaf0d3",
+    "artist": "Cachemire + La Phaze + Bob’s Not Dead",
+    "date": "2027-02-26T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/tournee-du-coeur-cachemire-la-phaze-bobs-not-dead/",
+    "source": "victoire-2",
+    "genre": "Rock",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/11/carre.png"
   },
   {
     "id": "fddeebdbdf33e2b9",
@@ -13042,6 +15118,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3593c70682adb26675c8ac89583a400d/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "e20a7f2528b15061",
+    "artist": "Johnny Jane",
+    "date": "2027-02-26T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/johnny-jane-26-fevrier-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-02-26-johnntjane-tv_proc.webp"
   },
   {
     "id": "37e94aa2fb500508",
@@ -13236,6 +15324,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/03e5c2e41dc6dd55fcde47bd6b217349/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "b368c873913299b0",
+    "artist": "Frs Taga",
+    "date": "2027-02-27T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/frs-taga/",
+    "source": "le-sonambule",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/FRS-TAGA-4-c-FIFOU.jpeg"
+  },
+  {
     "id": "f779c842696362d4",
     "artist": "Hesse Kassel",
     "date": "2027-02-27T20:00:00",
@@ -13246,6 +15346,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/0b757cc4063467cdf3292cb2c8fa26ae/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "d23036397c8053a7",
+    "artist": "Johnny Jane",
+    "date": "2027-02-27T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/johnny-jane-toulouse-cabane-cartoucherie/8915",
+    "source": "la-cabane-toulouse",
+    "genre": "Pop",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/69369057a7129f5d6307e8da8cfb358bfd741a47.png"
   },
   {
     "id": "e6cdadb0f47dff8e",
@@ -13366,6 +15478,30 @@
     "source": "arkea-arena",
     "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Magic_System_a8cd86a7cf.jpg"
+  },
+  {
+    "id": "330e46e7d1e2f552",
+    "artist": "Mahé s'Installe",
+    "date": "2027-02-28T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/mahe-toulouse-la-cabane-cartoucherie/9717",
+    "source": "la-cabane-toulouse",
+    "genre": null,
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/5e0186a13b4f49d16afe081bbec8937c1f547e57.jpg"
+  },
+  {
+    "id": "6320e5bf4ce55b07",
+    "artist": "Mehdi Djaadi Couleur Framboise",
+    "date": "2027-02-28T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/mehdi-emmanuel-djaadi-toulouse-cabane-cartoucherie/8735",
+    "source": "la-cabane-toulouse",
+    "genre": "Électro",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/4009b6fb55b70e099e59bd1c885ccf5eccbdb007.jpg"
   },
   {
     "id": "dd3dcc97fbb9d6e3",
@@ -13800,6 +15936,42 @@
     "image_url": "https://linconnue.fr/wp-content/uploads/2026/09/c-Eloise-Decazes-1.jpg"
   },
   {
+    "id": "000fc287d4a36874",
+    "artist": "TeddyBear",
+    "date": "2027-03-04T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/teddybear-event-37769/",
+    "source": "paloma-nimes",
+    "genre": "Pop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/09/04-c-eric-scaggiante.jpg"
+  },
+  {
+    "id": "de876450811dbcc5",
+    "artist": "Typhee",
+    "date": "2027-03-04T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/typhee-04-mars-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-03-04-typhee.webp"
+  },
+  {
+    "id": "22648ff09bbf8b75",
+    "artist": "Astéréotypie",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-05-03-27-asterotypie/",
+    "source": "les-docks-cahors",
+    "genre": "Rock",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/04/Astereotypie-lotobus-1000x600.jpg"
+  },
+  {
     "id": "5a9d426d0169436b",
     "artist": "Bach au Cinéma",
     "date": "2027-03-05T20:00:00",
@@ -13824,6 +15996,18 @@
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/chris-hopkins-galerie-image-1536x725.webp?h=38c26aa1&itok=uVmeZ2QI"
   },
   {
+    "id": "bffe795c360bf98a",
+    "artist": "Dynamite Shakers",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/05-03-2027",
+    "source": "lo-bolegason",
+    "genre": "Rock",
+    "image_url": "http://www.bolegason.org/images/fev_juin_2027/thumb_mars-27-dynamite-shakersjulien-guillet-4-250px.jpg"
+  },
+  {
     "id": "03606009e4d2abfb",
     "artist": "High Fade",
     "date": "2027-03-05T20:00:00",
@@ -13834,6 +16018,18 @@
     "source": "le-trabendo",
     "genre": "Rock",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo-1.png"
+  },
+  {
+    "id": "3653df8518de8ef8",
+    "artist": "Jeanjass",
+    "date": "2027-03-05T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/jeanjass-toulouse-cabane-cartoucherie/8937",
+    "source": "la-cabane-toulouse",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/6181aec9cf79c492647e71d7f8cdc1cd20d68764.jpg"
   },
   {
     "id": "94793d63105d2760",
@@ -13858,6 +16054,30 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c88eb62eac1bf63898b0d9b12ceeb5cc/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "3d735153dd051c3d",
+    "artist": "Le p’Tit Festival",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/le-ptit-festival-2027/",
+    "source": "le-sonambule",
+    "genre": null,
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/IMG_7049.jpg"
+  },
+  {
+    "id": "b93f2edb96c1bae6",
+    "artist": "Makala",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/makala-05-mars-2027/",
+    "source": "rockstore",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-03-15-makala.webp"
   },
   {
     "id": "8fea387721b0b0d5",
@@ -13894,6 +16114,18 @@
     "source": "le-trianon",
     "genre": "Pop",
     "image_url": "https://www.letrianon.fr/wp-content/uploads/saint-etienne-trianon.jpg"
+  },
+  {
+    "id": "1e318c46263de78e",
+    "artist": "Sam Sauvage",
+    "date": "2027-03-05T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/sam-sauvage-event-36577/",
+    "source": "paloma-nimes",
+    "genre": "Pop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/02/capture-decran-2026-02-06-a-12.38.37.png"
   },
   {
     "id": "ab355f50475babf2",
@@ -13944,6 +16176,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8746.jpg"
   },
   {
+    "id": "033b7dcbd472a058",
+    "artist": "Elvett + La Strega",
+    "date": "2027-03-05T21:00:00",
+    "venue": "Le Jam",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://www.lejam.com/elvett-le-05-03-zn-production-presente/",
+    "source": "le-jam-montpellier",
+    "genre": "Pop",
+    "image_url": "https://www.lejam.com/wp-content/uploads/270305-Banniere-site-web.jpg"
+  },
+  {
     "id": "863baa28d170f33e",
     "artist": "Souffle au Féminin",
     "date": "2027-03-06T11:00:00",
@@ -13954,6 +16198,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "37ec785e48b659b9",
+    "artist": "Chapelier Fou",
+    "date": "2027-03-06T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/chapelier-fou/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/01bf11fc7980ea2f5afc085476d7b7db/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "d968cf6455d9c723",
@@ -13990,6 +16246,30 @@
     "source": "la-marbrerie",
     "genre": "Rock",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/07/Ramo-6Mars26-1080.png"
+  },
+  {
+    "id": "02b5c5a256bd58b1",
+    "artist": "Les Wriggles",
+    "date": "2027-03-06T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/les-wriggles-06-mars-2027/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/03/2027-03-06-wriggles-tv.webp"
+  },
+  {
+    "id": "e55354d516d41f46",
+    "artist": "Lewis OfMan",
+    "date": "2027-03-06T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/lewis-ofman-2-event-37248/",
+    "source": "paloma-nimes",
+    "genre": "Électro",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/05/lewis-ofman_photo-by-obsolete-6-scaled.jpg"
   },
   {
     "id": "7a63042a67263f25",
@@ -14100,6 +16380,30 @@
     "image_url": null
   },
   {
+    "id": "fbbf84d5373a0005",
+    "artist": "Møl & Guest",
+    "date": "2027-03-07T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/mol-et-guest/",
+    "source": "le-rex-toulouse",
+    "genre": "Metal",
+    "image_url": null
+  },
+  {
+    "id": "2a57dad3130ff298",
+    "artist": "Aupinard",
+    "date": "2027-03-07T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/aupinard-event-37692/",
+    "source": "paloma-nimes",
+    "genre": "Jazz / Soul",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/09/cover-tour-scaled.jpeg"
+  },
+  {
     "id": "1109ba3ba1b75fc8",
     "artist": "Chanpan",
     "date": "2027-03-07T20:00:00",
@@ -14158,6 +16462,18 @@
     "source": "zenith-paris",
     "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69cea11c46eb1776439123.jpg"
+  },
+  {
+    "id": "49f26287695948b6",
+    "artist": "Marlene Schaff a Queen Is Born",
+    "date": "2027-03-07T20:00:00",
+    "venue": "La Cabane",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://lacabane.bleucitron.net/reserver/marlene-schaff-toulouse-cabane-cartoucherie/9241",
+    "source": "la-cabane-toulouse",
+    "genre": "Pop",
+    "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/a9bafe994122890097945ea70e99eb64a9a61793.png"
   },
   {
     "id": "12aa160fd327cf13",
@@ -14290,6 +16606,18 @@
     "source": "new-morning",
     "genre": "Rock",
     "image_url": "https://www.newmorning.com/photos/evenements/hd/8054.jpg"
+  },
+  {
+    "id": "c90ee3905008d4a6",
+    "artist": "Felhur X Andro",
+    "date": "2027-03-09T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/felhur-x-andro/",
+    "source": "le-rex-toulouse",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/affiche-felhuretandro-7794-scaled-e1789656496947.jpg"
   },
   {
     "id": "2bf42c88343403a0",
@@ -14532,6 +16860,30 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/532-field_illustration_id-1793379139.jpg?h=9eb0d413&itok=ehh3X1KV"
   },
   {
+    "id": "ebab975830ea27bc",
+    "artist": "Sarah Mccoy",
+    "date": "2027-03-10T20:30:00",
+    "venue": "Salle Nougaro",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://sallenougaro.com/spectacle/sarah-mccoy-2/",
+    "source": "salle-nougaro",
+    "genre": "Jazz / Soul",
+    "image_url": "https://sallenougaro.com/wp-content/uploads/2026/06/Sarah-McCoy.png"
+  },
+  {
+    "id": "6aefd50536610323",
+    "artist": "K. Maro",
+    "date": "2027-03-11T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/k-maro/",
+    "source": "le-rex-toulouse",
+    "genre": "Pop",
+    "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8511.jpg"
+  },
+  {
     "id": "82762c49fd5f3761",
     "artist": "Antoine Assayas",
     "date": "2027-03-11T20:00:00",
@@ -14592,6 +16944,18 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/coilguns-27-atabal-concert-biarritz.jpg"
   },
   {
+    "id": "e8393e160f13ca9d",
+    "artist": "Debout sur le Zinc",
+    "date": "2027-03-11T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/debout-sur-le-zinc-11-mars-2027/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-03-11dslz.webp"
+  },
+  {
     "id": "94a3859d1782430c",
     "artist": "Hippocampe Fou Felhur X Andro",
     "date": "2027-03-11T20:00:00",
@@ -14602,6 +16966,18 @@
     "source": "les-abattoirs-cognac",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/07/rs-1080x1350-1.jpg"
+  },
+  {
+    "id": "4499efb5b47a88bb",
+    "artist": "La Rue Kétanou",
+    "date": "2027-03-11T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/la-rue-ketanou-2-event-37323/",
+    "source": "paloma-nimes",
+    "genre": "Chanson",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/06/photo-lrk-copyright-helene-bozzi-artwork-kouakou-scaled.jpg"
   },
   {
     "id": "031ad76638bf260f",
@@ -14650,6 +17026,18 @@
     "source": "new-morning",
     "genre": "Jazz / Soul",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8727.jpg"
+  },
+  {
+    "id": "8a6518c15840f398",
+    "artist": "Lescop",
+    "date": "2027-03-12T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/lescop/",
+    "source": "le-rex-toulouse",
+    "genre": "Pop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5427-carre-945.jpg"
   },
   {
     "id": "d8ccae1589d6cfd9",
@@ -14748,6 +17136,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_462276cba5.jpg"
   },
   {
+    "id": "461c93c28d21778e",
+    "artist": "Grupo Compay Segundo",
+    "date": "2027-03-12T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/vend-120327-grupo-compay-segundo-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/270312-concert-jgrupo-compay-segundo-salsa-son-cubano-world-music-emergence-le-rio-grande-montauban.jpg"
+  },
+  {
     "id": "361ad202ee6f659d",
     "artist": "Hoshi",
     "date": "2027-03-12T20:00:00",
@@ -14808,6 +17208,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/aa1b573062f715d3f1ce502498712582/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "325027a1c7b1e43b",
+    "artist": "Skip the Use + Supreme Nightclub",
+    "date": "2027-03-12T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/skip-the-use-4-event-37167/",
+    "source": "paloma-nimes",
+    "genre": "Rock",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/05/-copyright-nicko-guihal-2-scaled.jpg"
+  },
+  {
     "id": "ece29ad58a763a3b",
     "artist": "Steinza",
     "date": "2027-03-12T20:00:00",
@@ -14854,6 +17266,18 @@
     "source": "la-cigale",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/03/2_1080x1350-assassin-la-cigale-c-sixtine-raider.jpg"
+  },
+  {
+    "id": "f2dabb13a69f717d",
+    "artist": "Michel Hubert",
+    "date": "2027-03-13T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/michel-hubert/",
+    "source": "le-rex-toulouse",
+    "genre": "Chanson",
+    "image_url": "https://dice-media.imgix.net/attachments/2026-07-08/80f43d6e-7894-4f37-a9f2-36b643d373ee.jpg?rect=0%2C450%2C2250%2C1350&w=1300&h=630&auto=compress"
   },
   {
     "id": "088d484538d14caf",
@@ -14914,6 +17338,18 @@
     "source": "grand-rex",
     "genre": "Folk / Monde",
     "image_url": "http://www.legrandrex.com/images/evenements/Sanstitre_0.png"
+  },
+  {
+    "id": "45c90e00f2c48224",
+    "artist": "Family Values",
+    "date": "2027-03-13T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/family-values-13-mars-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-03-13-earlymaggots.webp"
   },
   {
     "id": "56de8f3331d02ea1",
@@ -15012,6 +17448,30 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/au-fil-des-voix-trianon-2.jpg"
   },
   {
+    "id": "ecb0f7ae7cf27864",
+    "artist": "Mpl",
+    "date": "2027-03-13T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/mpl-event-37871/",
+    "source": "paloma-nimes",
+    "genre": "Chanson",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/09/a-prioriser_mpl_4435_def-scaled.jpg"
+  },
+  {
+    "id": "a8b29cdd464953a9",
+    "artist": "Super Parquet + Cridatz",
+    "date": "2027-03-13T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/bal-electro-super-parquet-cridatz/",
+    "source": "victoire-2",
+    "genre": "Électro",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/PHOTO-Press-3-©-Ben-Pi-scaled.jpg"
+  },
+  {
     "id": "9e1c040724a1bc39",
     "artist": "The Dead Daisies feat. Kelly Hansen",
     "date": "2027-03-13T20:00:00",
@@ -15084,6 +17544,18 @@
     "image_url": null
   },
   {
+    "id": "7a6b2e6f754971d8",
+    "artist": "Fat Dog",
+    "date": "2027-03-14T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/fat-dog-14-mars-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-03-14-fatdog.webp"
+  },
+  {
     "id": "495857b54f3830e6",
     "artist": "Jorge Vercillo",
     "date": "2027-03-14T20:00:00",
@@ -15142,6 +17614,18 @@
     "source": "la-sirene",
     "genre": "Rock",
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5469-carre-953.jpg"
+  },
+  {
+    "id": "0315d5eda6d276f7",
+    "artist": "High Fade",
+    "date": "2027-03-15T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/high-fade-event-37698/",
+    "source": "paloma-nimes",
+    "genre": "Rock",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/09/press-photo-7-scaled.jpg"
   },
   {
     "id": "8c9451a5d8573240",
@@ -15360,6 +17844,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/1080x1080-neutre.jpg"
   },
   {
+    "id": "3d074fb653e9cc5c",
+    "artist": "Marguerite",
+    "date": "2027-03-17T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/marguerite-event-37122/",
+    "source": "paloma-nimes",
+    "genre": "Chanson",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/04/-copyright-mg_marguerite_guerir_tournée-hd-tournee-scaled-e1777044856821.jpg"
+  },
+  {
     "id": "c64b43ef9dce6a74",
     "artist": "Passenger",
     "date": "2027-03-17T20:00:00",
@@ -15454,6 +17950,18 @@
     "source": "backstage-btm",
     "genre": "Metal",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/54754ee1854b2e95ff8abcf9bea72cd8/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "05f3872dc7b98952",
+    "artist": "H Jeunecrack",
+    "date": "2027-03-18T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/h-jeunecrack-18-mars-2027/",
+    "source": "rockstore",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-03-18-hjeunecrack.webp"
   },
   {
     "id": "f5c1d08f320c0613",
@@ -15576,6 +18084,18 @@
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-06/dominique-a-2024-dscf7382-scaled.jpg?h=e7cd8a31&itok=Q4vYl10V"
   },
   {
+    "id": "4ae2b014e421fd52",
+    "artist": "Houle + Cân Bardd + Galibot",
+    "date": "2027-03-19T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/houle-can-bardd-galibot/",
+    "source": "le-rex-toulouse",
+    "genre": "Metal",
+    "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/10/houle-paris-header.png"
+  },
+  {
     "id": "d6f89fcafc210faf",
     "artist": "Alain Chamfort – Chamfort Temps Forts",
     "date": "2027-03-19T20:00:00",
@@ -15660,6 +18180,18 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5272-carre-911.jpg"
   },
   {
+    "id": "c18682903d9f0906",
+    "artist": "Isaac Delusion",
+    "date": "2027-03-19T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/isaac-delusion-19-mars-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-03-19-isaacdelusion.webp"
+  },
+  {
     "id": "bee2ef878a5671b2",
     "artist": "Madam",
     "date": "2027-03-19T20:00:00",
@@ -15684,6 +18216,30 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2611271050000.png"
   },
   {
+    "id": "2480183a3b16bfdc",
+    "artist": "Oria",
+    "date": "2027-03-19T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/oria/",
+    "source": "victoire-2",
+    "genre": "Chanson",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/MEV-ORIA-1-web.jpg"
+  },
+  {
+    "id": "3b70759825eb6cee",
+    "artist": "Piche",
+    "date": "2027-03-19T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/piche-event-37086/",
+    "source": "paloma-nimes",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/04/piche-copyright-meryem-papillon-scaled.jpg"
+  },
+  {
     "id": "85b5c13d7cb2a270",
     "artist": "Pony Pony Run Run",
     "date": "2027-03-19T20:00:00",
@@ -15694,6 +18250,18 @@
     "source": "le-trianon",
     "genre": "Pop",
     "image_url": "https://www.letrianon.fr/wp-content/uploads/pony-pony-run-run-trianon.jpg"
+  },
+  {
+    "id": "7ade456198e07dbc",
+    "artist": "Raul Midón",
+    "date": "2027-03-19T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/raul-midon/",
+    "source": "le-sonambule",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/Raul-Midon-Head-ShotK.Midon_.jpeg"
   },
   {
     "id": "fe850af82a6b4c96",
@@ -15792,6 +18360,18 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5305-carre-921.jpg"
   },
   {
+    "id": "d9c8f5e2ef5a8251",
+    "artist": "Girls in Hawaii",
+    "date": "2027-03-20T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/girls-in-hawaii-event-37744/",
+    "source": "paloma-nimes",
+    "genre": "Rock",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/09/girls-in-hawaii-copyright-simon-vanrie_012-scaled.jpg"
+  },
+  {
     "id": "4d8fea90fae9ad14",
     "artist": "Hazlett",
     "date": "2027-03-20T20:00:00",
@@ -15874,6 +18454,18 @@
     "source": "supersonic",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/1a1b142f4e34069e7a42bb930af0f834/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "1899354f0266b5ad",
+    "artist": "Wamen",
+    "date": "2027-03-20T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/wamen/",
+    "source": "victoire-2",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/20.03.27_Wamen_Montpellier-Victoire2_Vertical_1080x1440.jpg"
   },
   {
     "id": "71f115a603a3153b",
@@ -16128,6 +18720,18 @@
     "image_url": "https://files.offi.fr/programmation/3169723/images/1000/457461718df3fe3f7c6286c6f497c375.jpg"
   },
   {
+    "id": "c8c12018bcb0e23c",
+    "artist": "Dea Matrona",
+    "date": "2027-03-24T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/dea-matrona/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/07/Image-site-Trabendo.jpg"
+  },
+  {
     "id": "69f989cfd80fa8e3",
     "artist": "Angelique Kidjo and Youssou Ndour",
     "date": "2027-03-24T20:00:00",
@@ -16344,6 +18948,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/08/Image-site-Trabendo-1.jpg"
   },
   {
+    "id": "db6e96123864fe70",
+    "artist": "Pony Pony Run Run",
+    "date": "2027-03-25T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/pony-pony-run-run-25-mars-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/08/2027-03-25-ponyponyrunrun-tv_proc.webp"
+  },
+  {
     "id": "6bb9c600e4768efd",
     "artist": "Ruby Haunt + Honey i’M Home",
     "date": "2027-03-25T20:00:00",
@@ -16354,6 +18970,18 @@
     "source": "badaboum",
     "genre": "Rock",
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/09/SHOTGUN_RUBYHAUNT_PARIS.jpg"
+  },
+  {
+    "id": "104502a3b367aa4e",
+    "artist": "Sinclair + Section Ouais",
+    "date": "2027-03-25T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/jeu-250327-sinclair-section-ouais-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Pop",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/270325-concert-sinclair-section-ouais-groove-funk-pop-emergence-le-rio-grande-montauban.jpg"
   },
   {
     "id": "4912cf55a219b3e6",
@@ -16416,6 +19044,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8731.jpg"
   },
   {
+    "id": "dfc7b78839dd9de3",
+    "artist": "Wamen",
+    "date": "2027-03-26T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/wamen/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/2dee3518a94c248de7dd4aa80e11f1eb775d84f8.jpg"
+  },
+  {
     "id": "a8688f89a8932f02",
     "artist": "All Good 002 – Hunee + Guests",
     "date": "2027-03-26T20:00:00",
@@ -16438,6 +19078,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/96db5deda8f79a4aac8e23a427b685bc/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "739f2768afadb091",
+    "artist": "Eva",
+    "date": "2027-03-26T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/eva-2-event-37680/",
+    "source": "paloma-nimes",
+    "genre": "Pop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/08/eva-margaux-piette-_mg_0045.jpg-scaled.jpeg"
   },
   {
     "id": "72850f0804f881b9",
@@ -16512,6 +19164,18 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5427-carre-945.jpg"
   },
   {
+    "id": "f8977c65947b4108",
+    "artist": "Manu Lanvin",
+    "date": "2027-03-26T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/manu-lanvin-26-mars-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-03-26-manulanvin.webp"
+  },
+  {
     "id": "505dd953037ada54",
     "artist": "St Graal",
     "date": "2027-03-26T20:00:00",
@@ -16522,6 +19186,18 @@
     "source": "olympia",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3169724/images/1000/334027c5c6b7378239963c11e5ef7d45.png"
+  },
+  {
+    "id": "1917120ffd2f3455",
+    "artist": "Trois Cafés Gourmands",
+    "date": "2027-03-26T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-26-03-27-trois-cafes-gourmands-font-une-pause-aux-docks/",
+    "source": "les-docks-cahors",
+    "genre": "Pop",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/10/visuel-a-prioriser-1000x600.jpg"
   },
   {
     "id": "990a7e3be4bd0bf0",
@@ -16560,6 +19236,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/526-field_illustration_id-1790954768.jpg?h=b25f87a8&itok=5hyNUXur"
   },
   {
+    "id": "1fe79c8614a3c271",
+    "artist": "Adèle Castillon",
+    "date": "2027-03-27T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/adele-castillon-2-event-37114/",
+    "source": "paloma-nimes",
+    "genre": "Pop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/04/adele-castillon-1340x2011-40x60-1-scaled-e1776844434192.jpg"
+  },
+  {
     "id": "ca3906759d40622a",
     "artist": "Brooke Combe",
     "date": "2027-03-27T20:00:00",
@@ -16570,6 +19258,18 @@
     "source": "la-bellevilloise",
     "genre": "Pop",
     "image_url": "https://www.labellevilloise.com/uploads/2026/10/60275f7b-f7ba-490e-8d2b-19f49426d2c6.jpg"
+  },
+  {
+    "id": "729ed0f3073a7163",
+    "artist": "Canibal Dandies & Just Swingin’",
+    "date": "2027-03-27T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/soiree-swing-2/",
+    "source": "le-sonambule",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/SWING_SONAMBULE_@elledudvisuals26-37.jpeg"
   },
   {
     "id": "71008cf82e36075c",
@@ -16704,6 +19404,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/04/colonel-1.jpg"
   },
   {
+    "id": "cca6f4c9f438787e",
+    "artist": "Hooverphonic + Noémie Wolfs",
+    "date": "2027-03-28T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/hooverphonic-noemie-wolfs-28-mars-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-03-28-hooverphonic-tv_proc.webp"
+  },
+  {
     "id": "4f191ceb0bac2232",
     "artist": "SDM",
     "date": "2027-03-28T20:00:00",
@@ -16788,6 +19500,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/ge-600x600-1.png"
   },
   {
+    "id": "35060ecff9bfec71",
+    "artist": "Lou Sonata",
+    "date": "2027-03-30T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/lou-sonata-concert-dessine-30-mars-2027/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-03-30-lou-sonata-tv_proc.webp"
+  },
+  {
     "id": "cbe2190577f3c51a",
     "artist": "Teddy Swims",
     "date": "2027-03-30T20:00:00",
@@ -16798,6 +19522,18 @@
     "source": "accor-arena",
     "genre": "Jazz / Soul",
     "image_url": "https://files.offi.fr/programmation/3331955/images/1000/b59779982c6331bf2da552fdd2c4b2a1.png"
+  },
+  {
+    "id": "3642070a29b4f376",
+    "artist": "The Muse Experience",
+    "date": "2027-03-30T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/the-muse-experience-30-mars-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/04/2027-03-20-museexp-tv_proc.webp"
   },
   {
     "id": "1a1d045c7baa19aa",
@@ -16908,6 +19644,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8523.jpg"
   },
   {
+    "id": "23f972ebc5bb7db7",
+    "artist": "Lowey",
+    "date": "2027-04-01T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/lowey/",
+    "source": "le-rex-toulouse",
+    "genre": "Pop",
+    "image_url": "https://www.alhambra-paris.com/files/125/2609231748020.png"
+  },
+  {
     "id": "c43d5bfdc2ce2b61",
     "artist": "Belako",
     "date": "2027-04-01T20:00:00",
@@ -16920,6 +19668,18 @@
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/285-field_illustration_id-1793269816.jpg?h=77a3f137&itok=ILOXzNxI"
   },
   {
+    "id": "880a9eff5119ea4d",
+    "artist": "Biga*ranx",
+    "date": "2027-04-01T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/biga-ranx-event-38395/",
+    "source": "paloma-nimes",
+    "genre": "Reggae / Dub",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/11/biga-france-tour-story.png"
+  },
+  {
     "id": "1c8f9188f28fdc6c",
     "artist": "Christophe Maé",
     "date": "2027-04-01T20:00:00",
@@ -16930,6 +19690,18 @@
     "source": "arkea-arena",
     "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Christophe_Mae_aa27138f4d.jpg"
+  },
+  {
+    "id": "0cef3afbd57be64f",
+    "artist": "Dynamite Shakers",
+    "date": "2027-04-01T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/dynamite-shakers/",
+    "source": "victoire-2",
+    "genre": "Rock",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/DYNAMITE-SHAKERS-ICP-STUDIO-SHOOT-1-sur-1-6-scaled.jpg"
   },
   {
     "id": "4f940200ce9a4ae3",
@@ -17028,6 +19800,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-09/ROVER_3683_web.jpg?h=8888850f&itok=7MM1Enh8"
   },
   {
+    "id": "c374d423438ca388",
+    "artist": "Lushe",
+    "date": "2027-04-02T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/lushe/",
+    "source": "le-rex-toulouse",
+    "genre": "Pop",
+    "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/629ad712-2e19-42d2-94f3-36d25af59af4.jpg?width=1200&height=630&quality=85&resize=cover"
+  },
+  {
     "id": "07733e52430b1b12",
     "artist": "Aldebert",
     "date": "2027-04-02T20:00:00",
@@ -17062,6 +19846,18 @@
     "source": "olympia",
     "genre": "Reggae / Dub",
     "image_url": "https://files.offi.fr/programmation/3308672/images/1000/c2596a8eb22970ed59a1337f839b4a28.jpg"
+  },
+  {
+    "id": "eee619d717c363c5",
+    "artist": "Nach, l’Âme Électronique",
+    "date": "2027-04-02T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/nach/",
+    "source": "victoire-2",
+    "genre": "Électro",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/10/NACH-Marina_Viguier6-web.jpg"
   },
   {
     "id": "1255da505375153b",
@@ -17220,6 +20016,42 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a476e24285f074437a2445b9da48c37b/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "f0894413789c43fb",
+    "artist": "Madame Arthur",
+    "date": "2027-04-03T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/madame-arthur-03-avril-2027/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-04-03-madamearthur2-tv_proc.webp"
+  },
+  {
+    "id": "f0566facda2b0dd5",
+    "artist": "Rodrigo Y Gabriela + Midori Jaeger",
+    "date": "2027-04-03T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/rodrigo-y-gabriela-2-event-37298/",
+    "source": "paloma-nimes",
+    "genre": "Folk / Monde",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/06/copy-of-announce_wide-scaled.jpg"
+  },
+  {
+    "id": "400e814175a1e413",
+    "artist": "Rover",
+    "date": "2027-04-03T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/rover/",
+    "source": "victoire-2",
+    "genre": "Chanson",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/09/ROVER_3683-1-scaled.jpg"
+  },
+  {
     "id": "5d43d74dae0d790a",
     "artist": "Sophie Hunger",
     "date": "2027-04-03T20:00:00",
@@ -17242,6 +20074,18 @@
     "source": "la-defense-arena",
     "genre": "Pop",
     "image_url": null
+  },
+  {
+    "id": "8853288e1325d808",
+    "artist": "Syd Matters",
+    "date": "2027-04-03T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/syd-matters-event-37274/",
+    "source": "paloma-nimes",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/4686ccb2926e5469f8db4e6b1ebcfbfd/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "32cf43200c704d2b",
@@ -17400,6 +20244,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a8d75b776e60273736457.jpg"
   },
   {
+    "id": "17277cf00906f3f3",
+    "artist": "Jeanne Added",
+    "date": "2027-04-07T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/jeanne-added-3-event-37911/",
+    "source": "paloma-nimes",
+    "genre": "Électro",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/10/photo_ja_by_eliot-_jeanjean_0597def-scaled.jpg"
+  },
+  {
     "id": "145e4fef5c73ced9",
     "artist": "Moha Mmz",
     "date": "2027-04-07T20:00:00",
@@ -17520,6 +20376,18 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/peter-hook-27-atabal-concert-biarritz.jpg"
   },
   {
+    "id": "a5e6e78af1d459ea",
+    "artist": "Zélie",
+    "date": "2027-04-08T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/zelie-08-avril-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/05/2027-04-08-zelie-tv_proc.webp"
+  },
+  {
     "id": "53db82f74065de2a",
     "artist": "Antimatter + Sleeping Pulse",
     "date": "2027-04-09T19:30:00",
@@ -17532,6 +20400,30 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6c12fe19e679449664d54a628e3a1994/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "cb3c7c6b0448102b",
+    "artist": "Komodor & Witchorious",
+    "date": "2027-04-09T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/komodor-et-witchorious/",
+    "source": "le-rex-toulouse",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
+    "id": "88b99b8639269bca",
+    "artist": "Assassin",
+    "date": "2027-04-09T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/assassin-09-avril-2027/",
+    "source": "rockstore",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/04/2027-04-09-assassin-tv_proc.webp"
+  },
+  {
     "id": "55825a15ee3ac164",
     "artist": "Dragonforce",
     "date": "2027-04-09T20:00:00",
@@ -17542,6 +20434,18 @@
     "source": "bataclan",
     "genre": "Metal",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_6f7c00b6de.jpg"
+  },
+  {
+    "id": "1f48871133c0e66e",
+    "artist": "Dynamite Shakers + Madam + Underground Therapy",
+    "date": "2027-04-09T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/vend-090427-dynamite-shakers-madam-underground-therapy-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Rock",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/090427-concert-dynamite-shakers-madam-underground-therapy-rock-garage-emergence-le-rio-montauban.jpg"
   },
   {
     "id": "f1baebcd27064906",
@@ -17868,6 +20772,18 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5484-carre-956.jpg"
   },
   {
+    "id": "da23d7a4eedf9203",
+    "artist": "Hang Massive",
+    "date": "2027-04-11T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/hang-massive/",
+    "source": "victoire-2",
+    "genre": "Électro",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/09/artists_hang_massive_25032020085859.jpg"
+  },
+  {
     "id": "08205813aea927ff",
     "artist": "Niska",
     "date": "2027-04-11T20:00:00",
@@ -17998,6 +20914,18 @@
     "source": "le-cafemusic",
     "genre": "Rock",
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/jc_griffith-8.jpg?h=2be528a8&itok=h7lfrh8f"
+  },
+  {
+    "id": "cda33a7dd9ede75a",
+    "artist": "Ghinzu",
+    "date": "2027-04-14T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/ghinzu-14-avril-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-04-14-ghinzu.webp"
   },
   {
     "id": "af9f3cb82f149007",
@@ -18192,6 +21120,18 @@
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/f4eb4214-850c-4212-b8c8-f6f38e6802a2.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
+    "id": "69b4ebb3203664dd",
+    "artist": "Vitalic",
+    "date": "2027-04-16T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/vitalic-3-event-38231/",
+    "source": "paloma-nimes",
+    "genre": "Électro",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/11/21_08_2026_mjd_vitalic_vertica_press1257_2-at-marcello-junior-dino-scaled.jpg"
+  },
+  {
     "id": "18dbff4f6c4bf654",
     "artist": "Mpl",
     "date": "2027-04-16T20:30:00",
@@ -18276,6 +21216,18 @@
     "image_url": "https://files.offi.fr/programmation/3254655/images/1000/5008b7d6d3b288cf9e757efc04e2d116.jpg"
   },
   {
+    "id": "28b03cdbff95dfd3",
+    "artist": "Marcus Gad",
+    "date": "2027-04-17T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/marcus-gad-17-avril-2027/",
+    "source": "rockstore",
+    "genre": "Reggae / Dub",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-04-17-marcusgad.webp"
+  },
+  {
     "id": "ce65564b82bb9b81",
     "artist": "Ninajirachi",
     "date": "2027-04-17T20:00:00",
@@ -18286,6 +21238,18 @@
     "source": "bataclan",
     "genre": "Électro",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1080x1080_2_c336aea390.jpg"
+  },
+  {
+    "id": "1a2354638dfe8182",
+    "artist": "Rakoon + Roots Raid feat. Little R + Bakû",
+    "date": "2027-04-17T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/rakoon-roots-raid-little-r-baku/",
+    "source": "victoire-2",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/11/RAKOON-1-©mademoiselle-sacha-2-scaled.jpg"
   },
   {
     "id": "59c15c8be3bba539",
@@ -18334,6 +21298,18 @@
     "source": "krakatoa",
     "genre": "Électro",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/546-field_illustration_id-1794933588.jpg?h=8f92ba3f&itok=VLajDyA1"
+  },
+  {
+    "id": "ea15ef5d59c55684",
+    "artist": "Rakoon + Guest",
+    "date": "2027-04-18T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/rakoun-guest/",
+    "source": "le-rex-toulouse",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/11/RAKOON-1-©mademoiselle-sacha-2-scaled.jpg"
   },
   {
     "id": "d1edd9e31ca6918c",
@@ -18576,6 +21552,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/5d5dd69accbfe71044350ce5da187b06/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "fc7b9341a568c525",
+    "artist": "Ti’Stival",
+    "date": "2027-04-22T20:00:00",
+    "venue": "Art'Cade",
+    "city": "Sainte-Croix-Volvestre",
+    "price": null,
+    "url": "https://www.art-cade.fr/agenda/ste-croix-tistival-2/",
+    "source": "art-cade",
+    "genre": null,
+    "image_url": "https://www.art-cade.fr/wp-content/uploads/2026/09/TS_27_06_05-1-1024x293.png"
+  },
+  {
     "id": "f42afe861e138336",
     "artist": "Vacra",
     "date": "2027-04-22T20:00:00",
@@ -18600,6 +21588,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/PHOTO%20PRESSE.jpeg?h=d7111ac9&itok=8T4fkDaL"
   },
   {
+    "id": "5735dc1b650d5483",
+    "artist": "Arthur H",
+    "date": "2027-04-23T20:00:00",
+    "venue": "SALLE ÉMERGENCE",
+    "city": "Montauban",
+    "price": null,
+    "url": "https://www.rio-grande.fr/vend-230427-arthur-h-emergence/",
+    "source": "le-rio-grande",
+    "genre": "Chanson",
+    "image_url": "https://www.rio-grande.fr/wp-content/uploads/2025/09/270423-concert-chanson-jazz-rock-Arthur-H-emergence-le-rio-grande-montauban.jpg"
+  },
+  {
     "id": "60662224e32fcfea",
     "artist": "Calema",
     "date": "2027-04-23T20:00:00",
@@ -18622,6 +21622,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "16d9a9dcb874b58d",
+    "artist": "Hippocampe Fou",
+    "date": "2027-04-23T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/hippocampe-fou-minus/",
+    "source": "le-sonambule",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/PAGE-ARTISTE-650x650-1.jpg"
   },
   {
     "id": "40b722e96eeda5ab",
@@ -18658,6 +21670,18 @@
     "source": "alhambra-paris",
     "genre": "Jazz / Soul",
     "image_url": "https://www.alhambra-paris.com/files/125/2610071143450.png"
+  },
+  {
+    "id": "2a55b841e9be862a",
+    "artist": "Nuit Incolore",
+    "date": "2027-04-23T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/nuit-incolore-23-avril-2027/",
+    "source": "rockstore",
+    "genre": "Pop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-04-23-nuitincolore.webp"
   },
   {
     "id": "5445ada394d4ef20",
@@ -18744,6 +21768,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8482.jpg"
   },
   {
+    "id": "3866bf589777bd99",
+    "artist": "Arthur H + Imbert Imbert",
+    "date": "2027-04-24T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/24-04-2027",
+    "source": "lo-bolegason",
+    "genre": "Chanson",
+    "image_url": "http://www.bolegason.org/images/fev_juin_2027/thumb_avr-27-arthur-hvalentin-folliet-250px.jpg"
+  },
+  {
     "id": "3a652d23b50b1dbe",
     "artist": "Blackout Problems + Sunsign",
     "date": "2027-04-24T20:00:00",
@@ -18766,6 +21802,18 @@
     "source": "zenith-paris",
     "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c27b85dbb95314330178.jpg"
+  },
+  {
+    "id": "5d9e0f73712bc1e2",
+    "artist": "Mouss & Hakim + Tioura Kindy",
+    "date": "2027-04-24T20:00:00",
+    "venue": "Espace Yves Roques",
+    "city": "Decazeville",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/mouss-hakim/",
+    "source": "le-club-rodez",
+    "genre": "Chanson",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/09/183452-4-3-scaled.jpg"
   },
   {
     "id": "afecd40d7414e9d5",
@@ -18814,6 +21862,18 @@
     "source": "la-cigale",
     "genre": "Pop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/650x650.png"
+  },
+  {
+    "id": "0c8dc9a54725aa4e",
+    "artist": "Tks 2G",
+    "date": "2027-04-24T20:00:00",
+    "venue": "Victoire 2",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/tks-2g/",
+    "source": "victoire-2",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/11/artwork-scaled.jpg"
   },
   {
     "id": "9894982dad0b552b",
@@ -19008,6 +22068,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4b8f5b8caa8bca270e7d13c307e4e492/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "ff92df04b33e0e6e",
+    "artist": "Dominique a",
+    "date": "2027-04-28T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/dominique-a-3-event-36932/",
+    "source": "paloma-nimes",
+    "genre": "Chanson",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5211-carre-897.jpg"
+  },
+  {
     "id": "cb4682a27c9bdf2c",
     "artist": "Emile Londonien",
     "date": "2027-04-28T20:00:00",
@@ -19080,6 +22152,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/11/Image-site-Trabendo-9.jpg"
   },
   {
+    "id": "ae828dc78499997b",
+    "artist": "Patrice",
+    "date": "2027-04-29T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/patrice-29-avril-2027/",
+    "source": "rockstore",
+    "genre": "Reggae / Dub",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-04-29-patrice.webp"
+  },
+  {
     "id": "943e755b0e96e734",
     "artist": "Piers Faccini",
     "date": "2027-04-29T20:00:00",
@@ -19114,6 +22198,18 @@
     "source": "accor-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3225761/images/1000/f782509c56a62387ea756d8c61cf0314.jpg"
+  },
+  {
+    "id": "8ced25773bec3145",
+    "artist": "Dalí",
+    "date": "2027-04-30T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/dali-2-event-38192/",
+    "source": "paloma-nimes",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/11/photo-presse.jpeg"
   },
   {
     "id": "e34e7845f116db94",
@@ -19162,6 +22258,30 @@
     "source": "new-morning",
     "genre": null,
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8754.jpg"
+  },
+  {
+    "id": "b64391c8b46dc9c1",
+    "artist": "Jim Murple Memorial",
+    "date": "2027-05-01T20:00:00",
+    "venue": "Le Sonambule",
+    "city": "Gignac",
+    "price": null,
+    "url": "https://www.lesonambule.fr/saison_26-27/jim-murple-memorial/",
+    "source": "le-sonambule",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/JIM-MURPLE_Aurelien_Fradagrada.jpg"
+  },
+  {
+    "id": "8358c59682b0743f",
+    "artist": "La Yegros",
+    "date": "2027-05-01T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/la-yegros-1er-mai-2027/",
+    "source": "rockstore",
+    "genre": "Folk / Monde",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/05/2027-05-01-yegros-tv_proc.webp"
   },
   {
     "id": "c5f919d0a023d548",
@@ -19282,6 +22402,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": null
+  },
+  {
+    "id": "3be11e512c101aee",
+    "artist": "Kalash Criminel",
+    "date": "2027-05-06T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/kalash-criminel-06-mai-2027/",
+    "source": "rockstore",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-05-06-kalashcriminel.webp"
   },
   {
     "id": "9cb9e2d35d3306de",
@@ -19524,6 +22656,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab3d1ad2fee7517699015.png"
   },
   {
+    "id": "e60ab79105c588fb",
+    "artist": "Niro",
+    "date": "2027-05-14T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/niro-14-mai-2027/",
+    "source": "rockstore",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-05-14-niro.webp"
+  },
+  {
     "id": "987ecced0e3e4560",
     "artist": "PLK",
     "date": "2027-05-14T20:00:00",
@@ -19716,6 +22860,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/page-artiste-cigale-650x650-1.jpg"
   },
   {
+    "id": "14a99637a1f40515",
+    "artist": "Hk",
+    "date": "2027-05-20T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/hk-20-mai-2027/",
+    "source": "rockstore",
+    "genre": "Chanson",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-05-20-hk.webp"
+  },
+  {
     "id": "6d0bb43ad1cec4a4",
     "artist": "Mattiel",
     "date": "2027-05-20T20:00:00",
@@ -19786,6 +22942,18 @@
     "source": "zenith-paris",
     "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c6cca8ba209607994512.jpg"
+  },
+  {
+    "id": "133661a20d737942",
+    "artist": "Les Vulves Assassines",
+    "date": "2027-05-21T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/vulves-assassines-21-mai-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-05-21-vulvesassassines.webp"
   },
   {
     "id": "ac86395e221a7286",
@@ -19896,6 +23064,18 @@
     "image_url": "https://files.offi.fr/programmation/3400157/images/1000/8614340c57a8f64a7161642e12ac0570.jpg"
   },
   {
+    "id": "ec43225f2d58cb65",
+    "artist": "La Dame Blanche",
+    "date": "2027-05-22T20:00:00",
+    "venue": "La Grande Parade Métèque",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.victoire2.com/saison_en_cours/la-dame-blanche-grande-parade-meteque/",
+    "source": "victoire-2",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.victoire2.com/wp-content/uploads/2026/11/LaDameBlanche2026-Mane-1-scaled.jpg"
+  },
+  {
     "id": "26d9a9b41aca6cb0",
     "artist": "Sombr",
     "date": "2027-05-22T20:00:00",
@@ -19906,6 +23086,18 @@
     "source": "accor-arena",
     "genre": "Rock",
     "image_url": "https://files.offi.fr/programmation/3358225/images/1000/e3bed9d70567071319cc0c612d8bcf38.png"
+  },
+  {
+    "id": "393a6a469849d6f1",
+    "artist": "The Locos",
+    "date": "2027-05-22T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/the-locos-ex-ska-p-22-mai-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-05-22-locos.webp"
   },
   {
     "id": "082b675beffdabb7",
@@ -20122,6 +23314,18 @@
     "source": "arkea-arena",
     "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Bernard_Lavilliers_01ee37b992.jpg"
+  },
+  {
+    "id": "f90084d64dc10d7c",
+    "artist": "Clinton Fearon Sings the Gladiators",
+    "date": "2027-05-28T20:00:00",
+    "venue": "Lo Bolegason",
+    "city": "Castres",
+    "price": null,
+    "url": "http://www.bolegason.org/28-05-2027",
+    "source": "lo-bolegason",
+    "genre": "Reggae / Dub",
+    "image_url": "http://www.bolegason.org/images/fev_juin_2027/thumb_mai-27-clinton-fearoncarlos-cruz-01-250px.jpg"
   },
   {
     "id": "4c8878a14fd23a43",
@@ -20388,6 +23592,18 @@
     "image_url": "https://files.offi.fr/programmation/3265721/images/1000/cd1284f91ee80958e849fab0b1ca1617.jpg"
   },
   {
+    "id": "5c5ee8770c1ba7b3",
+    "artist": "This Is Not a Love Song",
+    "date": "2027-06-04T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/this-is-not-a-love-song-7-event-38146/",
+    "source": "paloma-nimes",
+    "genre": "Rock",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/11/capture-decran-2026-11-02-a-15.52.48.png"
+  },
+  {
     "id": "b7973a57af209e5f",
     "artist": "Tony & The Kiki",
     "date": "2027-06-04T20:00:00",
@@ -20424,6 +23640,30 @@
     "image_url": "http://www.legrandrex.com/images/evenements/7d49a438e2e8e1cf9628c36e4499049b.jpg"
   },
   {
+    "id": "f89b7c48a56f465a",
+    "artist": "Les Fatals Picards & Washington Dead Cats",
+    "date": "2027-06-05T20:00:00",
+    "venue": "Secret Place",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.toutafond.com/",
+    "source": "secret-place",
+    "genre": "Rock",
+    "image_url": "https://static.wixstatic.com/media/150e7c_8b61eb3b04034e7a93758894d771ae07~mv2.jpg/v1/fill/w_2500,h_2445,al_c/150e7c_8b61eb3b04034e7a93758894d771ae07~mv2.jpg"
+  },
+  {
+    "id": "08b38781e216ba8c",
+    "artist": "This Is Not a Love Song",
+    "date": "2027-06-05T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/this-is-not-a-love-song-8-event-38150/",
+    "source": "paloma-nimes",
+    "genre": "Rock",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/11/capture-decran-2026-11-02-a-15.52.48.png"
+  },
+  {
     "id": "7dc30c6e1bfeb2e9",
     "artist": "Trois Cafés Gourmands",
     "date": "2027-06-05T20:00:00",
@@ -20446,6 +23686,18 @@
     "source": "le-trabendo",
     "genre": "Rock",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-18.jpg"
+  },
+  {
+    "id": "253603e9cd5cae07",
+    "artist": "Palavas Surfeurs & Boomerang",
+    "date": "2027-06-06T20:00:00",
+    "venue": "Secret Place",
+    "city": "Saint-Jean-de-Védas",
+    "price": null,
+    "url": "https://www.toutafond.com/",
+    "source": "secret-place",
+    "genre": "Rock",
+    "image_url": "https://static.wixstatic.com/media/150e7c_8b61eb3b04034e7a93758894d771ae07~mv2.jpg/v1/fill/w_2500,h_2445,al_c/150e7c_8b61eb3b04034e7a93758894d771ae07~mv2.jpg"
   },
   {
     "id": "8b4e8b0c0f75adcc",
@@ -20532,6 +23784,18 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2611061620540.png"
   },
   {
+    "id": "d14db62777687d05",
+    "artist": "Total Festum",
+    "date": "2027-06-11T20:00:00",
+    "venue": "Art'Cade",
+    "city": "Saint-Girons",
+    "price": null,
+    "url": "https://www.art-cade.fr/agenda/st-girons-total-festum-2/",
+    "source": "art-cade",
+    "genre": null,
+    "image_url": "https://www.art-cade.fr/wp-content/uploads/2026/09/TF_27_06_05-1024x293.png"
+  },
+  {
     "id": "4ed8b1386ad0a92a",
     "artist": "Pi Ja Ma",
     "date": "2027-06-11T20:30:00",
@@ -20578,6 +23842,18 @@
     "source": "accor-arena",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3358226/images/1000/882b5ecc4f6f6d6a98b365793aab9dc0.png"
+  },
+  {
+    "id": "7ffd4a3ca2be37ea",
+    "artist": "Tony the Kiki",
+    "date": "2027-06-12T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/tony-the-kiki-12-juin-2027/",
+    "source": "rockstore",
+    "genre": "Électro",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-06-12-tony-thekiki.webp"
   },
   {
     "id": "c2a6ebbffb0ed2f9",
@@ -21096,6 +24372,18 @@
     "image_url": "https://files.offi.fr/programmation/3356844/images/1000/e5f9fbdf98822c7e77e3559b810e9e13.jpg"
   },
   {
+    "id": "0bfd2032b1a9f925",
+    "artist": "Camel Power Club",
+    "date": "2027-09-24T19:30:00",
+    "venue": "Le Rex de Toulouse",
+    "city": "Toulouse",
+    "price": null,
+    "url": "https://www.lerextoulouse.com/fr/programmation/camel-power-club/",
+    "source": "le-rex-toulouse",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/ac6e97612f2ec2138493787fb3526c42/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "132099c4650fef02",
     "artist": "Agnes Obel",
     "date": "2027-09-24T20:00:00",
@@ -21298,6 +24586,18 @@
     "source": "backstage-btm",
     "genre": "Metal",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/dde9b2449a88e7ef3cd55457e611dc9b/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "807080d406dc1b6a",
+    "artist": "Didier Super",
+    "date": "2027-10-09T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/didier-super-09-octobre-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-10-09-didiersuper.webp"
   },
   {
     "id": "a41088aea2b05ace",
@@ -21562,6 +24862,18 @@
     "source": "grand-rex",
     "genre": "Rock",
     "image_url": "http://www.legrandrex.com/images/evenements/700x9002.jpg"
+  },
+  {
+    "id": "e12b06485bb926b8",
+    "artist": "Izïa",
+    "date": "2027-10-22T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/izia-5-event-38012/",
+    "source": "paloma-nimes",
+    "genre": "Pop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/06/izïa_jdb_04-1-scaled.jpg"
   },
   {
     "id": "1caeef3f626f3ccd",
@@ -22044,6 +25356,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/512-field_illustration_id-1781773519.jpg?h=c6151371&itok=Z-sITqlB"
   },
   {
+    "id": "01bd3e2ce3e3467b",
+    "artist": "Laura Cox",
+    "date": "2027-11-25T20:00:00",
+    "venue": "Rockstore",
+    "city": "Montpellier",
+    "price": null,
+    "url": "https://rockstore.fr/laura-cox-25-novembre-2027/",
+    "source": "rockstore",
+    "genre": "Rock",
+    "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-11-25-lauracox-682x1024.webp"
+  },
+  {
     "id": "c8fad20b2309df36",
     "artist": "Romsii",
     "date": "2027-11-25T20:00:00",
@@ -22066,6 +25390,18 @@
     "source": "olympia",
     "genre": "Chanson",
     "image_url": "https://files.offi.fr/programmation/3169722/images/1000/9c7af331f0f71ebef723c4eebff0d8e5.jpg"
+  },
+  {
+    "id": "17cbb9e90b831fd0",
+    "artist": "Linlin",
+    "date": "2027-11-26T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/linlin-event-38427/",
+    "source": "paloma-nimes",
+    "genre": "Électro",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/11/disco_inverno2_press4-scaled.jpg"
   },
   {
     "id": "eb93eebc04012e72",
@@ -22294,6 +25630,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Letojpg_b5ac1efcc8.jpg"
+  },
+  {
+    "id": "92374446ad43d594",
+    "artist": "Jain",
+    "date": "2027-12-09T20:00:00",
+    "venue": "SMAC Paloma",
+    "city": "Nîmes",
+    "price": null,
+    "url": "https://paloma-nimes.fr/agenda/jain-4-event-37717/",
+    "source": "paloma-nimes",
+    "genre": "Pop",
+    "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/09/jain-copyright-iulia-matei-scaled.jpg"
   },
   {
     "id": "34d2e158d0ac3065",
