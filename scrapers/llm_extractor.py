@@ -72,13 +72,51 @@ class PendingLlmItem:
     cleaned_text: str
 
 
+SITEMAP_EVENT_PATH_HINTS = (
+    "/evenements/",
+    "/evenement/",
+    "/events/",
+    "/event/",
+    "/agenda/",
+    "/concerts/",
+    "/concert/",
+    "/programmation/",
+    "/spectacles/",
+)
+
+
+def _extract_sitemap_content(xml_text: str, *, max_chars: int) -> str:
+    """Convertit un sitemap.xml en liste compacte de titres lisibles + URLs pour Gemini."""
+    locs = re.findall(r"<loc>\s*(https?://[^<\s]+)\s*</loc>", xml_text, flags=re.IGNORECASE)
+    if not locs:
+        return ""
+
+    event_locs = [
+        loc for loc in locs if any(hint in loc.lower() for hint in SITEMAP_EVENT_PATH_HINTS)
+    ]
+    selected = event_locs or locs
+
+    lines: list[str] = []
+    for loc in selected:
+        slug = loc.rstrip("/").rsplit("/", 1)[-1]
+        readable = re.sub(r"[-_]+", " ", slug).strip()
+        lines.append(f"{readable} [URL: {loc}]")
+
+    text = "\n".join(lines)
+    return text[:max_chars]
+
+
 def extract_clean_content(
     html: str,
     base_url: str,
     *,
     max_chars: int = DEFAULT_MAX_SOURCE_CHARS,
 ) -> str:
-    """Nettoie le DOM HTML (sans menus, footers, scripts) tout en conservant les liens utiles."""
+    """Nettoie le DOM HTML (sans menus, footers, scripts) ou un sitemap.xml tout en conservant les liens utiles."""
+    head_sample = html[:600].lower()
+    if "<urlset" in head_sample or (base_url.lower().endswith(".xml") and "<loc>" in html[:4000].lower()):
+        return _extract_sitemap_content(html, max_chars=max_chars)
+
     soup = BeautifulSoup(html, "html.parser")
 
     for comment in soup.find_all(string=lambda s: isinstance(s, Comment)):
@@ -183,8 +221,8 @@ def _build_batch_prompt(batch: list[PendingLlmItem]) -> str:
         "les ateliers non-concerts, projections cinéma, conférences, actualités génériques et publicités.\n"
         "- Pour chaque concert extrait :\n"
         "  * source : OBLIGATOIRE, recopie exactement l'identifiant indiqué après '=== SOURCE: ' du bloc d'origine.\n"
-        "  * artist : nom de l'artiste, du groupe ou de l'affiche principale (propre, sans date, sans prix et sans '[COMPLET]' ou 'Complet').\n"
-        "  * date : format ISO-8601 strict YYYY-MM-DDTHH:MM:SS (utilise 20:00:00 si l'heure manque ; déduis l'année cohérente à partir de la date du jour).\n"
+        "  * artist : nom de l'artiste, du groupe ou de l'affiche principale (propre, sans nom de tournée inutile, sans date, sans prix et sans '[COMPLET]' ou 'Complet').\n"
+        "  * date : format ISO-8601 strict YYYY-MM-DDTHH:MM:SS (utilise 20:00:00 si l'heure manque ; déduis l'année cohérente à partir de la date du jour ; si un concert dure 2 soirs consécutifs ex '12 janvier au 13 janvier', crée une entrée par soir ou au moins la 1ère date).\n"
         "  * venue :\n"
         "    - Si TYPE=venue : laisser null si le concert a lieu dans LIEU_PAR_DEFAUT (même si un sous-espace interne comme 'Grande Salle', 'Club', 'Salon', 'Salle 650' est mentionné) ; renseigner un autre nom uniquement pour un hors-les-murs.\n"
         "    - Si TYPE=promoter : renseigner impérativement le nom exact de la salle ou du lieu où se déroule chaque concert (null seulement si aucun lieu n'est mentionné).\n"

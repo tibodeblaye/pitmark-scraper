@@ -286,6 +286,8 @@ def extract_concerts_from_jsonld(
     base_url: str,
 ) -> list[Concert]:
     """Étape 1 : extrait les concerts depuis les balises JSON-LD (schema.org/MusicEvent ou Event)."""
+    if "<urlset" in html[:600].lower():
+        return []
     soup = BeautifulSoup(html, "html.parser")
     scripts = soup.find_all("script", attrs={"type": "application/ld+json"})
 

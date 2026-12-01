@@ -39,6 +39,8 @@ def find_next_page_url(
     Détecte le lien vers la page suivante sur les agendas paginés (Drupal ?page=N,
     WordPress /page/N/, ou balise rel='next') tout en restant sur le même domaine.
     """
+    if "<urlset" in html[:600].lower():
+        return None
     soup = BeautifulSoup(html, "html.parser")
     base_host = urlparse(current_url).netloc.lower()
 

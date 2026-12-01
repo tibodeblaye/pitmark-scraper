@@ -201,6 +201,18 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertNotIn("var x = 1", cleaned)
         self.assertNotIn("Mentions légales", cleaned)
 
+    def test_clean_content_extracts_xml_sitemap_events(self) -> None:
+        sitemap = """<?xml version="1.0" encoding="UTF-8"?>
+        <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+          <url><loc>https://www.arkeaarena.com/</loc></url>
+          <url><loc>https://www.arkeaarena.com/evenements/muse-the-wow-signal-europa-tour-12-janvier-au-13-janvier-billetterie-bordeaux</loc></url>
+        </urlset>
+        """
+        cleaned = extract_clean_content(sitemap, "https://www.arkeaarena.com/sitemap.xml")
+        self.assertIn("muse the wow signal europa tour", cleaned)
+        self.assertIn("https://www.arkeaarena.com/evenements/muse-the-wow-signal-europa-tour-12-janvier-au-13-janvier-billetterie-bordeaux", cleaned)
+        self.assertNotIn("[URL: https://www.arkeaarena.com/]", cleaned)
+
 
 class TestBatchingAndCachePreservation(unittest.TestCase):
     def test_build_llm_batches_packs_19_sources_efficiently(self) -> None:

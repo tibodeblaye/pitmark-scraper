@@ -601,7 +601,7 @@
   },
   {
     "id": "a3843b984ee13faa",
-    "artist": "K-Pop Forever",
+    "artist": "K Pop Forever",
     "date": "2026-12-13T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
@@ -644,7 +644,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/feu-chatterton-en-concert-17-decembre-2026-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Rock",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Feu_Chatterton_e903292203.png"
   },
   {
@@ -768,6 +768,30 @@
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2027-01-09_hope_500x500.jpg"
   },
   {
+    "id": "0ae78857836d0612",
+    "artist": "Muse",
+    "date": "2027-01-12T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/muse-the-wow-signal-europa-tour-12-janvier-au-13-janvier-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Muse_064e58b91a.jpg"
+  },
+  {
+    "id": "d79c7e1bca02aecc",
+    "artist": "Muse",
+    "date": "2027-01-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/muse-the-wow-signal-europa-tour-12-janvier-au-13-janvier-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Muse_064e58b91a.jpg"
+  },
+  {
     "id": "b287c237adc2cb6d",
     "artist": "Gran'Ma Quintet",
     "date": "2027-01-15T20:00:00",
@@ -840,6 +864,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/7662_svinkelsfamilyfriends2026002creditphotoninalahyene.jpg?h=56d0ca2e&itok=emX3A-tT"
   },
   {
+    "id": "2dbc77f67adf2364",
+    "artist": "De Michel Berger à France Gall",
+    "date": "2027-01-19T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/de-michel-berger-a-france-gall-tribute-de-michel-a-france-19-janvier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_6cd2274db3.jpg"
+  },
+  {
     "id": "fad4f6d3167a5105",
     "artist": "Crous en Scène",
     "date": "2027-01-20T19:00:00",
@@ -874,6 +910,18 @@
     "source": "rock-school-barbey",
     "genre": "Pop",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/5ed5a6944a6fa74b91381bdf1a165212fbc5d01e.jpg"
+  },
+  {
+    "id": "09b18f5cd28ed356",
+    "artist": "Grand Corps Malade",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/grand-corps-malade-en-concert-22-janvier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_462276cba5.jpg"
   },
   {
     "id": "1bf4e68a802aa8d1",
@@ -912,6 +960,18 @@
     "image_url": "https://static.wixstatic.com/media/89881d_5352017361954890bbedc37780e4d919~mv2.jpg/v1/fill/w_5000,h_2617,al_c,q_90/Wildfire%20-%20Release%20party.jpg"
   },
   {
+    "id": "3ab2311046f6bae5",
+    "artist": "So Floyd",
+    "date": "2027-01-24T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/so-floyd-the-pink-floyd-show-24-janvier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_So_Floyd_00f814d4ad.png"
+  },
+  {
     "id": "257c9e29d89109fe",
     "artist": "Concert Noée",
     "date": "2027-01-28T20:00:00",
@@ -924,8 +984,8 @@
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/PHOTO-OFFICIELLE-PARKING--e1786913036346.jpg"
   },
   {
-    "id": "02c14be1bd5bc20c",
-    "artist": "Tribute Daft Punk",
+    "id": "139e2bd511c4285b",
+    "artist": "Robot Rock",
     "date": "2027-01-28T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
@@ -984,6 +1044,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-04/adele_fond_blanc_retouche_web_0.jpg?h=9a4aac47&itok=ftYK-LWw"
   },
   {
+    "id": "a8a996fa32b852cc",
+    "artist": "Electric Callboy",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/electric-callboy-en-concert-30-janvier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Metal",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Electric_Callboy_4deca6e7b1.jpg"
+  },
+  {
     "id": "04c5577a18bd76e9",
     "artist": "Zaoui",
     "date": "2027-01-30T20:30:00",
@@ -996,6 +1068,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/491-field_illustration_id-1790604183.jpg?h=2ee0935c&itok=cOzsWHyn"
   },
   {
+    "id": "5f8512d8b4f648fd",
+    "artist": "Forever Tribute to Michael Jackson",
+    "date": "2027-01-31T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/forever-tribute-to-michael-jackson-31-janvier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Pop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_AA_Site_Vignette_Forever_Jackson_f30f3475f0.jpg"
+  },
+  {
     "id": "ccc7bdc09e7463ed",
     "artist": "Deep Purple",
     "date": "2027-02-02T20:00:00",
@@ -1006,6 +1090,18 @@
     "source": "arkea-arena",
     "genre": "Rock",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Deep_Purple_4aa8b36055.jpg"
+  },
+  {
+    "id": "89f1e99edbd63f91",
+    "artist": "Christophe Maé",
+    "date": "2027-02-03T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/christophe-mae-en-concert-03-fevrier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Christophe_Mae_c9c7998342.jpg"
   },
   {
     "id": "3379236c5690d016",
@@ -1030,6 +1126,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_La_Feve_8af58aea9d.jpg"
+  },
+  {
+    "id": "c55f06d9e630ff1f",
+    "artist": "Kyo",
+    "date": "2027-02-05T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/kyo-l-entre-monde-05-fevrier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Kyo_c08ed8d997.jpg"
   },
   {
     "id": "4a8252df26e54863",
@@ -1188,6 +1296,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/516-field_illustration_id-1788778660.jpeg?h=04537bd6&itok=2T4V0jwa"
   },
   {
+    "id": "ed5d32d5652db5ae",
+    "artist": "Celtic Legends",
+    "date": "2027-02-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/celtic-legends-25th-anniversary-tour-13-fevrier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Folk / Monde",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Celtic_Legends_48d8fe2401.jpg"
+  },
+  {
     "id": "423d30edc883dec6",
     "artist": "Mono",
     "date": "2027-02-14T19:00:00",
@@ -1210,6 +1330,18 @@
     "source": "mac-3",
     "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/demi-pulsations-regionale.png"
+  },
+  {
+    "id": "5c7ed54f579d84e5",
+    "artist": "André Rieu",
+    "date": "2027-02-18T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/andre-rieu-en-concert-18-fevrier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Andre_Rieujpg_0fd022e008.jpg"
   },
   {
     "id": "eaf9c7ebed9e3faa",
@@ -1248,6 +1380,30 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/528-field_illustration_id-1793873863.jpeg?h=b2e3fccf&itok=vcX19TOw"
   },
   {
+    "id": "c6899fc6adf100fd",
+    "artist": "Magic System",
+    "date": "2027-02-28T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/magic-system-la-tournee-des-30-ans-28-fevrier-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Pop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Magic_System_a8cd86a7cf.jpg"
+  },
+  {
+    "id": "08f26834580dfced",
+    "artist": "The Australian Pink Floyd Show",
+    "date": "2027-03-02T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/the-australian-pink-floyd-show-2027-greatest-hits-world-tour-02-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_TAPFS_741865d755.jpg"
+  },
+  {
     "id": "8ef975e8546ea075",
     "artist": "Sourdure + 1ère Partie",
     "date": "2027-03-04T20:00:00",
@@ -1270,18 +1426,6 @@
     "source": "krakatoa",
     "genre": "Reggae / Dub",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/capture_decran_2026-11-24_a_11.23.30.png?h=695936c4&itok=AnGkyCc8"
-  },
-  {
-    "id": "b01a2e09c7f1f7e1",
-    "artist": "Les Musiques de John Williams et Hans Zimmer",
-    "date": "2027-03-06T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/les-musiques-de-john-williams-et-hans-zimmer-en-concert-symphonique-06-mars-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Chanson",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_John_Williams_et_Hans_Zimmer_name_5a1dd9371e.jpg"
   },
   {
     "id": "7f8016a20025a376",
@@ -1330,6 +1474,18 @@
     "source": "sortie-13",
     "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_90f34428f8aa40b08f672296872484f0~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/Metro%20Verlaine%20-%20Sortie%2013.jpg"
+  },
+  {
+    "id": "361ad202ee6f659d",
+    "artist": "Hoshi",
+    "date": "2027-03-12T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/hoshi-bonjour-docteur-tour-12-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Hoshi_22fd2c2968.jpg"
   },
   {
     "id": "4a22526c34ca4111",
@@ -1428,6 +1584,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_N_Inho_f51ad009ef.jpg"
   },
   {
+    "id": "df97a982ccd5a026",
+    "artist": "Ninho",
+    "date": "2027-03-25T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/ninho-quattro-tour-24-mars-au-25-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_N_Inho_f51ad009ef.jpg"
+  },
+  {
     "id": "0d80b876c72c1521",
     "artist": "Arthur H",
     "date": "2027-03-25T20:30:00",
@@ -1512,6 +1680,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_SDM_1a6140f1d1.jpg"
   },
   {
+    "id": "8f074a3e91f612a9",
+    "artist": "Keblack",
+    "date": "2027-03-31T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/keblack-en-concert-31-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_14a37abbcc.jpg"
+  },
+  {
     "id": "1c8f9188f28fdc6c",
     "artist": "Christophe Maé",
     "date": "2027-04-01T20:00:00",
@@ -1546,6 +1726,18 @@
     "source": "krakatoa",
     "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-09/ROVER_3683_web.jpg?h=8888850f&itok=7MM1Enh8"
+  },
+  {
+    "id": "07733e52430b1b12",
+    "artist": "Aldebert",
+    "date": "2027-04-02T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/aldebert-enfantillages-jamais-adulte-02-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_AA_Site_Aldebert_9856e574f4.jpg"
   },
   {
     "id": "259c00eddb202e61",
@@ -1608,6 +1800,18 @@
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
+    "id": "af9f3cb82f149007",
+    "artist": "Simple Minds",
+    "date": "2027-04-14T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/simple-minds-live-2027-14-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Simple_Minds_f8f90437a1.jpg"
+  },
+  {
     "id": "f8382c503c8c1a35",
     "artist": "Assassin",
     "date": "2027-04-15T20:30:00",
@@ -1618,6 +1822,18 @@
     "source": "krakatoa",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/474-illustration_id-1772726613.jpeg?h=ac120b43&itok=F-s3rrL-"
+  },
+  {
+    "id": "924fe39fb5dbf3e8",
+    "artist": "French 79",
+    "date": "2027-04-16T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/French-79-En-Concert-16-Avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Électro",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_French_79_b84c7e0b1b.jpg"
   },
   {
     "id": "9152fea28f5b20c4",
@@ -1716,6 +1932,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/PHOTO%20PRESSE.jpeg?h=d7111ac9&itok=8T4fkDaL"
   },
   {
+    "id": "60662224e32fcfea",
+    "artist": "Calema",
+    "date": "2027-04-23T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/calema-french-tour-23-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Pop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Calema_ce66a23f6f.jpg"
+  },
+  {
     "id": "056ed05a71abc3ee",
     "artist": "Sheng",
     "date": "2027-04-23T20:00:00",
@@ -1728,6 +1956,18 @@
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/4d67f4bd-e4ce-4e50-9d39-13be89803778.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
+    "id": "757a26d5ae25031d",
+    "artist": "Hubert-Félix Thiéfaine",
+    "date": "2027-04-25T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/hubert-felix-thiefaine-des-adieux-25-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_2a56645d4e.jpg"
+  },
+  {
     "id": "6d363c9c4c42e23b",
     "artist": "Speed Meeting Techniciens/artistes",
     "date": "2027-04-26T17:00:00",
@@ -1738,6 +1978,18 @@
     "source": "mac-3",
     "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/speed-meeting.png"
+  },
+  {
+    "id": "d8ec3349f322d0d8",
+    "artist": "Mosimann",
+    "date": "2027-04-28T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/mosimann-dream-tour-28-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Électro",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_d273c660d4.jpg"
   },
   {
     "id": "bd75b7fab75b37e8",
@@ -1772,8 +2024,20 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/meute-en-concert-13-mai-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Jazz / Soul",
+    "genre": "Électro",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Meute_New_0eb0e4e048.jpg"
+  },
+  {
+    "id": "987ecced0e3e4560",
+    "artist": "PLK",
+    "date": "2027-05-14T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/plk-en-concert-14-mai-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_PLK_97b87d89b2.jpg"
   },
   {
     "id": "0e380289999932c8",
@@ -1788,9 +2052,9 @@
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/cad9342b-ec19-428d-b72f-baac19167f8b.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
-    "id": "7107866855ad6ca1",
+    "id": "082b675beffdabb7",
     "artist": "Vianney",
-    "date": "2027-05-21T20:00:00",
+    "date": "2027-05-22T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
     "price": null,
@@ -1810,6 +2074,30 @@
     "source": "krakatoa",
     "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/541-field_illustration_id-1794476441.png?h=0a40e636&itok=YqDSTYIe"
+  },
+  {
+    "id": "bab76345e50b25a4",
+    "artist": "Suzane",
+    "date": "2027-05-25T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/suzane-en-concert-25-mai-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Suzane_cb669a1416.jpg"
+  },
+  {
+    "id": "65c6be4fca6ada43",
+    "artist": "Bernard Lavilliers",
+    "date": "2027-05-28T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/bernard-lavilliers-tour-2027-28-mai-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Bernard_Lavilliers_01ee37b992.jpg"
   },
   {
     "id": "589befd4b851abe6",
@@ -1860,6 +2148,18 @@
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/pi-ja-ma_500x500.jpg"
   },
   {
+    "id": "ee3a938f6d2d5d57",
+    "artist": "Star Academy",
+    "date": "2027-06-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/star-academy-tour-2027-13-juin-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Pop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_AA_Star_Academy_d1af9934f9.png"
+  },
+  {
     "id": "2583005a739965ec",
     "artist": "Queens of the Stone Age",
     "date": "2027-06-15T20:00:00",
@@ -1870,6 +2170,18 @@
     "source": "arkea-arena",
     "genre": "Rock",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Queens_of_the_stone_age_91019e4815.jpg"
+  },
+  {
+    "id": "65ccfadeff6ab120",
+    "artist": "Toto",
+    "date": "2027-07-01T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/toto-50-anniversary-tour-01-juillet-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_2a8167790c.jpg"
   },
   {
     "id": "15ed9babc4c2256d",
@@ -1908,6 +2220,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ee622eb8af3748a4e56c53c20f99a651/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "675ca5bd373100ee",
+    "artist": "Julien Clerc",
+    "date": "2027-09-17T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/julien-clerc-une-vie-17-septembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_julien_clerc_aa498b251a.jpg"
+  },
+  {
     "id": "754aa2906fa4c47e",
     "artist": "Archive",
     "date": "2027-09-26T20:00:00",
@@ -1920,6 +2244,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/521-field_illustration_id-1790604938.png?h=57024e64&itok=wtkK4gwi"
   },
   {
+    "id": "62098c1695bec57e",
+    "artist": "Jok'Air",
+    "date": "2027-10-10T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/jokair-la-derniere-rockstar-tour-10-octobre-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Jokair_1e19dc9e28.jpg"
+  },
+  {
     "id": "a84e4fb8de992c8b",
     "artist": "Bigflo & Oli",
     "date": "2027-10-16T20:00:00",
@@ -1930,6 +2266,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Bigflo_and_Oli_7a15bf8c6b.jpg"
+  },
+  {
+    "id": "18d5b8ea98e1fd60",
+    "artist": "Zazie",
+    "date": "2027-10-17T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/zazie-volatil-tour-17-octobre-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_f20a2d861e.jpg"
   },
   {
     "id": "b501bf59ad476c77",
@@ -1956,6 +2304,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Mika_fb04444c2f.jpg"
   },
   {
+    "id": "4f60e43eaf146e6e",
+    "artist": "Christophe Willem",
+    "date": "2027-11-04T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/christophe-willem-en-concert-04-novembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Christophe_Willem_9bf8d39e89.jpg"
+  },
+  {
     "id": "cb7265c81df1ebcf",
     "artist": "Vitalic",
     "date": "2027-11-04T20:30:00",
@@ -1966,30 +2326,6 @@
     "source": "krakatoa",
     "genre": "Électro",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/542-field_illustration_id-1794317321.jpg?h=9eb0d413&itok=eg_iz21x"
-  },
-  {
-    "id": "b3f4c2b457037698",
-    "artist": "Forever 90'S",
-    "date": "2027-11-06T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/forever-90-s-la-tournee-06-novembre-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Pop",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Forever_90_877d67391e.jpg"
-  },
-  {
-    "id": "745c830e7ab5f860",
-    "artist": "Interstellar Live",
-    "date": "2027-11-13T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/interstellar-live-en-cine-concert-13-novembre-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Chanson",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Interstellar_4dcd942700.jpg"
   },
   {
     "id": "1011a21d357fc55a",
@@ -2016,6 +2352,42 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/512-field_illustration_id-1781773519.jpg?h=c6151371&itok=Z-sITqlB"
   },
   {
+    "id": "c020b168c78af7b4",
+    "artist": "Patrick Fiori",
+    "date": "2027-11-28T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/patrick-fiori-en-concert-28-novembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Patrick_Fiori_1aed4918e8.jpg"
+  },
+  {
+    "id": "82007be64e901dfb",
+    "artist": "Pomme",
+    "date": "2027-11-30T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/pomme-forteresse-30-novembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Folk / Monde",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Pomme_d1c57d1ea3.jpg"
+  },
+  {
+    "id": "a40c0b7236fe2593",
+    "artist": "Eddy de Pretto",
+    "date": "2027-12-03T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/eddy-de-pretto-les-solitudes-extremes-tour-03-decembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Eddy_de_Pretto_e1d593fd76.jpg"
+  },
+  {
     "id": "7913d37b2753c467",
     "artist": "Leto",
     "date": "2027-12-05T20:00:00",
@@ -2040,16 +2412,28 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Boussjpg_1e2048c468.jpg"
   },
   {
-    "id": "611587826dd0ce6b",
-    "artist": "Michael Gregorio",
-    "date": "2028-02-13T20:00:00",
+    "id": "c84f2fa25ea1f4b6",
+    "artist": "MC Solaar",
+    "date": "2028-02-12T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
     "price": null,
-    "url": "https://www.arkeaarena.com/evenements/michael-gregorio-symphonique-13-fevrier-2028-billetterie-bordeaux",
+    "url": "https://www.arkeaarena.com/evenements/mc-solaar-en-concert-12-fevrier-2028-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Michael_Gregorio_2b70e24fcf.jpg"
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Mc_Solaar_a81e1a5803.jpg"
+  },
+  {
+    "id": "f5cb7c5964680e11",
+    "artist": "Era",
+    "date": "2028-02-28T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/era-ameno-tour-28-fevrier-2028-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Pop",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Era_8fc9ffc559.jpg"
   },
   {
     "id": "07cba4956a103d4c",
@@ -2060,7 +2444,31 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/vitaa-et-slimane-versus-tour-ii-14-septembre-2028-au-15-septembre-2028-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_vitaa_et_slimane_8f3bb03b8a.jpg"
+  },
+  {
+    "id": "88cac7b2f0b856b0",
+    "artist": "Vitaa & Slimane",
+    "date": "2028-09-15T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/vitaa-et-slimane-versus-tour-ii-14-septembre-2028-au-15-septembre-2028-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Chanson",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_vitaa_et_slimane_8f3bb03b8a.jpg"
+  },
+  {
+    "id": "7a209c3fa196c4ff",
+    "artist": "Goldmen",
+    "date": "2028-11-10T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/goldmen-concert-best-of-goldman-10-novembre-2028-billetterie-bordeaux",
+    "source": "arkea-arena",
+    "genre": "Rock",
+    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Goldmen_644a39d5c8.jpg"
   }
 ]
