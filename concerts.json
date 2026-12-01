@@ -1,17 +1,97 @@
 [
   {
-    "id": "0adc502534fdc6f9",
-    "artist": "Organization",
+    "id": "c17138fb8042930a",
+    "artist": "MINITEL - TRIBUTE TÉLÉPHONE",
+    "date": "2026-12-01T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1249/minitel",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "3cdc231471a57250",
+    "artist": "OPEN MIC du PULP",
+    "date": "2026-12-01T21:00:00",
+    "venue": "Pulp Club",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.pulpquartierlibrebordeaux.com/details-prog+14+saison+3-298",
+    "source": "pulp"
+  },
+  {
+    "id": "10ff3920a4d6f8eb",
+    "artist": "Concert rencontre",
+    "date": "2026-12-02T20:00:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-02/concert-rencontre-35c504df/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
+    "id": "7c1e3bc489f0d6bb",
+    "artist": "Claudio Capéo",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/claudio-capeo-en-concert-03-decembre-2026-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "aec6bc6568f38a8b",
+    "artist": "JASON MIST",
     "date": "2026-12-03T20:00:00",
     "venue": "L’Inconnue",
     "city": "Talence",
-    "price": "5 EUR\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=",
+    "price": "5 €",
     "url": "https://linconnue.fr/event/jason-mist/",
     "source": "linconnue"
   },
   {
+    "id": "d72a866023898bc5",
+    "artist": "Kosmetika",
+    "date": "2026-12-03T20:00:00",
+    "venue": "La Maison Allez Les Filles",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.relache.fr/d-tails-et-inscription/kosmetika-pop-shoegaze-psychedelique-australie",
+    "source": "relache"
+  },
+  {
+    "id": "39ecee2f79c51f0b",
+    "artist": "Olyn Two",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/olyn-two/",
+    "source": "bien-public"
+  },
+  {
+    "id": "31d4104287930553",
+    "artist": "Super Jeudi",
+    "date": "2026-12-03T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/super-jeudi-2026-12-03",
+    "source": "ublo"
+  },
+  {
+    "id": "1aca570ccb7d7213",
+    "artist": "THE BIG IDEA",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Vivres de l'Art",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.lastrodomebdx.fr/2026/08/15/03-12-the-big-idea-release-vivres-de-lart/",
+    "source": "astroshow"
+  },
+  {
     "id": "45d77373c3151700",
-    "artist": "Cœur de Pirate + Suzanne Belaubre",
+    "artist": "CŒUR DE PIRATE + SUZANNE BELAUBRE",
     "date": "2026-12-03T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -21,7 +101,7 @@
   },
   {
     "id": "a20e164c9eaf4da8",
-    "artist": "Joachim Pastor - Joris Delacroix & Teho : PACT + Thaylo",
+    "artist": "JOACHIM PASTOR - JORIS DELACROIX & TEHO : PACT + THAYLO",
     "date": "2026-12-03T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -30,8 +110,8 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "7e426d66bdebc610",
-    "artist": "Mad Professor + Lyrical Bass Sound 4 Bass",
+    "id": "65c36408880fffc2",
+    "artist": "MAD PROFESSOR - Sound System session + LYRICAL BASS SOUND 4 BASS",
     "date": "2026-12-03T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -40,18 +120,78 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "e095d1e3520611db",
-    "artist": "Organization",
+    "id": "7f764f8e2b9cc0cf",
+    "artist": "Mentissa",
+    "date": "2026-12-03T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/mentissa",
+    "source": "krakatoa"
+  },
+  {
+    "id": "379f2845a90c5bbe",
+    "artist": "OLDELAF",
+    "date": "2026-12-03T20:30:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/oldelaf-4/",
+    "source": "lentrepot"
+  },
+  {
+    "id": "d0a75b239f7a2e8c",
+    "artist": "Blue Sky (Heavydance)",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/blue-sky-heavydance/",
+    "source": "bien-public"
+  },
+  {
+    "id": "b3695f603a5bf7bf",
+    "artist": "DOODSESKADER + YOUSSEF FUTUR",
     "date": "2026-12-04T20:00:00",
     "venue": "L’Inconnue",
     "city": "Talence",
-    "price": "10 EUR\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=",
+    "price": "10 €",
     "url": "https://linconnue.fr/event/doodseskader-youssef-futur/",
     "source": "linconnue"
   },
   {
-    "id": "5bcaaa9bdd34bd5c",
-    "artist": "Organization",
+    "id": "1265ee4ad4d1dc12",
+    "artist": "Pleine Nuit : Pepiita B2B Nicol all night long",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/pleine-nuit-pepiita-nicol/",
+    "source": "bien-public"
+  },
+  {
+    "id": "90c66c1eb7ded7c6",
+    "artist": "The Lonely Hearts Club Band",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Sortie 13",
+    "city": "Pessac",
+    "price": null,
+    "url": "https://www.sortie-13.com/evenementiel/the-lonely-hearts-club-band",
+    "source": "sortie-13"
+  },
+  {
+    "id": "3cb2d6a28abf2eaa",
+    "artist": "BEN plg",
+    "date": "2026-12-04T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/ben-plg",
+    "source": "krakatoa"
+  },
+  {
+    "id": "2c626e8e9391c1a5",
+    "artist": "33.4 SHOW EN PUBLIC",
     "date": "2026-12-05T14:00:00",
     "venue": "L’Inconnue",
     "city": "Talence",
@@ -60,28 +200,108 @@
     "source": "linconnue"
   },
   {
-    "id": "1e7ed77b43b4fcb3",
-    "artist": "Organization",
-    "date": "2026-12-08T19:30:00",
-    "venue": "Auditorium de Station Marne",
+    "id": "73fc924a77c8972b",
+    "artist": "Electric Jaguar Baby + Kubota",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Sortie 13",
+    "city": "Pessac",
+    "price": null,
+    "url": "https://www.sortie-13.com/evenementiel/fuzz-sessions-%233-%3A-electric-jaguar-baby-%2B-kubota",
+    "source": "sortie-13"
+  },
+  {
+    "id": "b287e4736bb890ed",
+    "artist": "JAVA MCANUFF",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Rock School Barbey",
     "city": "Bordeaux",
     "price": null,
-    "url": "https://www.crous-bordeaux.fr/evenement/cinemarne/",
-    "source": "mac-3"
+    "url": "https://www.rockschool-barbey.com/agenda/1221/java-mcanuff",
+    "source": "rock-school-barbey"
   },
   {
-    "id": "4fc5b48d73a76108",
-    "artist": "L'Arbre sans fin (Camille Arcache et Eliott Khosla)",
-    "date": "2026-12-08T20:00:00",
-    "venue": "Le Rocher de Palmer",
-    "city": "Cenon",
+    "id": "f9678571d57833cc",
+    "artist": "KINKOFFI",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
     "price": null,
-    "url": "https://lerocherdepalmer.fr/agenda/larbre-sans-fin",
-    "source": "rocher-de-palmer"
+    "url": "https://bienpublic-bordeaux.com/evenement/kinkoffi-dj-set-bordeaux/",
+    "source": "bien-public"
   },
   {
-    "id": "3ed882d83bff6f5e",
-    "artist": "Organization",
+    "id": "dee71dc5d8b64015",
+    "artist": "La Ruda",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-05/la-ruda/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
+    "id": "0e27996d50bb98d5",
+    "artist": "Les Viatiques: Super Venus, Dj Loule, Roman Danilo",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/les-viatiques-super-venus-dj-loule-roman-danilo/",
+    "source": "bien-public"
+  },
+  {
+    "id": "f9db7cdd5f02fc19",
+    "artist": "Sol Hess & the Boom Boom Doom + Inflatable Dead Horse",
+    "date": "2026-12-05T20:00:00",
+    "venue": "La Maison Allez Les Filles",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.relache.fr/d-tails-et-inscription/sol-hess-the-boom-boom-doom-inflatable-dead-horse",
+    "source": "relache"
+  },
+  {
+    "id": "ea7e6c7630478f28",
+    "artist": "WAMEN + CHLOËMOI",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1234/wamen",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "c03253ce71cd440d",
+    "artist": "Ibeyi + Léonie Barbot",
+    "date": "2026-12-05T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/ibeyi",
+    "source": "krakatoa"
+  },
+  {
+    "id": "e45607c4da23b454",
+    "artist": "Chic Swing",
+    "date": "2026-12-06T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/chic-swing/",
+    "source": "bien-public"
+  },
+  {
+    "id": "6a340133cf801594",
+    "artist": "Lendemain de veille",
+    "date": "2026-12-07T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1272/lendemain-de-veille",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "197102b43930f100",
+    "artist": "Crous en scène",
     "date": "2026-12-09T19:00:00",
     "venue": "Café Culturel – (S)pace’ Campus",
     "city": "Pessac",
@@ -90,18 +310,88 @@
     "source": "mac-3"
   },
   {
-    "id": "3e3aa55dddf47b6c",
-    "artist": "Organization",
+    "id": "169d8e8944ab678a",
+    "artist": "Superbus",
+    "date": "2026-12-09T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/superbus-ok-ko-tour-09-decembre-2026-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "64dca4756657b8d0",
+    "artist": "Bigflo & Oli",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/bigflo-oli-karma-tour-10-decembre-2026-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "b0b37703cc7b9d9b",
+    "artist": "KID KAPICHI + DEMOB HAPPY",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1219/kid-kapichi",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "72fa93162ca60151",
+    "artist": "Pass - Luther + Rouhnaa",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/pass-luther-rouhnaa",
+    "source": "krakatoa"
+  },
+  {
+    "id": "cefcb3d158a5e544",
+    "artist": "Sublime Club",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/sublime-club/",
+    "source": "bien-public"
+  },
+  {
+    "id": "c26634e300192e20",
+    "artist": "SUIF + AMÉLIA TABEÏ",
     "date": "2026-12-10T20:00:00",
     "venue": "L’Inconnue",
     "city": "Talence",
-    "price": "10 EUR\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=",
+    "price": "10 €",
     "url": "https://linconnue.fr/event/amelia-tabei/",
     "source": "linconnue"
   },
   {
+    "id": "43f3683f643140ca",
+    "artist": "Super Jeudi",
+    "date": "2026-12-10T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/super-jeudi-2026-12-10",
+    "source": "ublo"
+  },
+  {
+    "id": "cdd2b593c7227fe0",
+    "artist": "Luther",
+    "date": "2026-12-10T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/luther",
+    "source": "krakatoa"
+  },
+  {
     "id": "803248ba9c67f156",
-    "artist": "Magma + Manuel Bienvenu",
+    "artist": "MAGMA + MANUEL BIENVENU",
     "date": "2026-12-10T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -110,8 +400,28 @@
     "source": "rocher-de-palmer"
   },
   {
+    "id": "5a99a7d190090a49",
+    "artist": "DAKEEZ + OZZY",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1220/dakeez",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "b2e38c2361716dad",
+    "artist": "Krose",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/krose/",
+    "source": "bien-public"
+  },
+  {
     "id": "157e1473ca3efab6",
-    "artist": "Mica Millar",
+    "artist": "MICA MILLAR",
     "date": "2026-12-11T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -120,18 +430,28 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "9d9afc90aebff83b",
-    "artist": "Sniper",
+    "id": "860a7517638c507a",
+    "artist": "Rounhaa",
     "date": "2026-12-11T20:30:00",
-    "venue": "Le Rocher de Palmer",
-    "city": "Cenon",
-    "price": null,
-    "url": "https://lerocherdepalmer.fr/agenda/sniper-0",
-    "source": "rocher-de-palmer"
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": "Gratuit",
+    "url": "https://krakatoa.org/agenda/rounhaa",
+    "source": "krakatoa"
   },
   {
-    "id": "a3224f7f0b451e27",
-    "artist": "Organization",
+    "id": "b68154edd97ee2c6",
+    "artist": "Le super bal",
+    "date": "2026-12-12T19:00:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-12/super-bal/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
+    "id": "81ab54a592a9b9f9",
+    "artist": "Le Bus des curiosités en décembre",
     "date": "2026-12-12T19:30:00",
     "venue": "MAC 3",
     "city": "Pessac",
@@ -140,8 +460,98 @@
     "source": "mac-3"
   },
   {
+    "id": "56e5135685c18044",
+    "artist": "Bonbons Piment",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/bonbons-piment-12-decembre-bien-public/",
+    "source": "bien-public"
+  },
+  {
+    "id": "dc37f83418efe60d",
+    "artist": "Bulle musicale : Koline",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Au pôle culturel Jacques Mayoux",
+    "city": "Yvrac",
+    "price": "Gratuit",
+    "url": "https://krakatoa.org/agenda/bulle-musicale-koline",
+    "source": "krakatoa"
+  },
+  {
+    "id": "11f7d994f8cdcd92",
+    "artist": "Bulle musicale des Andes",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Bibliothèque de Léognan",
+    "city": "Léognan",
+    "price": "Gratuit",
+    "url": "https://krakatoa.org/agenda/bulle-musicale-des-andes",
+    "source": "krakatoa"
+  },
+  {
+    "id": "30da9deaac7a9357",
+    "artist": "Tempt Fate + Sickmind + Altered Shade",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Sortie 13",
+    "city": "Pessac",
+    "price": null,
+    "url": "https://www.sortie-13.com/evenementiel/tempt-fate-sickmind-altered-shade",
+    "source": "sortie-13"
+  },
+  {
+    "id": "a3843b984ee13faa",
+    "artist": "K-Pop Forever",
+    "date": "2026-12-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/k-pop-forever-en-concert-13-decembre-2026-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "d2352dcf8c90da7f",
+    "artist": "Lee & Wood",
+    "date": "2026-12-13T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/lee-wood/",
+    "source": "bien-public"
+  },
+  {
+    "id": "67cd2b8b3ef4f025",
+    "artist": "Disiz",
+    "date": "2026-12-16T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/disiz-en-concert-16-decembre-2026-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "f466148785f26de7",
+    "artist": "Feu! Chatterton",
+    "date": "2026-12-17T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/feu-chatterton-en-concert-17-decembre-2026-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "8e7ea83094373988",
+    "artist": "Super Jeudi",
+    "date": "2026-12-17T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/super-jeudi-2026-12-17",
+    "source": "ublo"
+  },
+  {
     "id": "eb3916c3e3371cbc",
-    "artist": "Vincent Peirani - Living Being IV + Kaouann",
+    "artist": "VINCENT PEIRANI - Living Being IV + KAOUANN",
     "date": "2026-12-17T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -150,8 +560,28 @@
     "source": "rocher-de-palmer"
   },
   {
+    "id": "a1dce74bcb3e1699",
+    "artist": "Freedom Jazz Band",
+    "date": "2026-12-18T20:30:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-18/freedom-jazz-band/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
+    "id": "c43a3d5948652fd8",
+    "artist": "Freedom Jazz Dance - Bal de l’Orchestre d’Harmonie de Bordeaux",
+    "date": "2026-12-18T20:30:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-18/freedom-jazz-dance-bal-de-lorchestre-dharmonie-de-bordeaux-20260902/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
     "id": "3d5e9c0e89b799db",
-    "artist": "Joyce Jonathan",
+    "artist": "JOYCE JONATHAN",
     "date": "2026-12-18T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -160,18 +590,38 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "a099eb476607a5f3",
-    "artist": "Organization",
+    "id": "8b9684e85ed64038",
+    "artist": "L’école de L’Inconnue – Concerts",
     "date": "2026-12-19T16:00:00",
     "venue": "L’Inconnue",
     "city": "Talence",
-    "price": "10 EUR\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=",
+    "price": "10 €",
     "url": "https://linconnue.fr/event/lecole-de-linconnue-concerts-3/",
     "source": "linconnue"
   },
   {
+    "id": "3e58bf9e25583f77",
+    "artist": "Hyper Noël : Xu Tension",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/xu-tension-dj-set-bordeaux/",
+    "source": "bien-public"
+  },
+  {
+    "id": "52e206731abe68d2",
+    "artist": "LE JOUR DU KIWI",
+    "date": "2026-12-31T20:30:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/le-jour-du-kiwi-theatre-des-salinieres/",
+    "source": "lentrepot"
+  },
+  {
     "id": "2cf998cce8480343",
-    "artist": "Ali Amran + Tiwiza",
+    "artist": "ALI AMRAN + TIWIZA",
     "date": "2027-01-09T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -180,8 +630,8 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "982533a1c0776fe5",
-    "artist": "Chloé",
+    "id": "a5cc724ba78b5d2a",
+    "artist": "CHLOÉ Shape of the Unknown live",
     "date": "2027-01-09T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -190,8 +640,18 @@
     "source": "rocher-de-palmer"
   },
   {
+    "id": "e28fc819a7573522",
+    "artist": "HOP(E)",
+    "date": "2027-01-09T20:30:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/hope-comedie-musicale-improvisee/",
+    "source": "lentrepot"
+  },
+  {
     "id": "bc075c854667add9",
-    "artist": "Miossec + Svolta",
+    "artist": "MIOSSEC + SVOLTA",
     "date": "2027-01-09T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -200,18 +660,38 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "d58573754add7791",
-    "artist": "Organization",
-    "date": "2027-01-14T19:00:00",
-    "venue": "Maison des arts – UBM",
+    "id": "b287c237adc2cb6d",
+    "artist": "Gran'Ma Quintet",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Sortie 13",
     "city": "Pessac",
     "price": null,
-    "url": "https://www.crous-bordeaux.fr/evenement/la-rencontre-de-toutes-les-danses-2027/",
-    "source": "mac-3"
+    "url": "https://www.sortie-13.com/evenementiel/granma-quintet",
+    "source": "sortie-13"
   },
   {
-    "id": "2f3d243e5e0bef8b",
-    "artist": "Orpheus 21",
+    "id": "81d68ae21e535dce",
+    "artist": "La Rue Kétanou",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2027-01-15/la-rue-ketanou/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
+    "id": "34baf603069655f3",
+    "artist": "Juste Shani + La Giù",
+    "date": "2027-01-15T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/juste-shani",
+    "source": "krakatoa"
+  },
+  {
+    "id": "a09d19bd89c25e93",
+    "artist": "ORPHEUS 21 MUSIQUE POUR LA VIE ET LA DIGNITÉ",
     "date": "2027-01-15T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -220,8 +700,8 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "1cfd17c3a7b3b28b",
-    "artist": "Zamdane",
+    "id": "857c2db5bbdcf652",
+    "artist": "ZAMDANE - Le Spectacle RAHMA",
     "date": "2027-01-15T20:30:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -230,24 +710,14 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "ac111b85c1a4affd",
-    "artist": "Organization",
-    "date": "2027-01-16T00:00:00",
-    "venue": "L’Inconnue",
-    "city": "Talence",
-    "price": null,
-    "url": "https://linconnue.fr/event/stage-jeune-public-parents-enfants-3/",
-    "source": "linconnue"
-  },
-  {
-    "id": "0c957239744ca662",
-    "artist": "Tremplin Action Jazz",
+    "id": "80bd8b995bb511bd",
+    "artist": "H.ü.L.K",
     "date": "2027-01-16T20:00:00",
-    "venue": "Le Rocher de Palmer",
-    "city": "Cenon",
-    "price": "Gratuit",
-    "url": "https://lerocherdepalmer.fr/agenda/tremplin-action-jazz-1",
-    "source": "rocher-de-palmer"
+    "venue": "Sortie 13",
+    "city": "Pessac",
+    "price": null,
+    "url": "https://www.sortie-13.com/evenementiel/h.%C3%BC.l.k",
+    "source": "sortie-13"
   },
   {
     "id": "8030040fb54a9c06",
@@ -260,8 +730,18 @@
     "source": "rocher-de-palmer"
   },
   {
+    "id": "e10f23d74752134c",
+    "artist": "Svinkels",
+    "date": "2027-01-16T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/svinkels",
+    "source": "krakatoa"
+  },
+  {
     "id": "e68bc256d996968a",
-    "artist": "Rhapsody of Fire + Serious Black",
+    "artist": "RHAPSODY OF FIRE + SERIOUS BLACK",
     "date": "2027-01-17T19:00:00",
     "venue": "Le Rocher de Palmer",
     "city": "Cenon",
@@ -270,8 +750,8 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "21d550231124a8e0",
-    "artist": "Organization",
+    "id": "fad4f6d3167a5105",
+    "artist": "Crous en scène",
     "date": "2027-01-20T19:00:00",
     "venue": "Café Culturel – (S)pace’ Campus",
     "city": "Pessac",
@@ -280,8 +760,28 @@
     "source": "mac-3"
   },
   {
+    "id": "f290674c88e55aaf",
+    "artist": "Bertrand Belin",
+    "date": "2027-01-21T20:30:00",
+    "venue": "Au Pin Galant",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/bertrand-belin",
+    "source": "krakatoa"
+  },
+  {
+    "id": "1bf4e68a802aa8d1",
+    "artist": "Parallyx",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Sortie 13",
+    "city": "Pessac",
+    "price": null,
+    "url": "https://www.sortie-13.com/evenementiel/parallyx",
+    "source": "sortie-13"
+  },
+  {
     "id": "f9701ece2a8b0003",
-    "artist": "Aloïse Sauvage",
+    "artist": "ALOÏSE SAUVAGE",
     "date": "2027-01-22T20:30:00",
     "venue": "Rock School Barbey",
     "city": "Cenon",
@@ -290,8 +790,28 @@
     "source": "rocher-de-palmer"
   },
   {
-    "id": "fe3cf2fbbbb10b6a",
-    "artist": "Organization",
+    "id": "26c61bb3de769e36",
+    "artist": "Marguerite",
+    "date": "2027-01-22T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/marguerite",
+    "source": "krakatoa"
+  },
+  {
+    "id": "e2c417b5516f26ba",
+    "artist": "Wildfire",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Sortie 13",
+    "city": "Pessac",
+    "price": null,
+    "url": "https://www.sortie-13.com/evenementiel/wildfire-release-party",
+    "source": "sortie-13"
+  },
+  {
+    "id": "257c9e29d89109fe",
+    "artist": "Concert Noée",
     "date": "2027-01-28T20:00:00",
     "venue": "Mac 3 – (S)pace’ Campus",
     "city": "Pessac",
@@ -300,18 +820,128 @@
     "source": "mac-3"
   },
   {
-    "id": "f6254bc481f5f02a",
-    "artist": "Organization",
-    "date": "2027-02-04T20:00:00",
-    "venue": "tnba – Salle Vauthier",
-    "city": "Bordeaux",
+    "id": "02c14be1bd5bc20c",
+    "artist": "Tribute Daft Punk",
+    "date": "2027-01-28T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
     "price": null,
-    "url": "https://www.crous-bordeaux.fr/evenement/soiree-etudiante-au-tnba-2/",
-    "source": "mac-3"
+    "url": "https://www.arkeaarena.com/evenements/robot-rock-alive-tribute-daft-punk-28-janvier-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
   },
   {
-    "id": "4e889378897349a0",
-    "artist": "Organization",
+    "id": "d123cc135c1d22c7",
+    "artist": "Altın Gün",
+    "date": "2027-01-28T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/altin-gun",
+    "source": "krakatoa"
+  },
+  {
+    "id": "4710c1050dfb724f",
+    "artist": "JOHNNY MAFIA",
+    "date": "2027-01-29T20:00:00",
+    "venue": "18Bourbon Street",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.lastrodomebdx.fr/2026/09/05/29-01-johnny-mafia-18bourbon-street/",
+    "source": "astroshow"
+  },
+  {
+    "id": "29320a5be9b3d8f4",
+    "artist": "Adèle Castillon",
+    "date": "2027-01-29T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/adele-castillon",
+    "source": "krakatoa"
+  },
+  {
+    "id": "04c5577a18bd76e9",
+    "artist": "Zaoui",
+    "date": "2027-01-30T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/zaoui",
+    "source": "krakatoa"
+  },
+  {
+    "id": "ccc7bdc09e7463ed",
+    "artist": "Deep Purple",
+    "date": "2027-02-02T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/deep-purple-en-concert-02-fevrier-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "3379236c5690d016",
+    "artist": "CAMP CLAUDE + LUXIE",
+    "date": "2027-02-04T20:00:00",
+    "venue": "Vivres de l'Art",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.lastrodomebdx.fr/2026/09/15/05-11-camp-claude-guest-vivres-de-lart/",
+    "source": "astroshow"
+  },
+  {
+    "id": "d712be81d9328bb9",
+    "artist": "La Fève",
+    "date": "2027-02-04T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/la-feve-finis-les-tour-04-fevrier-2027",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "576da962fbd78ef3",
+    "artist": "Pomme + Bells Larsen",
+    "date": "2027-02-05T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/pomme",
+    "source": "krakatoa"
+  },
+  {
+    "id": "95a7eed9f66bc0ae",
+    "artist": "Pass 3 concerts Club",
+    "date": "2027-02-06T20:00:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/pass-3-concerts-club",
+    "source": "krakatoa"
+  },
+  {
+    "id": "fb7fe01f1f3244b1",
+    "artist": "RATATAM ! Festival jeune public",
+    "date": "2027-02-06T20:00:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/ratatam-festival-jeune-public-10eme-edition/",
+    "source": "lentrepot"
+  },
+  {
+    "id": "0ad06d2369bd1611",
+    "artist": "Hello Québec + Les Louanges + Bibi Club + Grand Eugène",
+    "date": "2027-02-06T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/hello-quebec",
+    "source": "krakatoa"
+  },
+  {
+    "id": "899f9b4552415085",
+    "artist": "SOIRÉE ÉTUDIANTE À L’OPÉRA",
     "date": "2027-02-08T20:00:00",
     "venue": "Opéra National de Bordeaux",
     "city": "Bordeaux",
@@ -320,8 +950,18 @@
     "source": "mac-3"
   },
   {
-    "id": "5866c63f4159a6ba",
-    "artist": "Organization",
+    "id": "d376337ab6c31de1",
+    "artist": "LÉA ET LA BOITE À COLÈRE",
+    "date": "2027-02-09T14:00:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/lea-et-la-boite-a-colere-spectacle-scolaire/",
+    "source": "lentrepot"
+  },
+  {
+    "id": "d7bd6fb3211cb04e",
+    "artist": "Crous en scène",
     "date": "2027-02-10T19:00:00",
     "venue": "Café Culturel – (S)pace’ Campus",
     "city": "Pessac",
@@ -330,18 +970,58 @@
     "source": "mac-3"
   },
   {
-    "id": "800f9f27456dcd1e",
-    "artist": "Organization",
-    "date": "2027-02-13T14:00:00",
-    "venue": "L’Inconnue",
-    "city": "Talence",
-    "price": "10 EUR\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=",
-    "url": "https://linconnue.fr/event/stage-jeu-en-groupe-3/",
-    "source": "linconnue"
+    "id": "2d2c1b27a095cb99",
+    "artist": "Enola Cox",
+    "date": "2027-02-10T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/enola-cox-2027-02-10",
+    "source": "ublo"
   },
   {
-    "id": "9b61cee2cda8b117",
-    "artist": "Organization",
+    "id": "58306617e89b8827",
+    "artist": "Acid Arab",
+    "date": "2027-02-11T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/acid-arab-live",
+    "source": "krakatoa"
+  },
+  {
+    "id": "80adc95ffc0848a6",
+    "artist": "LES MESSAGERS",
+    "date": "2027-02-12T20:00:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/les-messagers-cie-attractions-et-phenomenes/",
+    "source": "lentrepot"
+  },
+  {
+    "id": "88e482e35c47082f",
+    "artist": "aupinard",
+    "date": "2027-02-12T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/aupinard",
+    "source": "krakatoa"
+  },
+  {
+    "id": "423d30edc883dec6",
+    "artist": "MONO",
+    "date": "2027-02-14T19:00:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/mono",
+    "source": "krakatoa"
+  },
+  {
+    "id": "64babbeda901b31c",
+    "artist": "Tremplin Pulsations demi-finale régionale",
     "date": "2027-02-18T19:30:00",
     "venue": "Café Culturel – (S)pace’ Campus",
     "city": "Pessac",
@@ -350,18 +1030,58 @@
     "source": "mac-3"
   },
   {
-    "id": "05b3839261d0e606",
-    "artist": "Organization",
+    "id": "eaf9c7ebed9e3faa",
+    "artist": "A2H",
+    "date": "2027-02-19T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/a2h-2027-02-19",
+    "source": "ublo"
+  },
+  {
+    "id": "96691fb7fab2a24f",
+    "artist": "Chest. + Tessina",
+    "date": "2027-02-20T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/chest",
+    "source": "krakatoa"
+  },
+  {
+    "id": "ce699b1f86ceb3b0",
+    "artist": "Pamela",
+    "date": "2027-02-26T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/pamela",
+    "source": "krakatoa"
+  },
+  {
+    "id": "8ef975e8546ea075",
+    "artist": "SOURDURE + 1ère partie",
     "date": "2027-03-04T20:00:00",
     "venue": "L’Inconnue",
     "city": "Talence",
-    "price": "10 EUR\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=\t\t\t\t\t\t\tCLASS=",
+    "price": "10 €",
     "url": "https://linconnue.fr/event/sourdure-1ere-partie/",
     "source": "linconnue"
   },
   {
-    "id": "ee4009727768e0dc",
-    "artist": "Organization",
+    "id": "37cf03b7f9815e6f",
+    "artist": "Biga*Ranx",
+    "date": "2027-03-05T20:30:00",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "price": null,
+    "url": "https://krakatoa.org/agenda/bigaranx",
+    "source": "krakatoa"
+  },
+  {
+    "id": "2bf42c88343403a0",
+    "artist": "Le Bus des curiosités en mars",
     "date": "2027-03-09T19:30:00",
     "venue": "(S)pace’ Campus",
     "city": "Pessac",
@@ -370,13 +1090,323 @@
     "source": "mac-3"
   },
   {
-    "id": "a3331f481bb8bbc2",
-    "artist": "Organization",
+    "id": "812408b7e584e395",
+    "artist": "L2B",
+    "date": "2027-03-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/l2b-en-concert-13-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "2e8996e0fc96c86b",
+    "artist": "Crous en scène – édition à la Mac 3 !",
     "date": "2027-03-17T19:00:00",
     "venue": "Mac 3 – (S)pace’ Campus",
     "city": "Pessac",
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/crous-en-scene-edition-a-la-mac-3/",
     "source": "mac-3"
+  },
+  {
+    "id": "5c23ec3a7bd69dec",
+    "artist": "Ninho",
+    "date": "2027-03-24T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/ninho-quattro-tour-24-mars-au-25-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "0d80b876c72c1521",
+    "artist": "ARTHUR H",
+    "date": "2027-03-25T20:30:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/arthur-h/",
+    "source": "lentrepot"
+  },
+  {
+    "id": "cfa84d0d87ec17e7",
+    "artist": "Ibrahim Maalouf",
+    "date": "2027-03-26T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/ibrahim-maalouf-20-ans-de-live-26-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "4f191ceb0bac2232",
+    "artist": "SDM",
+    "date": "2027-03-28T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/sdm-en-concert-28-mars-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "1c8f9188f28fdc6c",
+    "artist": "Christophe Maé",
+    "date": "2027-04-01T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/christophe-mae-en-concert-01-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "2b252bfbee1692e1",
+    "artist": "Lushe",
+    "date": "2027-04-01T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/lushe-2027-04-01",
+    "source": "ublo"
+  },
+  {
+    "id": "259c00eddb202e61",
+    "artist": "Niro",
+    "date": "2027-04-03T19:30:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2027-04-03/niro/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
+    "id": "9152fea28f5b20c4",
+    "artist": "TKS 2G",
+    "date": "2027-04-16T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/tks-2g-2027-04-16",
+    "source": "ublo"
+  },
+  {
+    "id": "5154601b9b4f520b",
+    "artist": "Tayc",
+    "date": "2027-04-18T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/tayc-joya-tour-18-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "973fe4f630e52e34",
+    "artist": "Keen'V",
+    "date": "2027-04-21T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/keen-v-a-nos-20-ans-21-avril-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "056ed05a71abc3ee",
+    "artist": "Sheng",
+    "date": "2027-04-23T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/sheng-2027-04-23",
+    "source": "ublo"
+  },
+  {
+    "id": "d2492ce320bcabc6",
+    "artist": "Sortilège + High Power + Wildfire",
+    "date": "2027-05-08T19:30:00",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/bordeaux/2027-05-08/sortilege-high-power-wildfire-les-legendes-ne-meurent-jamais/",
+    "source": "salle-des-fetes-grand-parc"
+  },
+  {
+    "id": "5c4c87a535f50eb9",
+    "artist": "Meute",
+    "date": "2027-05-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/meute-en-concert-13-mai-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "0e380289999932c8",
+    "artist": "Sami Landri",
+    "date": "2027-05-18T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/sami-landri-2027-05-18",
+    "source": "ublo"
+  },
+  {
+    "id": "7107866855ad6ca1",
+    "artist": "Vianney",
+    "date": "2027-05-21T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/vianney-22-mai-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "2dfc42f18885e6d1",
+    "artist": "THE GROGANS + GURL",
+    "date": "2027-05-31T20:00:00",
+    "venue": "Mac 3 – (S)pace’ Campus",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.relache.fr/d-tails-et-inscription/relache-17-the-grogans-aus-gurl",
+    "source": "relache"
+  },
+  {
+    "id": "4ed8b1386ad0a92a",
+    "artist": "PI JA MA",
+    "date": "2027-06-11T20:30:00",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.lentrepot-lehaillan.com/events/pi-ja-ma/",
+    "source": "lentrepot"
+  },
+  {
+    "id": "2583005a739965ec",
+    "artist": "Queens Of The Stone Age",
+    "date": "2027-06-15T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/queens-of-the-stone-age-perfecth-world-tour-15-juin-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "15ed9babc4c2256d",
+    "artist": "LaryRock Festival",
+    "date": "2027-08-07T18:30:00",
+    "venue": "LaryRock Festival",
+    "city": "Chevanceaux",
+    "price": "10 €",
+    "url": "https://www.laryrock-festival.fr/event/laryrock-festival-2027-2",
+    "source": "festival-laryrock"
+  },
+  {
+    "id": "84feb8b818cea793",
+    "artist": "Festival 666",
+    "date": "2027-08-13T20:00:00",
+    "venue": "Festival 666",
+    "city": "Cercoux",
+    "price": null,
+    "url": "https://www.festival666.com/",
+    "source": "festival-666"
+  },
+  {
+    "id": "f72041d993124805",
+    "artist": "FONTAINES D.C.",
+    "date": "2027-08-27T20:00:00",
+    "venue": "Festival Pagaille",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://pagaille-festival.fr/artiste/fontaines-d-c/",
+    "source": "festival-pagaille"
+  },
+  {
+    "id": "a84e4fb8de992c8b",
+    "artist": "Bigflo & Oli",
+    "date": "2027-10-16T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/bigflo-et-oli-karma-tour-16-octobre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "b501bf59ad476c77",
+    "artist": "Angèle",
+    "date": "2027-10-23T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/angele-instinct-tour-23-octobre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "d7ba12daa211d4e1",
+    "artist": "Mika",
+    "date": "2027-11-02T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/mika-everything-in-cartoon-motion-everywhere-02-novembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "b3f4c2b457037698",
+    "artist": "Forever 90's",
+    "date": "2027-11-06T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/forever-90-s-la-tournee-06-novembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "745c830e7ab5f860",
+    "artist": "Interstellar Live",
+    "date": "2027-11-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/interstellar-live-en-cine-concert-13-novembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "1011a21d357fc55a",
+    "artist": "Jenifer",
+    "date": "2027-11-21T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/jenifer-dj-tour-21-novembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "7913d37b2753c467",
+    "artist": "Leto",
+    "date": "2027-12-05T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/leto-en-concert-05-decembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "4dfc03c1d977d5cc",
+    "artist": "Bouss",
+    "date": "2027-12-11T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/bouss-pour-le-peuple-11-decembre-2027-billetterie-bordeaux",
+    "source": "arkea-arena"
+  },
+  {
+    "id": "611587826dd0ce6b",
+    "artist": "Michael Gregorio",
+    "date": "2028-02-13T20:00:00",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "price": null,
+    "url": "https://www.arkeaarena.com/evenements/michael-gregorio-symphonique-13-fevrier-2028-billetterie-bordeaux",
+    "source": "arkea-arena"
   }
 ]

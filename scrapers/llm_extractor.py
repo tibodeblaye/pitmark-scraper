@@ -28,7 +28,13 @@ from utils.cleaning import (
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_GEMINI_MODEL = "gemini-3.8-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_GEMINI_MODELS: tuple[str, ...] = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.1-flash-lite",
+)
 DEFAULT_MAX_SOURCE_CHARS = 16_000
 DEFAULT_MAX_BATCH_CHARS = 24_000
 DEFAULT_MAX_BATCH_SOURCES = 5
@@ -215,13 +221,25 @@ def _build_thinking_config(model: str) -> Optional[types.ThinkingConfig]:
     return None
 
 
+def _candidate_models(
+    primary_model: str,
+    exhausted_models: Optional[set[str]] = None,
+) -> list[str]:
+    ordered = [primary_model, *FALLBACK_GEMINI_MODELS]
+    unique = list(dict.fromkeys(ordered))
+    if not exhausted_models:
+        return unique
+    return [m for m in unique if m not in exhausted_models]
+
+
 def extract_concerts_batch_with_gemini(
     batch: list[PendingLlmItem],
     *,
     api_key: Optional[str],
     model: str = DEFAULT_GEMINI_MODEL,
+    exhausted_models: Optional[set[str]] = None,
 ) -> dict[str, list[Concert]]:
-    """Extrait les concerts d'un lot de pages en un seul appel Gemini structuré."""
+    """Extrait les concerts d'un lot de pages en un seul appel Gemini avec bascule automatique de modèle."""
     if not batch:
         return {}
 
@@ -229,62 +247,100 @@ def extract_concerts_batch_with_gemini(
         logger.warning("GEMINI_API_KEY absente — extraction IA ignorée pour %d source(s).", len(batch))
         return {}
 
+    if exhausted_models is None:
+        exhausted_models = set()
+
+    candidates = _candidate_models(model, exhausted_models)
+    if not candidates:
+        raise DailyQuotaExceededError("Tous les modèles Gemini configurés ont épuisé leur quota.")
+
     prompt = _build_batch_prompt(batch)
     client = genai.Client(
         api_key=api_key,
         http_options=types.HttpOptions(timeout=90_000),
     )
 
-    thinking_cfg = _build_thinking_config(model)
-    config_kwargs: dict = {
-        "response_mime_type": "application/json",
-        "response_schema": BatchExtractedConcertList,
-        "temperature": 0.1,
-    }
-    if thinking_cfg is not None:
-        config_kwargs["thinking_config"] = thinking_cfg
-
     batch_label = ", ".join(item.source.source for item in batch)
     max_retries = 2
     response = None
+    last_error: Optional[Exception] = None
 
-    for attempt in range(max_retries + 1):
-        try:
-            response = client.models.generate_content(
-                model=model,
-                contents=prompt,
-                config=types.GenerateContentConfig(**config_kwargs),
-            )
-            break
-        except genai_errors.APIError as exc:
-            # Si le modèle rejette thinking_config (HTTP 400), on retente sans
-            if exc.code == 400 and "thinking" in str(exc).lower() and "thinking_config" in config_kwargs:
-                logger.warning("[%s] thinking_config non supporté par %s — nouvelle tentative sans.", batch_label, model)
-                config_kwargs.pop("thinking_config", None)
-                continue
+    for active_model in candidates:
+        thinking_cfg = _build_thinking_config(active_model)
+        config_kwargs: dict = {
+            "response_mime_type": "application/json",
+            "response_schema": BatchExtractedConcertList,
+            "temperature": 0.1,
+        }
+        if thinking_cfg is not None:
+            config_kwargs["thinking_config"] = thinking_cfg
 
-            if _is_daily_quota_error(exc):
-                raise DailyQuotaExceededError(
-                    f"Quota journalier Gemini épuisé sur {model} (HTTP 429)."
-                ) from exc
-
-            if exc.code in {429, 500, 503, 504} and attempt < max_retries:
-                backoff = 4.0 * (attempt + 1)
-                logger.warning(
-                    "[%s] Gemini temporairement indisponible (HTTP %s) — nouvelle tentative dans %.0fs (%d/%d)",
-                    batch_label,
-                    exc.code,
-                    backoff,
-                    attempt + 1,
-                    max_retries,
+        model_succeeded = False
+        for attempt in range(max_retries + 1):
+            try:
+                response = client.models.generate_content(
+                    model=active_model,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(**config_kwargs),
                 )
-                time.sleep(backoff)
-                continue
-            raise
+                model_succeeded = True
+                if active_model != model:
+                    logger.info("[%s] Extraction réussie via le modèle de secours %s.", batch_label, active_model)
+                break
+            except genai_errors.APIError as exc:
+                last_error = exc
+                # Si le modèle rejette thinking_config (HTTP 400), on retente sans
+                if exc.code == 400 and "thinking" in str(exc).lower() and "thinking_config" in config_kwargs:
+                    logger.warning("[%s] thinking_config non supporté par %s — nouvelle tentative sans.", batch_label, active_model)
+                    config_kwargs.pop("thinking_config", None)
+                    continue
+
+                if exc.code == 404:
+                    logger.warning("[%s] Modèle %s indisponible (HTTP 404) — bascule vers le modèle suivant.", batch_label, active_model)
+                    exhausted_models.add(active_model)
+                    break
+
+                if _is_daily_quota_error(exc):
+                    logger.warning("[%s] Quota journalier atteint sur %s (HTTP 429) — bascule vers le modèle suivant.", batch_label, active_model)
+                    exhausted_models.add(active_model)
+                    break
+
+                if exc.code in {429, 500, 503, 504} and attempt < max_retries:
+                    backoff = 4.0 * (attempt + 1)
+                    logger.warning(
+                        "[%s] %s temporairement indisponible (HTTP %s) — nouvelle tentative dans %.0fs (%d/%d)",
+                        batch_label,
+                        active_model,
+                        exc.code,
+                        backoff,
+                        attempt + 1,
+                        max_retries,
+                    )
+                    time.sleep(backoff)
+                    continue
+
+                # Après échec des retries (ex: 503/504 persistant), on tente le modèle suivant
+                logger.warning(
+                    "[%s] Échec persistant sur %s (HTTP %s) — bascule vers le modèle suivant.",
+                    batch_label,
+                    active_model,
+                    exc.code,
+                )
+                break
+
+        if model_succeeded:
+            break
+
+    if response is None:
+        if not _candidate_models(model, exhausted_models):
+            raise DailyQuotaExceededError(
+                "Tous les modèles Gemini configurés sont indisponibles ou ont épuisé leur quota journalier."
+            ) from last_error
+        if last_error:
+            raise last_error
+        return {item.source.source: [] for item in batch}
 
     results: dict[str, list[Concert]] = {item.source.source: [] for item in batch}
-    if response is None:
-        return results
 
     parsed: Optional[BatchExtractedConcertList] = None
     if getattr(response, "parsed", None) is not None:

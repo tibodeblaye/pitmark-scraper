@@ -18,15 +18,94 @@ from utils.cleaning import (
 logger = logging.getLogger(__name__)
 
 EVENT_TYPES = {"musicevent", "event", "festival", "concert"}
+MUSIC_SPECIFIC_TYPES = {"musicevent", "festival", "concert"}
+INVALID_PERFORMER_PLACEHOLDERS = {
+    "organization",
+    "organisation",
+    "person",
+    "musicgroup",
+    "performinggroup",
+    "tba",
+    "tbd",
+    "unknown",
+    "none",
+    "null",
+}
+NON_MUSIC_KEYWORDS = (
+    "stage ",
+    "atelier",
+    "ciné",
+    "cine",
+    "cinemarne",
+    "projection",
+    "conférence",
+    "conference",
+    "exposition",
+    "expo ",
+    "théâtre",
+    "theatre",
+    "danse",
+    "danses",
+    "jeune public",
+    "bus des curiosit",
+    "soirée étudiante au tnba",
+    "soiree etudiante au tnba",
+    "humour",
+    "stand-up",
+    "stand up",
+)
+MUSIC_ALLOW_KEYWORDS = (
+    "concert",
+    "musique",
+    "musical",
+    "festival",
+    "tremplin",
+    "scène",
+    "scene",
+    "dj",
+    "live",
+    "rock",
+    "metal",
+    "jazz",
+    "rap",
+    "electro",
+    "électro",
+    "chanson",
+    "opéra",
+    "opera",
+)
+
+
+def _extract_type_tokens(raw_type: Any) -> set[str]:
+    if isinstance(raw_type, str):
+        return {raw_type.rsplit("/", 1)[-1].rsplit(":", 1)[-1].lower()}
+    if isinstance(raw_type, list):
+        tokens: set[str] = set()
+        for item in raw_type:
+            tokens.update(_extract_type_tokens(item))
+        return tokens
+    return set()
 
 
 def _is_event_type(raw_type: Any) -> bool:
-    if isinstance(raw_type, str):
-        token = raw_type.rsplit("/", 1)[-1].rsplit(":", 1)[-1].lower()
-        return token in EVENT_TYPES
-    if isinstance(raw_type, list):
-        return any(_is_event_type(item) for item in raw_type)
-    return False
+    return bool(_extract_type_tokens(raw_type) & EVENT_TYPES)
+
+
+def _is_likely_music_event(event: dict[str, Any], artist: str, url: str) -> bool:
+    """Filtre les événements manifestement non musicaux (cinéma, stages, théâtre, danse) sur les blocs génériques @type=Event."""
+    type_tokens = _extract_type_tokens(event.get("@type"))
+    if type_tokens & MUSIC_SPECIFIC_TYPES:
+        return True
+
+    haystack = f"{artist} {clean_text(event.get('description'))} {url}".lower()
+    if any(kw in haystack for kw in NON_MUSIC_KEYWORDS):
+        if any(mk in haystack for mk in MUSIC_ALLOW_KEYWORDS):
+            # Ex: "stage jeu en groupe" ou "atelier musique" reste un stage/atelier
+            if any(strict in artist.lower() for strict in ("stage", "atelier", "ciné", "cine", "danse", "théâtre", "theatre")):
+                return False
+            return True
+        return False
+    return True
 
 
 def _collect_event_nodes(node: Any, collected: list[dict[str, Any]]) -> None:
@@ -61,25 +140,34 @@ def _collect_event_nodes(node: Any, collected: list[dict[str, Any]]) -> None:
         _collect_event_nodes(node["subEvent"], collected)
 
 
+def _is_valid_performer_name(name: str) -> bool:
+    return bool(name) and name.lower() not in INVALID_PERFORMER_PLACEHOLDERS
+
+
 def _extract_artist(event: dict[str, Any]) -> str:
     performer = event.get("performer")
     names: list[str] = []
 
     if isinstance(performer, str):
-        names.append(clean_text(performer))
+        cleaned = clean_text(performer)
+        if _is_valid_performer_name(cleaned):
+            names.append(cleaned)
     elif isinstance(performer, dict):
         name = clean_text(performer.get("name"))
-        if name:
+        if _is_valid_performer_name(name):
             names.append(name)
     elif isinstance(performer, list):
         for item in performer:
-            if isinstance(item, str) and clean_text(item):
-                names.append(clean_text(item))
-            elif isinstance(item, dict) and clean_text(item.get("name")):
-                names.append(clean_text(item.get("name")))
+            if isinstance(item, str):
+                cleaned = clean_text(item)
+                if _is_valid_performer_name(cleaned):
+                    names.append(cleaned)
+            elif isinstance(item, dict):
+                name = clean_text(item.get("name"))
+                if _is_valid_performer_name(name):
+                    names.append(name)
 
     if names:
-        # Déduplication simple en préservant l'ordre
         unique = list(dict.fromkeys(names))
         return " + ".join(unique)
 
@@ -204,6 +292,10 @@ def extract_concerts_from_jsonld(
         price, offer_url = _extract_price_and_offer_url(event)
         raw_url = event.get("url") or offer_url
         url = normalize_url(raw_url if isinstance(raw_url, str) else None, base_url)
+
+        if not _is_likely_music_event(event, artist, url):
+            logger.debug("[%s] Événement JSON-LD non musical ignoré : %s", source.source, artist)
+            continue
 
         concert_id = generate_concert_id(artist, iso_date, venue)
         concerts.append(

@@ -151,6 +151,19 @@ def _format_euro_amount(amount: float) -> str:
     return f"{amount:.2f}".replace(".", ",") + " €"
 
 
+def _sanitize_currency(currency: Optional[str]) -> str:
+    if not currency:
+        return "€"
+    cleaned = clean_text(currency)
+    match = re.match(r"^(€|\$|£|[A-Za-z]{3})\b", cleaned)
+    if not match:
+        return "€"
+    token = match.group(1).upper()
+    if token in {"EUR", "€"}:
+        return "€"
+    return token
+
+
 def normalize_price(
     raw_price: Any,
     currency: Optional[str] = None,
@@ -164,7 +177,7 @@ def normalize_price(
         return None
 
     if isinstance(raw_price, (int, float)):
-        symbol = "€" if not currency or currency.upper() in {"EUR", "€"} else currency.upper()
+        symbol = _sanitize_currency(currency)
         if raw_price <= 0:
             return "Gratuit"
         if symbol == "€":

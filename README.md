@@ -5,7 +5,7 @@ Backend Python modulaire destiné à alimenter l'application Android **Pitmark**
 ## Stratégie d'extraction hybride
 
 1. **Priorité JSON-LD** : recherche et parse les balises `<script type="application/ld+json">` (`schema.org/MusicEvent` ou `Event`).
-2. **Fallback Gemini Flash (`gemini-3.8-flash`)** : si aucun JSON-LD exploitable n'est présent, nettoie le HTML (suppression des scripts, menus et footers) puis demande à l'API Gemini une extraction en JSON structuré.
+2. **Fallback Gemini Flash par lots (`gemini-3.5-flash-lite` avec bascule automatique)** : si aucun JSON-LD exploitable n'est présent, nettoie le HTML (suppression des scripts, menus et footers), regroupe jusqu'à 5 sources par appel API et demande à Gemini une extraction en JSON structuré. En cas d'échec temporaire sur une source, le cache précédent dans `concerts.json` est conservé.
 
 ## Installation locale
 

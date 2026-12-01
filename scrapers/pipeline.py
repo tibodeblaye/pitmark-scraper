@@ -144,6 +144,8 @@ def run_pipeline(
                 len(batches),
             )
 
+            exhausted_models: set[str] = set()
+
             for batch_idx, batch in enumerate(batches, start=1):
                 batch_names = [item.source.source for item in batch]
                 total_chars = sum(len(item.cleaned_text) for item in batch)
@@ -160,6 +162,7 @@ def run_pipeline(
                         batch,
                         api_key=api_key,
                         model=gemini_model,
+                        exhausted_models=exhausted_models,
                     )
                     for src_name in batch_names:
                         extracted = batch_results.get(src_name, [])

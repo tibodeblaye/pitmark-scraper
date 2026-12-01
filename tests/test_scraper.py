@@ -39,11 +39,47 @@ class TestCleaningAndJsonLd(unittest.TestCase):
 
     def test_normalize_price(self) -> None:
         self.assertEqual(normalize_price(15, "EUR"), "15 €")
+        self.assertEqual(normalize_price(5, "EUR\t\t\tCLASS=\t\t\tCLASS="), "5 €")
         self.assertEqual(normalize_price(0, "EUR"), "Gratuit")
         self.assertEqual(normalize_price("Entrée libre"), "Gratuit")
         self.assertEqual(normalize_price("15.5", "EUR"), "15,50 €")
         self.assertIsNone(normalize_price("null"))
         self.assertIsNone(normalize_price(None))
+
+    def test_jsonld_ignores_organization_placeholder_and_non_music_events(self) -> None:
+        future_date = (datetime.now() + timedelta(days=12)).strftime("%Y-%m-%d")
+        html = f"""
+        <html><head><script type="application/ld+json">
+        [
+          {{
+            "@type": "Event",
+            "name": "JASON MIST",
+            "performer": "Organization",
+            "startDate": "{future_date}T20:00:00+01:00",
+            "offers": {{"@type": "Offer", "price": "5", "priceCurrency": "EUR\\t\\tCLASS="}},
+            "url": "https://linconnue.fr/event/jason-mist/"
+          }},
+          {{
+            "@type": "Event",
+            "name": "Stage jeu en groupe",
+            "performer": "Organization",
+            "startDate": "{future_date}T14:00:00+01:00",
+            "url": "https://linconnue.fr/event/stage-jeu-en-groupe/"
+          }},
+          {{
+            "@type": "Event",
+            "name": "Cinémarne - Projection film",
+            "performer": "Organization",
+            "startDate": "{future_date}T19:30:00+01:00",
+            "url": "https://www.crous-bordeaux.fr/evenement/cinemarne/"
+          }}
+        ]
+        </script></head><body></body></html>
+        """
+        extracted = extract_concerts_from_jsonld(html, self.source, self.source.url)
+        self.assertEqual(len(extracted), 1)
+        self.assertEqual(extracted[0].artist, "JASON MIST")
+        self.assertEqual(extracted[0].price, "5 €")
 
     def test_jsonld_extraction_and_deduplication(self) -> None:
         future_a = (datetime.now() + timedelta(days=10)).strftime("%Y-%m-%d")
@@ -219,7 +255,7 @@ class TestBatchingAndCachePreservation(unittest.TestCase):
 
         call_count = 0
 
-        def fake_gemini_batch(batch, *, api_key, model):
+        def fake_gemini_batch(batch, *, api_key, model, exhausted_models=None):
             nonlocal call_count
             call_count += 1
             raise DailyQuotaExceededError("Quota journalier atteint")
