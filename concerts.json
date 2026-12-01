@@ -156,6 +156,18 @@
     "image_url": "https://www.labellevilloise.com/uploads/2026/11/1920x1080-2-jxr4mg.webp"
   },
   {
+    "id": "9075ffa64d4bfd25",
+    "artist": "Les 100 Noms",
+    "date": "2026-12-02T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": "Gratuit",
+    "url": "https://lecafemusic.com/agenda/soiree-cabaret-impro-club-0",
+    "source": "le-cafemusic",
+    "genre": "Chanson",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-07/photo_impro.jpg?h=d67e29a9&itok=-4KamE9S"
+  },
+  {
     "id": "a4eaa39aa5d6149d",
     "artist": "Mauvaise Bouche",
     "date": "2026-12-02T20:00:00",
@@ -636,6 +648,18 @@
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/plateaux/01M6K0E3VDH8TNH2PYC22ME7QX.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261201%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261201T181314Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=c7daf461576b6d734500c9be61062f00a3e789db17800acf0847760ff49410ea"
   },
   {
+    "id": "24fdcb6355a0333c",
+    "artist": "Surprise Motherf*cker !",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": "Gratuit",
+    "url": "https://lecafemusic.com/agenda/surprise-motherfcker",
+    "source": "le-cafemusic",
+    "genre": "Rock",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-07/dsc_9385_1.jpg?h=a2f22cf0&itok=8X9xQOzF"
+  },
+  {
     "id": "1aca570ccb7d7213",
     "artist": "The Big Idea",
     "date": "2026-12-03T20:00:00",
@@ -852,6 +876,18 @@
     "image_url": "https://files.offi.fr/festival/9391/images/1000/d92cfccb75b292b48679196e22a9da7e.jpg"
   },
   {
+    "id": "fd261e92a0c7890a",
+    "artist": "La Jam de Noël",
+    "date": "2026-12-04T19:30:00",
+    "venue": "La Canopée, Halles du marché couvert",
+    "city": "Capbreton",
+    "price": "Gratuit",
+    "url": "https://www.facebook.com/events/1469234527874483",
+    "source": "le-circus-capbreton",
+    "genre": "Folk / Monde",
+    "image_url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1469234527874483"
+  },
+  {
     "id": "d4a4e004b6456f95",
     "artist": "Rage Against the Peppers + Clignement 182",
     "date": "2026-12-04T19:30:00",
@@ -874,6 +910,18 @@
     "source": "gaite-lyrique",
     "genre": "Électro",
     "image_url": "https://osuny-1b4da.kxcdn.com/rg7h9gxff3sxqnxj03x5jpzp5l83?width=1200&height=0&fit=inside&quality=80"
+  },
+  {
+    "id": "381e012a61355e32",
+    "artist": "Musical Écran",
+    "date": "2026-12-04T19:45:00",
+    "venue": "Cinéma les Montreurs d'Images",
+    "city": "Agen",
+    "price": "10 €",
+    "url": "https://www.le-florida.org/evenement/musical-ecran-4-12/",
+    "source": "le-florida-agen",
+    "genre": null,
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/09/Musical-ecran-2026-Big-mama-Thornton-1.jpg"
   },
   {
     "id": "ef890e5025568d2f",
@@ -1140,6 +1188,18 @@
     "image_url": null
   },
   {
+    "id": "68db49fe46515202",
+    "artist": "Peiremans+",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/peiremans-vendredi-04-decembre-2026/",
+    "source": "atabal-biarritz",
+    "genre": null,
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/06/pereimans-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "33e67dc74c7ee3a8",
     "artist": "Phoebe Bridgers",
     "date": "2026-12-04T20:00:00",
@@ -1164,6 +1224,18 @@
     "image_url": "https://www.bienpublic-bordeaux.com/uploads/2026/11/pepi-1-1205x1440.jpg"
   },
   {
+    "id": "404a7882aa1ace24",
+    "artist": "Pony Pony Run Run + Planète Fantôme",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Sans Réserve",
+    "city": "Bergerac",
+    "price": null,
+    "url": "https://rocksane.fr/index.php/agend/",
+    "source": "rocksane-bergerac",
+    "genre": "Pop",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/06/pprr-marble-scaled.jpeg"
+  },
+  {
     "id": "59c667ae6c61a69a",
     "artist": "Portugal. the Man",
     "date": "2026-12-04T20:00:00",
@@ -1174,6 +1246,18 @@
     "source": "elysee-montmartre",
     "genre": "Rock",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/portugal-the-man-elysee-montmartre.jpg"
+  },
+  {
+    "id": "038f8d364f7557bb",
+    "artist": "Sopycal • Soleil • Ip Rap",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Magnéto",
+    "city": "Bayonne",
+    "price": null,
+    "url": "https://loco-motive.fr/concert/sopycal-soleil-ip/",
+    "source": "le-magneto",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://loco-motive.fr/wp-content/uploads/2026/08/SOPYCAL-horizontal-_ROXANE_MO.jpg"
   },
   {
     "id": "4bf213c804664398",
@@ -1306,6 +1390,42 @@
     "source": "new-morning",
     "genre": null,
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8475.jpg"
+  },
+  {
+    "id": "ce3c61c469ae660e",
+    "artist": "Gam",
+    "date": "2026-12-04T20:30:00",
+    "venue": "La Centrifugeuse",
+    "city": "Pau",
+    "price": "Participation libre",
+    "url": "https://www.la-centrifugeuse.com/prog-centri_461.html",
+    "source": "la-centrifugeuse",
+    "genre": null,
+    "image_url": null
+  },
+  {
+    "id": "6667e190f92ddc71",
+    "artist": "Flox + Art-X",
+    "date": "2026-12-04T21:00:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/flox-enlill/",
+    "source": "la-route-du-son",
+    "genre": "Électro",
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/09/FLOX-PRESSE-09-scaled-e1788871335649.jpg"
+  },
+  {
+    "id": "430ef4ca384bbcfe",
+    "artist": "The Mojo Hounds",
+    "date": "2026-12-04T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=568",
+    "source": "cafe-le-baryton",
+    "genre": "Jazz / Soul",
+    "image_url": "https://cafelebaryton.com/photos_events/2026-12-04-the-mojo-hounds-1021-692762.png"
   },
   {
     "id": "54132c5f3905b8c4",
@@ -1476,6 +1596,18 @@
     "image_url": "https://files.offi.fr/lieu/3802/images/1000/66e236cc36fe17d617d87931d7f38aa9.png"
   },
   {
+    "id": "0c8872f529089d52",
+    "artist": "Les Fatals Picards",
+    "date": "2026-12-05T19:30:00",
+    "venue": "Le Tube - Les Bourdaines",
+    "city": "Seignosse",
+    "price": "28 €",
+    "url": "https://goazen.info/concerts/landes/seignosse/le-tube/les-fatals-picards_6b0c99e0860c733f8df7c093",
+    "source": "le-tube-seignosse",
+    "genre": "Rock",
+    "image_url": "https://goazen.info/api/medias/file/blob-758.webp"
+  },
+  {
     "id": "de4450146502c5af",
     "artist": "Soirée Grünt X StreetPress",
     "date": "2026-12-05T19:30:00",
@@ -1510,6 +1642,18 @@
     "source": "alhambra-paris",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://www.alhambra-paris.com/files/125/2609231148170.png"
+  },
+  {
+    "id": "edfe098773329314",
+    "artist": "Carmen Sea + Doodseskader",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Rocksane",
+    "city": "Bergerac",
+    "price": null,
+    "url": "https://rocksane.fr/index.php/agend/",
+    "source": "rocksane-bergerac",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/6c099b55fe8c2bd758a2685737036b92/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "cb11faad56e5242c",
@@ -1630,6 +1774,18 @@
     "source": "philharmonie-1",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3aada4f6618aa34803d8b9adb550a1b2/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "897769fc2fa69e83",
+    "artist": "Jam Session / Open Mic",
+    "date": "2026-12-05T20:00:00",
+    "venue": "L’Accordeur",
+    "city": "Saint-Denis-de-Pile",
+    "price": null,
+    "url": "https://www.laccordeurlasalle.com/concert/jam-session-open-mic/",
+    "source": "l-accordeur",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.laccordeurlasalle.com/wp-content/uploads/2026/06/Jam-session-matthias-wagner-unsplash-scaled.jpg"
   },
   {
     "id": "b287e4736bb890ed",
@@ -1884,6 +2040,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6a0338091f2b3a9c5d7a9ab15016e676/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "cbac40eb74f508ed",
+    "artist": "Peiremans+",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/peiremans-samedi-05-decembre-2026/",
+    "source": "atabal-biarritz",
+    "genre": null,
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/06/pereimans-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "d3f88954f4570049",
     "artist": "Rage Against Chili Peppers",
     "date": "2026-12-05T20:00:00",
@@ -1944,6 +2112,18 @@
     "image_url": null
   },
   {
+    "id": "1d7717669a5879d4",
+    "artist": "Amadou et Mariam",
+    "date": "2026-12-05T20:30:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "10 €",
+    "url": "https://www.le-florida.org/evenement/musical-ecran-5-12/",
+    "source": "le-florida-agen",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/09/Musical-ecran-2026-Amadou-Mariam-1.jpg"
+  },
+  {
     "id": "36370107d6877346",
     "artist": "Chlorine Free",
     "date": "2026-12-05T20:30:00",
@@ -1968,6 +2148,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/494-field_illustration_id-1779378154.jpg?h=9439726c&itok=c1BnwMWN"
   },
   {
+    "id": "2bb5db5d23fd5543",
+    "artist": "Pony Pony Run Run + Marnie",
+    "date": "2026-12-05T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/pony-pony-run-run",
+    "source": "le-cafemusic",
+    "genre": "Pop",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-04/54789ab0-9420-4845-9c42-d48ed4d52fb4.jpg?h=0bc8bfcd&itok=X6XMbrZ7"
+  },
+  {
     "id": "8c1807aad2a613e4",
     "artist": "The Inspector Cluzo + Grimskunk",
     "date": "2026-12-05T21:00:00",
@@ -1978,6 +2170,18 @@
     "source": "la-nef-angouleme",
     "genre": "Rock",
     "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/04/TIC_PRESS_2_PHOTO_cCyrilleVidal-scaled.jpg"
+  },
+  {
+    "id": "e9f0d22881f3e09a",
+    "artist": "The Cheap Tones",
+    "date": "2026-12-05T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=564",
+    "source": "cafe-le-baryton",
+    "genre": "Rock",
+    "image_url": "https://cafelebaryton.com/photos_events/2026-12-05-thecheaptones-827703.png"
   },
   {
     "id": "cfbe7e3434fd4d72",
@@ -2062,6 +2266,18 @@
     "source": "casino-de-paris",
     "genre": "Folk / Monde",
     "image_url": null
+  },
+  {
+    "id": "ba027a6e27eb4cc5",
+    "artist": "La Jam de Jazz",
+    "date": "2026-12-06T18:30:00",
+    "venue": "Le Circus",
+    "city": "Capbreton",
+    "price": null,
+    "url": "http://facebook.com/events/1185078634203365/?acontext=%7Bevent_action_history%3A%5B%7Bsurface%3Asearch%7D%2C%7Bmechanism%3Aattachment%2Csurface%3Anewsfeed%7D%5D%2Cref_notif_type%3Anull%7D&locale=fr_FR",
+    "source": "le-circus-capbreton",
+    "genre": "Jazz / Soul",
+    "image_url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1185078634203365"
   },
   {
     "id": "d7f20aec405bce46",
@@ -2856,6 +3072,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3b554e4aede4d0e15bc557cc16d27286/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "23b2d69f5bd75d28",
+    "artist": "M.a.o Cormontreuil",
+    "date": "2026-12-10T19:00:00",
+    "venue": "La Centrifugeuse",
+    "city": "Pau",
+    "price": "Gratuit",
+    "url": "https://www.la-centrifugeuse.com/prog-centri_460.html",
+    "source": "la-centrifugeuse",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/b1c596f36563f4ea9274793766fcda4d/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "78c922f1baf66f0c",
     "artist": "Blondshell",
     "date": "2026-12-10T19:30:00",
@@ -3034,6 +3262,18 @@
     "source": "la-sirene",
     "genre": "Jazz / Soul",
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5195-carre-894.jpg"
+  },
+  {
+    "id": "2def47ecb410137e",
+    "artist": "Ona Mae",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": "Gratuit",
+    "url": "https://lecafemusic.com/agenda/ona-mae",
+    "source": "le-cafemusic",
+    "genre": "Folk / Monde",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-07/fr_-_kit_promo_ona_mae.jpeg?h=05074998&itok=Mg-ouVFZ"
   },
   {
     "id": "624050d4d24f9b83",
@@ -3228,6 +3468,18 @@
     "image_url": null
   },
   {
+    "id": "69fac175016e721b",
+    "artist": "Tiou, le Méchant Très Méchant Roi et la Tour d’Ivoire en Plastique",
+    "date": "2026-12-11T19:00:00",
+    "venue": "L’Accordeur",
+    "city": "Saint-Denis-de-Pile",
+    "price": "6 €",
+    "url": "https://www.laccordeurlasalle.com/concert/tiou-le-mechant-tres-mechant-roi-et-la-tour-divoire-en-plastique/",
+    "source": "l-accordeur",
+    "genre": null,
+    "image_url": "https://www.laccordeurlasalle.com/wp-content/uploads/2026/06/DSC1347-scaled.jpg"
+  },
+  {
     "id": "518be961f1b8fdf3",
     "artist": "Amarna et Alban Treuet",
     "date": "2026-12-11T19:30:00",
@@ -3276,6 +3528,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/11/Image-site-Trabendo-3.jpg"
   },
   {
+    "id": "d391a4ec6324dd12",
+    "artist": "Anestesia",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/anestesia-erantzun-30-urte-horzdun-vendredi-11-decembre-2026/",
+    "source": "atabal-biarritz",
+    "genre": "Metal",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2023/11/anestesia-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "5a99a7d190090a49",
     "artist": "Dakeez + Ozzy",
     "date": "2026-12-11T20:00:00",
@@ -3322,6 +3586,18 @@
     "source": "la-sirene",
     "genre": "Pop",
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/4999-carre-851.jpg"
+  },
+  {
+    "id": "3254b0c21bbfc88a",
+    "artist": "Hennin Hennin",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Rocksane",
+    "city": "Bergerac",
+    "price": null,
+    "url": "https://rocksane.fr/index.php/agend/",
+    "source": "rocksane-bergerac",
+    "genre": null,
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/3630986bae176d3c3364900ef1126a94/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "06a016dec88cbd52",
@@ -3552,6 +3828,18 @@
     "image_url": null
   },
   {
+    "id": "98f1d79c9832ec9b",
+    "artist": "Årabrot + Lost in Kyiv",
+    "date": "2026-12-11T20:00:00",
+    "venue": "La Ferronnerie (À Tant Rêver Du Roi)",
+    "city": "Jurançon",
+    "price": null,
+    "url": "https://www.helloasso.com/associations/a-tant-rever-du-roi/evenements/arabrot-lost-in-kyiv",
+    "source": "la-ferronnerie",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/29166f2bc85701bfbb7038ba38a258b5/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "b5fac0364f72448a",
     "artist": "David Walters",
     "date": "2026-12-11T20:30:00",
@@ -3610,6 +3898,30 @@
     "source": "rocher-de-palmer",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/1913-illustration_id-1765468904.jpg?h=dff03e0b&itok=FqCYqP8q"
+  },
+  {
+    "id": "04cbc90e15c17c9d",
+    "artist": "Ona Mae",
+    "date": "2026-12-11T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/ona-mae-1",
+    "source": "le-cafemusic",
+    "genre": "Folk / Monde",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/259-field_illustration_id-1783342471.png?h=7eabb7da&itok=bx9JDu5W"
+  },
+  {
+    "id": "aa25c75db6b965ab",
+    "artist": "Valentine Lambert",
+    "date": "2026-12-11T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=562",
+    "source": "cafe-le-baryton",
+    "genre": "Folk / Monde",
+    "image_url": "https://cafelebaryton.com/photos_events/179241187834752.jpg"
   },
   {
     "id": "241b0fa9c9acb141",
@@ -3790,6 +4102,18 @@
     "source": "cafe-de-la-danse",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/aa4fac289daa625527422b5af3b52477/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "704109673b0f078e",
+    "artist": "Atabal Dub Club",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/atabal-dub-club-echo-phonics-meets-o-b-f-samedi-12-decembre-2026/",
+    "source": "atabal-biarritz",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/06/echo-phonics-obf-atabal-dub-club-concert-biarritz.jpg"
   },
   {
     "id": "f2c2676387205833",
@@ -3996,6 +4320,18 @@
     "image_url": null
   },
   {
+    "id": "f4b93db7adc98ff8",
+    "artist": "Magneto Kwizz",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Le Magnéto",
+    "city": "Bayonne",
+    "price": null,
+    "url": "https://loco-motive.fr/concert/magnetokwizz/",
+    "source": "le-magneto",
+    "genre": null,
+    "image_url": "https://loco-motive.fr/wp-content/uploads/2025/11/trophee-Magneto-Kwizz.jpg"
+  },
+  {
     "id": "cc748ee65299f79a",
     "artist": "Michel Hubert",
     "date": "2026-12-12T20:00:00",
@@ -4080,6 +4416,18 @@
     "image_url": "https://files.offi.fr/programmation/3078739/images/1000/913447b13274d8caa2240130696ff489.jpg"
   },
   {
+    "id": "54a045f8d292eca3",
+    "artist": "Sale Défaite",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "Gratuit",
+    "url": "https://www.le-florida.org/evenement/le-grand-defi-sale-defaite-concert/",
+    "source": "le-florida-agen",
+    "genre": null,
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/09/GRAND-DEFI-Sale-defaite-web-e1788939316574.jpg"
+  },
+  {
     "id": "cbea512644284f5f",
     "artist": "Sekou",
     "date": "2026-12-12T20:00:00",
@@ -4114,6 +4462,18 @@
     "source": "elysee-montmartre",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/sniper-elysee-montmartre.jpg"
+  },
+  {
+    "id": "8ba552a891646642",
+    "artist": "Soirée Rockschool",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Rocksane",
+    "city": "Bergerac",
+    "price": null,
+    "url": "https://rocksane.fr/index.php/agend/",
+    "source": "rocksane-bergerac",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "30da9deaac7a9357",
@@ -4176,6 +4536,30 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ba6283fc4693a539306b9dddcd14a653/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "814e27674a36a192",
+    "artist": "Ona Mae",
+    "date": "2026-12-12T20:30:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/ona-mae-0",
+    "source": "le-cafemusic",
+    "genre": "Folk / Monde",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/259-field_illustration_id-1783342471.png?h=7eabb7da&itok=bx9JDu5W"
+  },
+  {
+    "id": "adccd7dde5c2f197",
+    "artist": "Famous Rogues",
+    "date": "2026-12-12T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=559",
+    "source": "cafe-le-baryton",
+    "genre": "Folk / Monde",
+    "image_url": "https://cafelebaryton.com/photos_events/179197224390312.jpg"
+  },
+  {
     "id": "43ce28dbe1957246",
     "artist": "Viriphobia",
     "date": "2026-12-12T23:30:00",
@@ -4200,6 +4584,18 @@
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/08/7-horizontal.webp"
   },
   {
+    "id": "6466fff7de58eda4",
+    "artist": "Lezèbre",
+    "date": "2026-12-13T15:00:00",
+    "venue": "L’Accordeur",
+    "city": "Saint-Denis-de-Pile",
+    "price": "5 €",
+    "url": "https://www.laccordeurlasalle.com/concert/lezebre-2/",
+    "source": "l-accordeur",
+    "genre": null,
+    "image_url": "https://www.laccordeurlasalle.com/wp-content/uploads/2026/06/image1.png"
+  },
+  {
     "id": "44d3df02523bc7cb",
     "artist": "Orchestre Philharmonique de Rotterdam et Lahav Shani",
     "date": "2026-12-13T18:00:00",
@@ -4222,6 +4618,18 @@
     "source": "cafe-de-la-danse",
     "genre": "Jazz / Soul",
     "image_url": null
+  },
+  {
+    "id": "8c8b66321389e894",
+    "artist": "La Jam de Kyekyeku",
+    "date": "2026-12-13T18:30:00",
+    "venue": "Rosny's Bar",
+    "city": "Capbreton",
+    "price": "Gratuit",
+    "url": "https://www.facebook.com/circus.centre.arts.alternatif",
+    "source": "le-circus-capbreton",
+    "genre": "Folk / Monde",
+    "image_url": "https://scontent-cdg4-2.xx.fbcdn.net/v/t39.30808-1/911723516_2084856289227483_3432348159082818507_n.avif?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=b-JXka2ojrAQ7kNvwGtBU__&_nc_oc=AdpjodaqKEavLpLkAM9d6ZR9EtujTi0Pn12-P96WUgusqPYyTz4Cb8jHgVF4FXyvyG7m0H0IhkJaW0ISW8CFBHVd&_nc_zt=24&_nc_ht=scontent-cdg4-2.xx&_nc_gid=3neSm0Egv_kb2jAh6JJTvA&_nc_ss=7b30f&oh=00_AQUtV8UjrRb50Y9iaHRZyd1phzAu5nNiq3CfE_WALszDZg&oe=6B1518EE"
   },
   {
     "id": "ed4023f976efca47",
@@ -4968,6 +5376,18 @@
     "image_url": "https://osuny-1b4da.kxcdn.com/6fxpjkiqb3g114ru12n4x4ec3b44?width=1200&height=0&fit=inside&quality=80"
   },
   {
+    "id": "368b2699c58f1d3c",
+    "artist": "Aftrwrk Latino",
+    "date": "2026-12-17T20:00:00",
+    "venue": "Rocksane",
+    "city": "Bergerac",
+    "price": null,
+    "url": "https://rocksane.fr/index.php/agend/",
+    "source": "rocksane-bergerac",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "4f669ad50587d7c4",
     "artist": "Covertramp Symphony",
     "date": "2026-12-17T20:00:00",
@@ -5556,6 +5976,30 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8518.jpg"
   },
   {
+    "id": "1a55b86a6f62a2ea",
+    "artist": "Feu à Volonté : Yoshi Di Original – Hippocampe Fou – Kacem Wapalek – Deadi + Nwar&sang",
+    "date": "2026-12-18T21:00:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/feu-a-volonte/",
+    "source": "la-route-du-son",
+    "genre": "Électro",
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/06/Yoshi-di-Original-scaled-e1780586632713.jpg"
+  },
+  {
+    "id": "5ce95ada8522c298",
+    "artist": "Quartet Bahia",
+    "date": "2026-12-18T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=561",
+    "source": "cafe-le-baryton",
+    "genre": "Jazz / Soul",
+    "image_url": "https://cafelebaryton.com/photos_events/2026_12_18_quartetbahia-301743.jpg"
+  },
+  {
     "id": "a9a534895df52977",
     "artist": "Roi Luis",
     "date": "2026-12-18T22:00:00",
@@ -5904,6 +6348,18 @@
     "image_url": "https://www.billetweb.fr/files/page/thumb/the-ladyboys.png?v=1795202382"
   },
   {
+    "id": "a563d8c2540e961b",
+    "artist": "Ultime Nouba by la Claque",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Rocksane",
+    "city": "Bergerac",
+    "price": null,
+    "url": "https://rocksane.fr/index.php/agend/",
+    "source": "rocksane-bergerac",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "5e4b88cbf41db6e0",
     "artist": "Your Local House Club",
     "date": "2026-12-19T20:00:00",
@@ -5938,6 +6394,18 @@
     "source": "new-morning",
     "genre": "Jazz / Soul",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8725.jpg"
+  },
+  {
+    "id": "e3ec4ecfcd1c73e4",
+    "artist": "AzB",
+    "date": "2026-12-19T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=560",
+    "source": "cafe-le-baryton",
+    "genre": "Jazz / Soul",
+    "image_url": "https://cafelebaryton.com/photos_events/179197225922424.jpg"
   },
   {
     "id": "bff3de5e06f6b464",
@@ -5988,6 +6456,18 @@
     "image_url": "https://www.billetreduc.com/static/event/411890.jpeg"
   },
   {
+    "id": "35eb7c7db4250bcc",
+    "artist": "La Jam de Jazz",
+    "date": "2026-12-20T18:30:00",
+    "venue": "Le Circus",
+    "city": "Capbreton",
+    "price": null,
+    "url": "http://facebook.com/events/1185078634203365/?acontext=%7Bevent_action_history%3A%5B%7Bsurface%3Asearch%7D%2C%7Bmechanism%3Aattachment%2Csurface%3Anewsfeed%7D%5D%2Cref_notif_type%3Anull%7D&locale=fr_FR",
+    "source": "le-circus-capbreton",
+    "genre": "Jazz / Soul",
+    "image_url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1185078634203365"
+  },
+  {
     "id": "69ebb35c0c857038",
     "artist": "Soweto Gospel Choir",
     "date": "2026-12-20T19:30:00",
@@ -6010,6 +6490,18 @@
     "source": "la-boule-noire",
     "genre": null,
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/09/1800X1800-3.jpg"
+  },
+  {
+    "id": "2803e1ab72dd4cd1",
+    "artist": "La Boum Solidaire",
+    "date": "2026-12-20T20:00:00",
+    "venue": "Le Magnéto",
+    "city": "Bayonne",
+    "price": null,
+    "url": "https://loco-motive.fr/concert/la-boum-solidaire/",
+    "source": "le-magneto",
+    "genre": null,
+    "image_url": "https://loco-motive.fr/wp-content/uploads/2026/08/Croix-Rouge.jpg"
   },
   {
     "id": "d1df7696e9c32237",
@@ -6468,6 +6960,18 @@
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/31-decembre-2026_Nouvel-An-Jazz-Swing_carre_1080x1080.jpg"
   },
   {
+    "id": "73396d8584955597",
+    "artist": "Reveillon Rfx",
+    "date": "2026-12-31T20:00:00",
+    "venue": "Le Magnéto",
+    "city": "Bayonne",
+    "price": null,
+    "url": "https://loco-motive.fr/concert/reveillon-rfx/",
+    "source": "le-magneto",
+    "genre": "Électro",
+    "image_url": "https://loco-motive.fr/wp-content/uploads/2026/12/RFX-1.jpeg"
+  },
+  {
     "id": "b21f1272a78b181b",
     "artist": "Viens la Fête",
     "date": "2026-12-31T20:00:00",
@@ -6744,6 +7248,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/bataclan_1920x1080_0_fd311b8d98.jpg"
   },
   {
+    "id": "6b9f2b6d9ec5a7e6",
+    "artist": "Plf (Pierre-Louis François)",
+    "date": "2027-01-08T20:00:00",
+    "venue": "AQUIU",
+    "city": "Pau",
+    "price": null,
+    "url": "https://atrdr.net/dates/",
+    "source": "la-ferronnerie",
+    "genre": null,
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/95fc10a738f2a7de310a80c5c78e1ae4/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "4471915d6df64c4a",
     "artist": "Rock Around the Clock",
     "date": "2027-01-08T20:00:00",
@@ -6802,6 +7318,18 @@
     "source": "new-morning",
     "genre": "Folk / Monde",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8737.jpg"
+  },
+  {
+    "id": "4c6981ae10fb6de1",
+    "artist": "Les Pentaphoniks",
+    "date": "2027-01-08T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=569",
+    "source": "cafe-le-baryton",
+    "genre": null,
+    "image_url": "https://cafelebaryton.com/photos_events/2027-08-01-pentaphoniks-1040-508843.png"
   },
   {
     "id": "b144827224fefbe2",
@@ -6970,6 +7498,18 @@
     "source": "lentrepot",
     "genre": "Chanson",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2027-01-09_hope_500x500.jpg"
+  },
+  {
+    "id": "9b068ca1b11355b2",
+    "artist": "Winay Masi",
+    "date": "2027-01-09T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=570",
+    "source": "cafe-le-baryton",
+    "genre": "Folk / Monde",
+    "image_url": "https://cafelebaryton.com/photos_events/2027-01-09-winay-masi-6180-248123.png"
   },
   {
     "id": "d2b25b621f6a707b",
@@ -7224,6 +7764,18 @@
     "image_url": null
   },
   {
+    "id": "c625aa8fa003fd49",
+    "artist": "H.ü.l.k Exp",
+    "date": "2027-01-14T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": "Gratuit",
+    "url": "https://lecafemusic.com/agenda/hulk-exp",
+    "source": "le-cafemusic",
+    "genre": "Jazz / Soul",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/282-field_illustration_id-1793267818.jpeg?h=e1553a9b&itok=YzG0e3--"
+  },
+  {
     "id": "4d9c1b1512374015",
     "artist": "Heaven Sam",
     "date": "2027-01-14T20:00:00",
@@ -7452,6 +8004,30 @@
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/10/photobfl2pkfu-z1vkacu.webp"
   },
   {
+    "id": "3399de265e7bf6c9",
+    "artist": "Svinkels",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/svinkels-family-friends-voizins-vigilants-vendredi-15-janvier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/svinkels-family-friends-atabal-concert-biarritz.jpg"
+  },
+  {
+    "id": "7e166aea71a8eb5b",
+    "artist": "Violent Sadie Mode • Pussy Miel • le Cøupe Gørge",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Le Magnéto",
+    "city": "Bayonne",
+    "price": null,
+    "url": "https://loco-motive.fr/concert/violent-sadie-mode-pussy-miel-dj-set-le-coupe-gorge/",
+    "source": "le-magneto",
+    "genre": "Metal",
+    "image_url": "https://loco-motive.fr/wp-content/uploads/2026/11/Violent-Sadie-Mode.jpeg"
+  },
+  {
     "id": "a69cc625d9f1f5db",
     "artist": "Éclats John Adams (1)",
     "date": "2027-01-15T20:00:00",
@@ -7476,6 +8052,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/496-field_illustration_id-1789812066.jpg?h=4ab845fb&itok=BVVX-dht"
   },
   {
+    "id": "bfa0fa883a6434e9",
+    "artist": "Kelly ou Moi",
+    "date": "2027-01-15T21:30:00",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "price": null,
+    "url": "https://www.cafelebaryton.com/a_fiche.php?iddate=571",
+    "source": "cafe-le-baryton",
+    "genre": "Pop",
+    "image_url": "https://cafelebaryton.com/photos_events/2027-01-15-kelly-et-moi-2972-579492.jpg"
+  },
+  {
     "id": "0bcdc92bafc64a92",
     "artist": "3672 Techno",
     "date": "2027-01-15T23:00:00",
@@ -7498,6 +8086,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "109080066e8b09e3",
+    "artist": "La Rue Kétanou",
+    "date": "2027-01-16T19:00:00",
+    "venue": "Le Tube - Les Bourdaines",
+    "city": "Seignosse",
+    "price": "33 €",
+    "url": "https://goazen.info/concerts/landes/seignosse/le-tube/la-rue-ketanou_6b0c9b6e860c733f8df7c433",
+    "source": "le-tube-seignosse",
+    "genre": "Rock",
+    "image_url": "https://goazen.info/api/medias/file/blob-760.webp"
   },
   {
     "id": "67ba6550d466f2c3",
@@ -7606,6 +8206,18 @@
     "source": "zenith-paris",
     "genre": "Metal",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a6b5a79c36a8888443506.jpg"
+  },
+  {
+    "id": "104a54d844eeea68",
+    "artist": "Janus Lester",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/janus-lester-samedi-16-janvier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Pop",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/janus-lester-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "3c46aadcb51b2d5a",
@@ -8088,6 +8700,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8500.jpg"
   },
   {
+    "id": "e4085c008ee6c504",
+    "artist": "Mermontine",
+    "date": "2027-01-22T10:00:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "6 €",
+    "url": "https://www.le-florida.org/evenement/sous-les-mers/",
+    "source": "le-florida-agen",
+    "genre": "Pop",
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/10/4-scaled.jpg"
+  },
+  {
     "id": "b4f1ca225cf915c8",
     "artist": "7 Weeks",
     "date": "2027-01-22T19:30:00",
@@ -8386,6 +9010,18 @@
     "source": "le-trianon",
     "genre": "Rock",
     "image_url": "https://www.letrianon.fr/wp-content/uploads/wampas-trianon.jpg"
+  },
+  {
+    "id": "0401248439201fd6",
+    "artist": "Rock Tribute Night",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/rock-tribute-night-6-minitel-the-po-liss-men-samedi-23-janvier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/rock-tribute-night-6-minitel-the-po-liss-men-atabal-concert-biarritz.jpg"
   },
   {
     "id": "e2c417b5516f26ba",
@@ -8976,6 +9612,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3f06bc14343fcf3cee58a4daa86b39b4/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "700681258690f265",
+    "artist": "Kolinga",
+    "date": "2027-01-29T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/kolinga-vendredi-29-janvier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/06/kolinga-26-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "dfa06140df83614c",
     "artist": "Laurent Voulzy",
     "date": "2027-01-29T20:00:00",
@@ -9058,6 +9706,18 @@
     "source": "adidas-arena",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/1ba025c23cae3dee14b51152990285fc/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "1a68f8fa883263e5",
+    "artist": "NeS",
+    "date": "2027-01-29T20:30:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "27 €/25 €/23 €",
+    "url": "https://www.le-florida.org/evenement/nes-29-01/",
+    "source": "le-florida-agen",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/09/nes_credit_jeremy_boudet_2.png.webp"
   },
   {
     "id": "28732f25cfdafcae",
@@ -9156,6 +9816,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/8d62674f5da0e0b8e60fb9e06d5eca3f/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "943424f9131ecd9a",
+    "artist": "Kid Francescoli",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/kid-francescoli-samedi-30-janvier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Électro",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/06/kid-francescoli-27-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "7c86c3eb9c2f4f48",
     "artist": "Krav Boca Poesie Zero",
     "date": "2027-01-30T20:00:00",
@@ -9238,6 +9910,18 @@
     "source": "la-maroquinerie",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/5a54768eb129daa18d22fcd4df23cee2/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "c3121dc780c79615",
+    "artist": "Adele Castillon",
+    "date": "2027-01-31T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/adele-castillon-dimanche-31-janvier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Pop",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/04/adele-castillon-atabal-concert-biarritz.jpg"
   },
   {
     "id": "5f8512d8b4f648fd",
@@ -9334,6 +10018,18 @@
     "source": "le-trabendo",
     "genre": "Folk / Monde",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo-8.jpg"
+  },
+  {
+    "id": "09f7a5a1ae29b2fe",
+    "artist": "Slift",
+    "date": "2027-02-01T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/slift-lundi-01-fevrier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/10/slift-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "e78bce0a44fd602e",
@@ -9696,6 +10392,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f59bd38e2114fd2daf5961a4e1077f78/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "0e99be240ee4f8ac",
+    "artist": "Atabal Dub Club",
+    "date": "2027-02-05T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/atabal-dub-club-echo-phonics-meets-channel-one-vendredi-05-fevrier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/echo-phonics-channel-one-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "6edb8c2b68dfe316",
     "artist": "Dominique a + 1ère Partie",
     "date": "2027-02-05T20:00:00",
@@ -9804,6 +10512,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/490-field_illustration_id-1789639958.jpg?h=5bb89fe2&itok=uIvTmLSh"
   },
   {
+    "id": "bbb325a16b8b288f",
+    "artist": "Bertrand Belin + Franck Basly",
+    "date": "2027-02-05T21:00:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/bertrand-belin/",
+    "source": "la-route-du-son",
+    "genre": "Rock",
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/04/bertrand-belin-WATT_PHOTO-scaled-e1775074533848.jpg"
+  },
+  {
     "id": "2fabecfc56db6dfa",
     "artist": "Burning Heads + Not Scientists",
     "date": "2027-02-05T21:00:00",
@@ -9874,6 +10594,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/e1259c0095d393696c658e4d4ddbc342/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "0b470c8c60fd5e08",
+    "artist": "Lee Fields",
+    "date": "2027-02-06T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/lee-fields-samedi-06-fevrier-2026/",
+    "source": "atabal-biarritz",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/lee-fields-26-atabal-concert-biarritz.jpg"
   },
   {
     "id": "427c72b9cb8d7f6f",
@@ -9970,6 +10702,18 @@
     "source": "krakatoa",
     "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-10/leslouanges_credit_jean-francoissauve-_934236_web-1762971380.jpg?h=a11f52a0&itok=2JMf1hD9"
+  },
+  {
+    "id": "e07c7e04fabe16d4",
+    "artist": "Antes & Madzes",
+    "date": "2027-02-06T21:00:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/antes-madzes/",
+    "source": "la-route-du-son",
+    "genre": "Chanson",
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/10/MIX-STUDIO-scaled-e1793304889455.jpg"
   },
   {
     "id": "d6a5feaa2c8b410b",
@@ -10344,6 +11088,18 @@
     "image_url": "https://osuny-1b4da.kxcdn.com/qnkloqp1azxnl8n6hqxldmfg7j4j?width=1200&height=0&fit=inside&quality=80"
   },
   {
+    "id": "30a889c6558aaaf1",
+    "artist": "God Is An Astronaut",
+    "date": "2027-02-11T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/god-is-an-astronaut-jeudi-11-fevrier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/god-is-an-astronaut-27-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "1ef93cbf9f907aa7",
     "artist": "Jeanjass",
     "date": "2027-02-11T20:00:00",
@@ -10486,6 +11242,18 @@
     "source": "bien-public",
     "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/09/photo-annonce-768x768.png"
+  },
+  {
+    "id": "b0abf4530fdc7021",
+    "artist": "Acid Arab",
+    "date": "2027-02-12T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/acid-arab-live-vendredi-12-fevrier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Électro",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/06/acid-arab-live-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "ad9eb209729d8f68",
@@ -10714,6 +11482,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3e10217f02ccc00ee89e0affea54e364/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "9bd9845e709cd7c2",
+    "artist": "Revolution Above Disorder",
+    "date": "2027-02-13T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/revolution-above-disorder",
+    "source": "le-cafemusic",
+    "genre": "Rock",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/283-field_illustration_id-1793268598.jpeg?h=a1e1a043&itok=govQBl_Z"
   },
   {
     "id": "852e2b72ac3195af",
@@ -11098,6 +11878,30 @@
     "source": "arkea-arena",
     "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Andre_Rieujpg_0fd022e008.jpg"
+  },
+  {
+    "id": "9ba636ce76c45e7b",
+    "artist": "Baionan Bar Fest #16",
+    "date": "2027-02-18T20:00:00",
+    "venue": "Le Magneto",
+    "city": "Bayonne",
+    "price": "Gratuit",
+    "url": "https://loco-motive.fr/concert/baionan-bar-fest-16/",
+    "source": "le-magneto",
+    "genre": "Rock",
+    "image_url": "https://loco-motive.fr/wp-content/uploads/2025/11/BBF2027-V1-WP-751x1024.jpg"
+  },
+  {
+    "id": "2677ad1d95cfc786",
+    "artist": "Bon Temps Père et Fils",
+    "date": "2027-02-18T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": "Gratuit",
+    "url": "https://lecafemusic.com/agenda/bon-temps-pere-et-fils",
+    "source": "le-cafemusic",
+    "genre": "Chanson",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/btpf_1_lightlaab_studio.jpg?h=8615c906&itok=d8D_Q93N"
   },
   {
     "id": "e0fe3425ab669955",
@@ -11988,6 +12792,18 @@
     "image_url": "https://files.offi.fr/programmation/3399157/images/1000/e794c0d2dbe4934986fc314843524e8f.jpg"
   },
   {
+    "id": "c7ae82b3dc168b85",
+    "artist": "Mairu",
+    "date": "2027-02-26T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/mairu-ibil-bedi-jeudi-26-fevrier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/10/mairu-ibil-bedi-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "cfe42d597589746d",
     "artist": "Mendelssohn : Elias",
     "date": "2027-02-26T20:00:00",
@@ -12024,6 +12840,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_TAPFS_741865d755.jpg"
   },
   {
+    "id": "893add571f5ad8a7",
+    "artist": "Aloïse Sauvage",
+    "date": "2027-02-26T20:30:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "25 €/23 €/21 €",
+    "url": "https://www.le-florida.org/evenement/aloise-sauvage/",
+    "source": "le-florida-agen",
+    "genre": "Pop",
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/09/Aloise-Sauvage-Web.jpg"
+  },
+  {
     "id": "2a3d2f30237c156f",
     "artist": "Max Beesley ft. Omar & Christian Sands",
     "date": "2027-02-26T20:30:00",
@@ -12048,6 +12876,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/528-field_illustration_id-1793873863.jpeg?h=b2e3fccf&itok=vcX19TOw"
   },
   {
+    "id": "c94ce3257d792c57",
+    "artist": "Passi Live Band",
+    "date": "2027-02-26T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/passi-live-band",
+    "source": "le-cafemusic",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/passi_hd.jpg?h=74328444&itok=Gb9XJX7q"
+  },
+  {
     "id": "c4ad1a0ce7193c2a",
     "artist": "Célia Kameni",
     "date": "2027-02-27T18:00:00",
@@ -12070,6 +12910,18 @@
     "source": "nouveau-casino",
     "genre": "Folk / Monde",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/8e5d979c1088c86972d11583dc8bba9b/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "248189be41e5b86c",
+    "artist": "Aloïse Sauvage",
+    "date": "2027-02-27T20:00:00",
+    "venue": "Rocksane",
+    "city": "Bergerac",
+    "price": null,
+    "url": "https://rocksane.fr/index.php/agend/",
+    "source": "rocksane-bergerac",
+    "genre": "Pop",
+    "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/5ed5a6944a6fa74b91381bdf1a165212fbc5d01e.jpg"
   },
   {
     "id": "b6a71bdf06477293",
@@ -12154,6 +13006,18 @@
     "source": "elysee-montmartre",
     "genre": "Metal",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/the-halo-effect-lacuna-coil-omnium-gatherium-elysee-montmartre.jpg"
+  },
+  {
+    "id": "cbbacccce982ac7c",
+    "artist": "Typhee",
+    "date": "2027-02-27T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/typhee-samedi-27-fevrier-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Pop",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/10/typhee-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "d63d20f15f70837f",
@@ -12468,6 +13332,18 @@
     "image_url": "https://files.offi.fr/programmation/3308668/images/1000/fc664a8a936e3bf20dfc4a31918247b4.jpg"
   },
   {
+    "id": "539d59eb0e20eb72",
+    "artist": "Pagans X Hart Brut",
+    "date": "2027-03-03T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/pagans-x-hart-brut-sourdure-bordon-barri-mercredi-03-mars-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/sourdure-bordon-barri-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "83ac1bb643c2a01e",
     "artist": "Trentemøller",
     "date": "2027-03-03T20:00:00",
@@ -12634,6 +13510,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "2ff395ba6237650c",
+    "artist": "Chris Hopkins Meets the Young Lions",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/frank-sinatra-louis-armstrong-beyond",
+    "source": "le-cafemusic",
+    "genre": "Jazz / Soul",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/chris-hopkins-galerie-image-1536x725.webp?h=38c26aa1&itok=uVmeZ2QI"
   },
   {
     "id": "03606009e4d2abfb",
@@ -12886,6 +13774,18 @@
     "source": "la-nef-angouleme",
     "genre": "Reggae / Dub",
     "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/07/Jahneration2027-Credit_ClaraJanoyer-517x776.png"
+  },
+  {
+    "id": "b9f132735c04dc9e",
+    "artist": "Yarol Poupaud + Do Not Do",
+    "date": "2027-03-06T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/yarol-poupaud",
+    "source": "le-cafemusic",
+    "genre": "Rock",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/yarolpoupaud2021-41.jpg?h=031b01a4&itok=vVer8CCH"
   },
   {
     "id": "c3846e60c5f16617",
@@ -13380,6 +14280,18 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2610071135230.png"
   },
   {
+    "id": "010cf18a5b801544",
+    "artist": "Coilguns",
+    "date": "2027-03-11T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/coilguns-pussy-miel-killkilldiana-jeudi-11-mars-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/coilguns-27-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "94a3859d1782430c",
     "artist": "Hippocampe Fou Felhur X Andro",
     "date": "2027-03-11T20:00:00",
@@ -13498,6 +14410,18 @@
     "source": "la-cigale",
     "genre": "Folk / Monde",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/04/blanco-white-650x650-1.jpg"
+  },
+  {
+    "id": "1b38e125e89ba1e0",
+    "artist": "Enaut Elorrieta",
+    "date": "2027-03-12T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/enaut-elorrieta-vendredi-12-mars-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Chanson",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/enaut-elorrieta-atabal-concert-biarritz.jpg"
   },
   {
     "id": "eb0241a179a77a04",
@@ -13630,6 +14554,18 @@
     "source": "la-cigale",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/03/2_1080x1350-assassin-la-cigale-c-sixtine-raider.jpg"
+  },
+  {
+    "id": "088d484538d14caf",
+    "artist": "Atabal Dub Club",
+    "date": "2027-03-13T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/atabal-dub-club-echo-phonics-meets-aba-shanti-i-samedi-13-mars-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2023/11/equal-brothers-aba-shanti-i-atabal-concert-biarritz.jpg"
   },
   {
     "id": "e91d3451c826f5e0",
@@ -14328,6 +15264,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/495-field_illustration_id-1788270330.png?h=e8711843&itok=h3hD8PXQ"
   },
   {
+    "id": "9106f648267a2081",
+    "artist": "Dominique a + Guest",
+    "date": "2027-03-18T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/dominique",
+    "source": "le-cafemusic",
+    "genre": "Chanson",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-06/dominique-a-2024-dscf7382-scaled.jpg?h=e7cd8a31&itok=Q4vYl10V"
+  },
+  {
     "id": "d6f89fcafc210faf",
     "artist": "Alain Chamfort – Chamfort Temps Forts",
     "date": "2027-03-19T20:00:00",
@@ -14350,6 +15298,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c94dc2b088a2295d4ee0d34c4a32600c/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "fbe5338cea4f153a",
+    "artist": "David Walters",
+    "date": "2027-03-19T20:00:00",
+    "venue": "La Mamisèle",
+    "city": "Saubrigues",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/david-walters-ti-love-tour-frikun-vendredi-19-mars-2027-la-mamisele-saubrigues/",
+    "source": "atabal-biarritz",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/10/david-walters-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "b41edb25716fe160",
@@ -14544,6 +15504,18 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2610121049060.png"
   },
   {
+    "id": "ef8c34a5f57585cf",
+    "artist": "Isaac Delusion",
+    "date": "2027-03-20T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/isaac-delusion-samedi-20-mars-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Pop",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/isaac-delusion-2026-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "b353dc2f0186f185",
     "artist": "Luiza",
     "date": "2027-03-20T20:00:00",
@@ -14626,6 +15598,18 @@
     "source": "new-morning",
     "genre": null,
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8556.jpg"
+  },
+  {
+    "id": "9a81dd6f8cad1cb2",
+    "artist": "Putan Club + Belly Button",
+    "date": "2027-03-20T21:00:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/putan-club-belly-button/",
+    "source": "la-route-du-son",
+    "genre": "Électro",
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/10/5L1A2859-ret-e1792770885141.jpg"
   },
   {
     "id": "e8f93b12ca8aadde",
@@ -15168,6 +16152,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Ibrahim_Maalouf_6c019eb75d.jpg"
   },
   {
+    "id": "2ade0eda35e3e00d",
+    "artist": "Jeanne Added",
+    "date": "2027-03-26T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/jeanne-added-vendredi-26-mars-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Pop",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/10/jeanne-added-27-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "ecd2ca8904dc00bb",
     "artist": "Kalandra + Finnegan Tui",
     "date": "2027-03-26T20:00:00",
@@ -15214,6 +16210,18 @@
     "source": "olympia",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3169724/images/1000/334027c5c6b7378239963c11e5ef7d45.png"
+  },
+  {
+    "id": "990a7e3be4bd0bf0",
+    "artist": "Arthur H",
+    "date": "2027-03-26T20:30:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "30 €/28 €/26 €",
+    "url": "https://www.le-florida.org/evenement/arthur-h/",
+    "source": "le-florida-agen",
+    "genre": "Chanson",
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/09/Arthur-H-Photo-valentinFolliet-web.jpg"
   },
   {
     "id": "c1c2c676d30e3014",
@@ -15358,6 +16366,18 @@
     "source": "new-morning",
     "genre": "Électro",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8732.jpg"
+  },
+  {
+    "id": "256a41b5de486cf3",
+    "artist": "Sniper",
+    "date": "2027-03-27T20:30:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/sniper/",
+    "source": "la-route-du-son",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/06/SNIPER-1-e1781122113839.jpg"
   },
   {
     "id": "66b28d5bc596a795",
@@ -15576,6 +16596,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8523.jpg"
   },
   {
+    "id": "c43d5bfdc2ce2b61",
+    "artist": "Belako",
+    "date": "2027-04-01T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/belako",
+    "source": "le-cafemusic",
+    "genre": "Rock",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/285-field_illustration_id-1793269816.jpg?h=77a3f137&itok=ILOXzNxI"
+  },
+  {
     "id": "1c8f9188f28fdc6c",
     "artist": "Christophe Maé",
     "date": "2027-04-01T20:00:00",
@@ -15768,6 +16800,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8744.jpg"
   },
   {
+    "id": "3bdbe2faa5bdc681",
+    "artist": "Tamikrest",
+    "date": "2027-04-02T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/tamikrest",
+    "source": "le-cafemusic",
+    "genre": "Folk / Monde",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/286-field_illustration_id-1793280736.jpg?h=031b01a4&itok=fWoY9M8q"
+  },
+  {
     "id": "259c00eddb202e61",
     "artist": "Niro",
     "date": "2027-04-03T19:30:00",
@@ -15886,6 +16930,18 @@
     "source": "la-defense-arena",
     "genre": "Pop",
     "image_url": null
+  },
+  {
+    "id": "32cf43200c704d2b",
+    "artist": "Dynamite Shakers",
+    "date": "2027-04-03T20:30:00",
+    "venue": "Le Pavillon 108",
+    "city": "Fumel",
+    "price": "15 €/13 €",
+    "url": "https://www.le-florida.org/evenement/dynamite-shakers/",
+    "source": "le-florida-agen",
+    "genre": "Rock",
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/11/DYNAMITE-SHAKERS-ICP-STUDIO-WEB.jpg"
   },
   {
     "id": "d54f0615054328e2",
@@ -16140,6 +17196,18 @@
     "image_url": "https://files.offi.fr/programmation/3360215/images/1000/91ba490eb5380eeb860e7372b16ba292.jpg"
   },
   {
+    "id": "c021b4f4ecf3d5d2",
+    "artist": "Peter Hook & The Light",
+    "date": "2027-04-08T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/peter-hook-the-light-a-joy-division-celebration-jeudi-08-avril-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/peter-hook-27-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "53db82f74065de2a",
     "artist": "Antimatter + Sleeping Pulse",
     "date": "2027-04-09T19:30:00",
@@ -16222,6 +17290,18 @@
     "source": "la-cigale",
     "genre": "Pop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/sublime_groupe-1800x1800px-1024x1024.jpg"
+  },
+  {
+    "id": "a69e770fb70908b3",
+    "artist": "Erwan Naour",
+    "date": "2027-04-09T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/erwan-naour",
+    "source": "le-cafemusic",
+    "genre": "Folk / Monde",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/289-field_illustration_id-1793284661.jpg?h=567fd5ea&itok=x5u-fiBl"
   },
   {
     "id": "625bf3fead9eb082",
@@ -16378,6 +17458,18 @@
     "source": "krakatoa",
     "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/514-field_illustration_id-1788336389.JPG?h=e35e0636&itok=by3jL28r"
+  },
+  {
+    "id": "6b11bcd7e8b7061b",
+    "artist": "Mars Red Sky + Witchorious",
+    "date": "2027-04-10T21:00:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/mars-red-sky-witchorious/",
+    "source": "la-route-du-son",
+    "genre": null,
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/10/PressPhoto1_Titouan-Masse-e1792857186141.jpg"
   },
   {
     "id": "d411ffe2844fdbe8",
@@ -16584,6 +17676,18 @@
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
+    "id": "af15b2a89a18da89",
+    "artist": "Buckets",
+    "date": "2027-04-14T20:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/buckets",
+    "source": "le-cafemusic",
+    "genre": "Rock",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/jc_griffith-8.jpg?h=2be528a8&itok=h7lfrh8f"
+  },
+  {
     "id": "af9f3cb82f149007",
     "artist": "Simple Minds",
     "date": "2027-04-14T20:00:00",
@@ -16666,6 +17770,18 @@
     "source": "krakatoa",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/474-illustration_id-1772726613.jpeg?h=ac120b43&itok=F-s3rrL-"
+  },
+  {
+    "id": "2facf51f700cee2c",
+    "artist": "Assassin",
+    "date": "2027-04-16T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/assassin-vendredi-16-avril-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/04/assassin-atabal-concert-biarritz.jpg"
   },
   {
     "id": "2f54cd7c6804a756",
@@ -17280,6 +18396,18 @@
     "image_url": "https://files.offi.fr/programmation/3254658/images/1000/b9b74db3ea469033b2a2c919d6a4753d.jpg"
   },
   {
+    "id": "cb9f4cb68eda0069",
+    "artist": "Magma",
+    "date": "2027-04-23T20:30:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "30 €/28 €/26 €",
+    "url": "https://www.le-florida.org/evenement/magma/",
+    "source": "le-florida-agen",
+    "genre": "Rock",
+    "image_url": "https://lesabattoirs-cognac.fr/wp-content/uploads/2026/05/symboldemagmasvg.png"
+  },
+  {
     "id": "a9f5d4dc8fb747ec",
     "artist": "Secrets d’Instrument : Les Claviers Enchantés",
     "date": "2027-04-24T15:30:00",
@@ -17374,6 +18502,30 @@
     "source": "la-cigale",
     "genre": "Pop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/650x650.png"
+  },
+  {
+    "id": "9894982dad0b552b",
+    "artist": "Keziah Jones",
+    "date": "2027-04-24T20:30:00",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "price": "35 €/33 €/31 €",
+    "url": "https://www.le-florida.org/evenement/keziah-jones/",
+    "source": "le-florida-agen",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.le-florida.org/wp-content/uploads/2026/09/Keziah-jones-Web.jpg"
+  },
+  {
+    "id": "e116c66d2b50749d",
+    "artist": "Moscow Death Brigade + Purple DnB + Sapin Gris",
+    "date": "2027-04-24T21:00:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/moscow-death-brigade",
+    "source": "le-cafemusic",
+    "genre": "Électro",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/mdb_17.jpg?h=4f6e2068&itok=Z4mngQ9X"
   },
   {
     "id": "aa19f643b15b8226",
@@ -17650,6 +18802,18 @@
     "source": "bataclan",
     "genre": "Électro",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_4a70d5267a.jpg"
+  },
+  {
+    "id": "2cd39f44cdd448e2",
+    "artist": "Patrice",
+    "date": "2027-04-30T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/patrice-vendredi-30-avril-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/patrice-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "d197ed2d5a8c13e9",
@@ -17988,6 +19152,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Meute_New_0eb0e4e048.jpg"
   },
   {
+    "id": "b322671a6d84463e",
+    "artist": "Burning Heads",
+    "date": "2027-05-14T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/burning-heads-not-scientists-dead-krazukies-vendredi-14-mai-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/07/burning-heads-not-scientists-atabal-concert-biarritz.jpg"
+  },
+  {
     "id": "b849091854fba12a",
     "artist": "Fisher Z",
     "date": "2027-05-14T20:00:00",
@@ -18034,6 +19210,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_PLK_97b87d89b2.jpg"
+  },
+  {
+    "id": "df09a4b28a54260a",
+    "artist": "Lescop + Générique Mardi",
+    "date": "2027-05-14T21:00:00",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "price": null,
+    "url": "https://www.ampli.asso.fr/event/lescop-generique-mardi/",
+    "source": "la-route-du-son",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/09/Photo-1-Mathieu-Teissier-1-scaled-e1792679478378.jpg"
   },
   {
     "id": "22b219a71cc3447b",
@@ -18312,6 +19500,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_17_47a4d05aab.jpg"
   },
   {
+    "id": "806cdeec83f8bb50",
+    "artist": "Hyl + Guests",
+    "date": "2027-05-21T20:30:00",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "price": null,
+    "url": "https://lecafemusic.com/agenda/hyl-guests",
+    "source": "le-cafemusic",
+    "genre": "Chanson",
+    "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/import_billetterie/295-field_illustration_id-1795016148.jpg?h=8f0b2d98&itok=fPfiSB0A"
+  },
+  {
     "id": "3ad14b1f56abfb4d",
     "artist": "Mansur Brown",
     "date": "2027-05-21T20:30:00",
@@ -18346,6 +19546,18 @@
     "source": "la-bellevilloise",
     "genre": "Jazz / Soul",
     "image_url": "https://www.labellevilloise.com/uploads/2026/10/22-mai-2027-grand-bal-swing-post-instagram-1080x1350-1.jpg"
+  },
+  {
+    "id": "a51509512dc9c1a1",
+    "artist": "Hk",
+    "date": "2027-05-22T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/hk-samedi-22-mai-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Chanson",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/10/hk-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "d3e3470ba83a8bae",
@@ -18454,6 +19666,18 @@
     "source": "bataclan",
     "genre": "Pop",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_sans_texte_fd893a7cd3.jpg"
+  },
+  {
+    "id": "8529ea22a07983b7",
+    "artist": "Steel Pulse",
+    "date": "2027-05-25T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/steel-pulse-mardi-25-mai-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Reggae / Dub",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/10/steel-pulse-27-atabal-concert-biarritz.jpg"
   },
   {
     "id": "bab76345e50b25a4",
@@ -18706,6 +19930,18 @@
     "source": "casino-de-paris",
     "genre": "Folk / Monde",
     "image_url": null
+  },
+  {
+    "id": "d125f93d70810499",
+    "artist": "Maquina.",
+    "date": "2027-05-30T20:00:00",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/maquina-frenzee-musique-daperitif-dimanche-30-mai-2027/",
+    "source": "atabal-biarritz",
+    "genre": "Rock",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/maquina-freenze-atabal-biarritz-concert.jpg"
   },
   {
     "id": "a66a77b34cb55d85",
@@ -20770,6 +22006,18 @@
     "source": "la-defense-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Letojpg_b5ac1efcc8.jpg"
+  },
+  {
+    "id": "4cc044feca2ee484",
+    "artist": "Camille",
+    "date": "2027-12-15T20:00:00",
+    "venue": "Gare du Midi",
+    "city": "Biarritz",
+    "price": null,
+    "url": "https://www.atabal-biarritz.fr/agenda/concerts/camille-mercredi-15-decembre-2027-gare-du-midi-biarritz/",
+    "source": "atabal-biarritz",
+    "genre": "Chanson",
+    "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/camille-27-gare-du-midi-atabal-concert-biarritz.jpg"
   },
   {
     "id": "e604bda650680d6e",

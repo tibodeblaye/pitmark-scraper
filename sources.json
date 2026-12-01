@@ -687,5 +687,149 @@
     "type": "venue",
     "max_pages": 3,
     "enabled": true
+  },
+  {
+    "source": "l-accordeur",
+    "venue": "L'Accordeur",
+    "city": "Saint-Denis-de-Pile",
+    "url": "https://www.laccordeurlasalle.com/concerts/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "cafe-le-baryton",
+    "venue": "Café Le Baryton",
+    "city": "Lanton",
+    "url": "https://www.cafelebaryton.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-cafemusic",
+    "venue": "Le CaféMusic",
+    "city": "Mont-de-Marsan",
+    "url": "https://lecafemusic.com/agenda/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "le-tube-seignosse",
+    "venue": "Le Tube - Les Bourdaines",
+    "city": "Seignosse",
+    "url": "https://goazen.info/concerts/landes/seignosse/le-tube",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-circus-capbreton",
+    "venue": "Le Circus",
+    "city": "Capbreton",
+    "url": "https://lecircus.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "ile-du-malt",
+    "venue": "L'Île Du Malt",
+    "city": "Soorts-Hossegor",
+    "url": "https://goazen.info/concerts/landes/hossegor/l'ile-du-malt",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-sans-reserve",
+    "venue": "Le Sans Réserve",
+    "city": "Périgueux",
+    "url": "https://sans-reserve.org/agenda/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "rocksane-bergerac",
+    "venue": "Rocksane",
+    "city": "Bergerac",
+    "url": "https://rocksane.fr/index.php/agend/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "moulin-du-rousseau",
+    "venue": "Moulin Du Rousseau",
+    "city": "Périgueux",
+    "url": "https://perigueux.fr/agenda/?search=Moulin+du+Rousseau",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-florida-agen",
+    "venue": "Le Florida",
+    "city": "Agen",
+    "url": "https://www.le-florida.org/agenda/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "atabal-biarritz",
+    "venue": "Atabal",
+    "city": "Biarritz",
+    "url": "https://www.atabal-biarritz.fr/agenda/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "la-route-du-son",
+    "venue": "La Route Du Son",
+    "city": "Billère",
+    "url": "https://www.ampli.asso.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-centrifugeuse",
+    "venue": "La Centrifugeuse",
+    "city": "Pau",
+    "url": "https://www.la-centrifugeuse.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-ferronnerie",
+    "venue": "La Ferronnerie (À Tant Rêver Du Roi)",
+    "city": "Jurançon",
+    "url": "https://atrdr.net/dates",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-magneto",
+    "venue": "Le Magneto",
+    "city": "Bayonne",
+    "url": "https://loco-motive.fr/agenda/",
+    "type": "venue",
+    "max_pages": 2,
+    "enabled": true
+  },
+  {
+    "source": "pingouin-alternatif",
+    "venue": "Le Pingouin Alternatif",
+    "city": "Arthez-de-Béarn",
+    "url": "https://www.arthez-de-bearn.fr/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
   }
 ]
