@@ -36,6 +36,7 @@ class Concert(BaseModel):
     price: Optional[str] = Field(default=None, description="Prix formaté, Gratuit, ou null si inconnu")
     url: str = Field(..., description="Lien vers la fiche concert ou la billetterie")
     source: str = Field(..., description="Nom de la source")
+    genre: Optional[str] = Field(default=None, description="Genre musical principal (ex: Rock, Metal, Électro, Pop, Rap / Hip-Hop, Chanson, Jazz / Soul, Reggae / Dub, Folk / Monde)")
     image_url: Optional[str] = Field(default=None, description="URL de la photo de l'artiste (null si inconnue)")
 
 
@@ -61,6 +62,10 @@ class ExtractedConcert(BaseModel):
     price: Optional[str] = Field(
         default=None,
         description="Tarif lisible (ex: '15 €', '12 € - 18 €', 'Gratuit'), ou null si inconnu",
+    )
+    genre: Optional[str] = Field(
+        default=None,
+        description="Genre musical parmi : Rock, Metal, Électro, Rap / Hip-Hop, Pop, Chanson, Jazz / Soul, Reggae / Dub, Folk / Monde (ou null si incertain)",
     )
     url: Optional[str] = Field(
         default=None,

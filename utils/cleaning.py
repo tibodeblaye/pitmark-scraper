@@ -370,6 +370,52 @@ def normalize_price(
     return clean_text(formatted) or None
 
 
+CANONICAL_GENRES: tuple[str, ...] = (
+    "Rock",
+    "Metal",
+    "Électro",
+    "Rap / Hip-Hop",
+    "Pop",
+    "Chanson",
+    "Jazz / Soul",
+    "Reggae / Dub",
+    "Folk / Monde",
+)
+
+GENRE_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
+    ("Metal", ("metal", "métal", "hardcore", "sludge", "stoner", "doom", "thrash", "death", "black metal", "grind", "noise rock", "post-metal", "power metal", "heavy")),
+    ("Rock", ("rock", "punk", "post-punk", "garage", "grunge", "shoegaze", "psyché", "psyche", "indie", "britpop", "new wave", "cold wave", "alt-rock", "alternative", "fuzz", "tribute")),
+    ("Électro", ("electro", "électro", "techno", "house", "dj", "club", "rave", "trance", "synth", "acid", "dnb", "drum and bass", "uk garage", "electronica", "breakbeat", "ambient")),
+    ("Rap / Hip-Hop", ("rap", "hip-hop", "hip hop", "trap", "drill", "grime", "boom bap", "mc ", "urban")),
+    ("Reggae / Dub", ("reggae", "dub", "sound system", "ska", "dancehall", "roots")),
+    ("Jazz / Soul", ("jazz", "soul", "funk", "blues", "r&b", "rnb", "gospel", "swing", "groove", "afrobeat")),
+    ("Chanson", ("chanson", "variété", "variete", "française", "francaise")),
+    ("Pop", ("pop", "k-pop", "kpop", "disco", "dream pop", "hyperpop")),
+    ("Folk / Monde", ("folk", "monde", "world", "acoustique", "classique", "symphonique", "ciné-concert", "cine-concert", "celtique", "oriental", "flamenco", "raï", "rai", "latin", "trad")),
+]
+
+
+def normalize_genre(raw_genre: Optional[str], fallback_context: Optional[str] = None) -> Optional[str]:
+    """Normalise un genre musical vers une étiquette canonique propre."""
+    for candidate in (raw_genre, fallback_context):
+        if not candidate:
+            continue
+        cleaned = clean_text(candidate)
+        if not cleaned:
+            continue
+        # Correspondance exacte (insensible à la casse/accents)
+        norm = _normalize_key(cleaned)
+        for canonical in CANONICAL_GENRES:
+            if _normalize_key(canonical) == norm:
+                return canonical
+        # Correspondance par mots-clés
+        lowered = cleaned.lower()
+        for canonical, keywords in GENRE_KEYWORDS:
+            if any(kw in lowered for kw in keywords):
+                return canonical
+    return None
+
+
 def normalize_url(raw_url: Optional[str], base_url: str) -> str:
     """Résout une URL relative et garantit une URL HTTP(S) valide."""
     candidate = clean_text(raw_url)
@@ -431,6 +477,7 @@ def deduplicate_and_sort(
             by_id[concert.id] = best.model_copy(
                 update={
                     "price": best.price or other.price,
+                    "genre": best.genre or other.genre,
                     "image_url": best.image_url or other.image_url,
                 }
             )

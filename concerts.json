@@ -8,6 +8,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1249/minitel",
     "source": "rock-school-barbey",
+    "genre": "Rock",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/144bbc6b4b5f3bc2a0ff4f7e432bbd25c2e16290.jpg"
   },
   {
@@ -19,6 +20,7 @@
     "price": null,
     "url": "https://www.pulpquartierlibrebordeaux.com/details-prog+14+saison+3-298",
     "source": "pulp",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://www.pulpquartierlibrebordeaux.com/public/img/medium/P14DEC26lightjpg_6b0577d9753e3.jpg"
   },
   {
@@ -30,6 +32,7 @@
     "price": null,
     "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-02/concert-rencontre-35c504df/",
     "source": "salle-des-fetes-grand-parc",
+    "genre": "Chanson",
     "image_url": "https://www.bdxc.fr/media/events/concert-rencontre-3734feca.webp"
   },
   {
@@ -41,6 +44,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/roots-french-dub-story-improvisators-dub",
     "source": "rocher-de-palmer",
+    "genre": "Reggae / Dub",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2026-10/roots_of_french_dub.jpg?h=c0f36e00&itok=Kq53whJN"
   },
   {
@@ -52,6 +56,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/claudio-capeo-en-concert-03-decembre-2026-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_2025_AA_SITE_19_382002685f.jpg"
   },
   {
@@ -63,6 +68,7 @@
     "price": "5 €",
     "url": "https://linconnue.fr/event/jason-mist/",
     "source": "linconnue",
+    "genre": "Folk / Monde",
     "image_url": "https://linconnue.fr/wp-content/uploads/2026/07/Damage-Cover-1024x1024.png"
   },
   {
@@ -74,6 +80,7 @@
     "price": null,
     "url": "https://www.relache.fr/d-tails-et-inscription/kosmetika-pop-shoegaze-psychedelique-australie",
     "source": "relache",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/e1723f_6b9d5013e6354c12a3ed7d8b3b9302cf~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/e1723f_6b9d5013e6354c12a3ed7d8b3b9302cf~mv2.jpg"
   },
   {
@@ -85,6 +92,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/olyn-two/",
     "source": "bien-public",
+    "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/alexis-lacroix-oeildalex-99-960x1440.jpg"
   },
   {
@@ -96,6 +104,7 @@
     "price": null,
     "url": "https://www.lastrodomebdx.fr/2026/08/15/03-12-the-big-idea-release-vivres-de-lart/",
     "source": "astroshow",
+    "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/9c951424db1c5a95593a08734a70fb0c/500x500-000000-80-0-0.jpg"
   },
   {
@@ -107,6 +116,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/coeur-de-pirate-0",
     "source": "rocher-de-palmer",
+    "genre": "Pop",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/1885-illustration_id-1763658740.jpg?h=05916877&itok=OChUUY_s"
   },
   {
@@ -118,6 +128,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/pact",
     "source": "rocher-de-palmer",
+    "genre": "Électro",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/2024-field_illustration_id-1779108171.jpg?h=d38ee695&itok=PV1XRFET"
   },
   {
@@ -129,6 +140,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/mad-professor",
     "source": "rocher-de-palmer",
+    "genre": "Reggae / Dub",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/1993-illustration_id-1775143032.jpg?h=da5af07e&itok=V_-UC2kN"
   },
   {
@@ -140,6 +152,7 @@
     "price": null,
     "url": "https://www.lentrepot-lehaillan.com/events/oldelaf-4/",
     "source": "lentrepot",
+    "genre": "Chanson",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2026-12-03_oldelaf_500x500.jpg"
   },
   {
@@ -151,6 +164,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/blue-sky-heavydance/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/20231e94-e426-43de-bda7-25e8e87543c1-2.jpg"
   },
   {
@@ -162,6 +176,7 @@
     "price": "10 €",
     "url": "https://linconnue.fr/event/doodseskader-youssef-futur/",
     "source": "linconnue",
+    "genre": "Metal",
     "image_url": "https://linconnue.fr/wp-content/uploads/2026/07/DOODSESKADER.jpeg"
   },
   {
@@ -173,6 +188,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/pleine-nuit-pepiita-nicol/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://www.bienpublic-bordeaux.com/uploads/2026/11/pepi-1-1205x1440.jpg"
   },
   {
@@ -184,6 +200,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/the-lonely-hearts-club-band",
     "source": "sortie-13",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_759d26e947264771bafbdf477f3546bd~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/Billetterie.jpg"
   },
   {
@@ -195,6 +212,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/ben-plg",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/481-field_illustration_id-1779785523.jpg?h=0216fc34&itok=QWVx-LIi"
   },
   {
@@ -206,6 +224,7 @@
     "price": "Prix libre",
     "url": "https://linconnue.fr/event/33-4-show-en-public/",
     "source": "linconnue",
+    "genre": "Pop",
     "image_url": "https://linconnue.fr/wp-content/uploads/2026/10/hc-digital-_1J2AioiNC0-unsplash-square.jpg"
   },
   {
@@ -217,6 +236,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/fuzz-sessions-%233-%3A-electric-jaguar-baby-%2B-kubota",
     "source": "sortie-13",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_f6af98936b8c426788536b47a927f8e4~mv2.jpg/v1/fill/w_1600,h_837,al_c,q_85/FUZZ%20Session.jpg"
   },
   {
@@ -228,6 +248,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1221/java-mcanuff",
     "source": "rock-school-barbey",
+    "genre": "Reggae / Dub",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/b5f3874e4024fe700eed06fe790f6191f31f2fc6.png"
   },
   {
@@ -239,6 +260,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/kinkoffi-dj-set-bordeaux/",
     "source": "bien-public",
+    "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/telecharger.png"
   },
   {
@@ -250,6 +272,7 @@
     "price": null,
     "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-05/la-ruda/",
     "source": "salle-des-fetes-grand-parc",
+    "genre": "Rock",
     "image_url": "https://www.bdxc.fr/media/events/la-ruda-e57efef0.webp"
   },
   {
@@ -261,6 +284,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/les-viatiques-super-venus-dj-loule-roman-danilo/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://www.bienpublic-bordeaux.com/uploads/2026/11/viatiques-bien-public-insta-affiche-1-1152x1440.jpg"
   },
   {
@@ -272,6 +296,7 @@
     "price": null,
     "url": "https://www.relache.fr/d-tails-et-inscription/sol-hess-the-boom-boom-doom-inflatable-dead-horse",
     "source": "relache",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/e1723f_c7fd851efaae4ab2b46d96dc477438f5~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/e1723f_c7fd851efaae4ab2b46d96dc477438f5~mv2.jpg"
   },
   {
@@ -283,6 +308,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1234/wamen",
     "source": "rock-school-barbey",
+    "genre": "Pop",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/2dee3518a94c248de7dd4aa80e11f1eb775d84f8.jpg"
   },
   {
@@ -294,6 +320,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/ibeyi",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/494-field_illustration_id-1779378154.jpg?h=9439726c&itok=c1BnwMWN"
   },
   {
@@ -305,6 +332,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/chic-swing/",
     "source": "bien-public",
+    "genre": "Jazz / Soul",
     "image_url": "https://www.bienpublic-bordeaux.com/uploads/2026/10/trio-chic-swing-3.png"
   },
   {
@@ -316,6 +344,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1272/lendemain-de-veille",
     "source": "rock-school-barbey",
+    "genre": "Rock",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/83125ef713f9d7162661f6d61afcf25d2a904ad6.jpg"
   },
   {
@@ -327,6 +356,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/crous-en-scene-11/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
@@ -338,6 +368,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/superbus-ok-ko-tour-09-decembre-2026-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rock",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Superbus_4535dc0a79.jpg"
   },
   {
@@ -349,6 +380,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/nihao-hamtai-magma-premiere-tournee-en-chine",
     "source": "rocher-de-palmer",
+    "genre": "Rock",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2026-10/affiche_hd_magma_en_chine.jpg?h=d0b36d58&itok=LEIvMWA_"
   },
   {
@@ -360,6 +392,7 @@
     "price": "Gratuit",
     "url": "https://lerocherdepalmer.fr/agenda/christmas-party-0",
     "source": "rocher-de-palmer",
+    "genre": "Pop",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2026-11/site_2.jpg?h=6f8e2d4a&itok=Kqq-SGyw"
   },
   {
@@ -371,6 +404,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/bigflo-oli-karma-tour-10-decembre-2026-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Bigflo_and_Oli_4351afc5cf.jpg"
   },
   {
@@ -382,6 +416,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1219/kid-kapichi",
     "source": "rock-school-barbey",
+    "genre": "Rock",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/8e20e1e6ca34a476a3f45d3164f8e52295b61ebb.jpg"
   },
   {
@@ -393,6 +428,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/pass-luther-rouhnaa",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-04/luther_rounhaa_720.jpg?h=44e502a5&itok=OQ2GuFt0"
   },
   {
@@ -404,6 +440,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/sublime-club/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/b5c8a9f6fe4d8d1f29fbb628a70c7a404703876e.png"
   },
   {
@@ -415,6 +452,7 @@
     "price": "10 €",
     "url": "https://linconnue.fr/event/amelia-tabei/",
     "source": "linconnue",
+    "genre": "Rock",
     "image_url": "https://linconnue.fr/wp-content/uploads/2026/07/5-arina-essipowitsch-scaled-e1796036641730.jpg"
   },
   {
@@ -426,6 +464,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/luther",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/497-field_illustration_id-1777469111.png?h=b044a8f9&itok=lno_hAxg"
   },
   {
@@ -437,6 +476,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/magma-1",
     "source": "rocher-de-palmer",
+    "genre": "Rock",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/2031-field_illustration_id-1790764049.jpg?h=37fe7722&itok=jOFP_GN6"
   },
   {
@@ -448,6 +488,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1220/dakeez",
     "source": "rock-school-barbey",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/29b1cd655cb0cdff5034701efe977cd61a5167cb.jpg"
   },
   {
@@ -459,6 +500,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/krose/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/capture-decran-2026-11-22-a-151730.png"
   },
   {
@@ -470,6 +512,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/mica-millar",
     "source": "rocher-de-palmer",
+    "genre": "Jazz / Soul",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/2025-field_illustration_id-1782812367.jpg?h=63e27f5b&itok=y6_gCo4C"
   },
   {
@@ -481,6 +524,7 @@
     "price": "Gratuit",
     "url": "https://krakatoa.org/agenda/rounhaa",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/498-field_illustration_id-1777469423.png?h=b044a8f9&itok=Caz5HjXw"
   },
   {
@@ -492,6 +536,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/sniper-0",
     "source": "rocher-de-palmer",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/1913-illustration_id-1765468904.jpg?h=dff03e0b&itok=FqCYqP8q"
   },
   {
@@ -503,6 +548,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/le-bus-des-curiosites-en-decembre/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2025/07/banniere-le-Bus-des-curiosites.png"
   },
   {
@@ -514,6 +560,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/bonbons-piment-12-decembre-bien-public/",
     "source": "bien-public",
+    "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/img-3822-scaled-e1795356370411-1440x1229.jpg"
   },
   {
@@ -525,6 +572,7 @@
     "price": "Gratuit",
     "url": "https://krakatoa.org/agenda/bulle-musicale-koline",
     "source": "krakatoa",
+    "genre": "Chanson",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/visuel_bulle_kolinekolingo.jpg?h=57024e64&itok=JQaG8fYS"
   },
   {
@@ -536,6 +584,7 @@
     "price": "Gratuit",
     "url": "https://krakatoa.org/agenda/bulle-musicale-des-andes",
     "source": "krakatoa",
+    "genre": "Folk / Monde",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/dimelo_photostephanie_juarez.jpg?h=790be497&itok=0dTf78Og"
   },
   {
@@ -547,6 +596,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/tempt-fate-sickmind-altered-shade",
     "source": "sortie-13",
+    "genre": "Metal",
     "image_url": "https://static.wixstatic.com/media/89881d_755812eeef7944f19c9bae9ec7d8f01d~mv2.png/v1/fill/w_1920,h_1080,al_c/Tempt%20Fate%20_%20Sickmind%20_%20Altered%20Shade.png"
   },
   {
@@ -558,6 +608,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/k-pop-forever-en-concert-13-decembre-2026-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_kpop_Forever_b7ed59abbf.jpg"
   },
   {
@@ -569,6 +620,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/lee-wood/",
     "source": "bien-public",
+    "genre": "Folk / Monde",
     "image_url": "https://www.bienpublic-bordeaux.com/uploads/2026/10/leeandwoodduo2-1-1440x960.jpg"
   },
   {
@@ -580,6 +632,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/disiz-en-concert-16-decembre-2026-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_fea4688c5b.jpg"
   },
   {
@@ -591,6 +644,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/feu-chatterton-en-concert-17-decembre-2026-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Feu_Chatterton_e903292203.png"
   },
   {
@@ -602,6 +656,7 @@
     "price": null,
     "url": "https://lerocherdepalmer.fr/agenda/vincent-peirani-0",
     "source": "rocher-de-palmer",
+    "genre": "Jazz / Soul",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/2035-field_illustration_id-1780050456.jpg?h=a1cfd576&itok=18AeGYOZ"
   },
   {
@@ -613,6 +668,7 @@
     "price": null,
     "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-18/freedom-jazz-band/",
     "source": "salle-des-fetes-grand-parc",
+    "genre": "Jazz / Soul",
     "image_url": "https://www.bdxc.fr/media/events/freedom-jazz-band-3c3c1bf8.webp"
   },
   {
@@ -624,6 +680,7 @@
     "price": null,
     "url": "https://www.bdxc.fr/evenements/bordeaux/2026-12-18/freedom-jazz-dance-bal-de-lorchestre-dharmonie-de-bordeaux-20260902/",
     "source": "salle-des-fetes-grand-parc",
+    "genre": "Jazz / Soul",
     "image_url": "https://www.bdxc.fr/media/events/Photo_OHB__Anthony_Rojo-77_bpfncaC.webp"
   },
   {
@@ -635,6 +692,7 @@
     "price": "10 €",
     "url": "https://linconnue.fr/event/lecole-de-linconnue-concerts-3/",
     "source": "linconnue",
+    "genre": "Pop",
     "image_url": "https://linconnue.fr/wp-content/uploads/2025/10/Plan-de-travail-6_8-copie-e1764175780332.png"
   },
   {
@@ -646,6 +704,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/xu-tension-dj-set-bordeaux/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/img-3781-960x1440.jpg"
   },
   {
@@ -657,6 +716,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/ada/",
     "source": "bien-public",
+    "genre": "Pop",
     "image_url": "http://www.bienpublic-bordeaux.com/uploads/2026/10/ada.jpg"
   },
   {
@@ -668,6 +728,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/diva-diva-new-years-eve-xxl-party/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/nye-dice-2.png"
   },
   {
@@ -679,6 +740,7 @@
     "price": null,
     "url": "https://www.lentrepot-lehaillan.com/events/le-jour-du-kiwi-theatre-des-salinieres/",
     "source": "lentrepot",
+    "genre": "Chanson",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/10/2026-12-31_lejourdukiwi_500x500.jpg"
   },
   {
@@ -690,6 +752,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/gogzz-dj-set-bordeaux/",
     "source": "bien-public",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/3de35abe-85a8-4430-b169-5fe12434b44e.jpeg"
   },
   {
@@ -701,6 +764,7 @@
     "price": null,
     "url": "https://www.lentrepot-lehaillan.com/events/hope-comedie-musicale-improvisee/",
     "source": "lentrepot",
+    "genre": "Chanson",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2027-01-09_hope_500x500.jpg"
   },
   {
@@ -712,6 +776,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/granma-quintet",
     "source": "sortie-13",
+    "genre": "Jazz / Soul",
     "image_url": "https://static.wixstatic.com/media/89881d_4588f21b33464bb89ff680fc378ff2e2~mv2.png/v1/fill/w_1170,h_675,al_c/Gran'Ma%20Quintet%20-%20Pessac.png"
   },
   {
@@ -723,6 +788,7 @@
     "price": null,
     "url": "https://www.bdxc.fr/evenements/bordeaux/2027-01-15/la-rue-ketanou/",
     "source": "salle-des-fetes-grand-parc",
+    "genre": "Chanson",
     "image_url": "https://www.bdxc.fr/media/events/la-rue-ketanou-c7f4116c.webp"
   },
   {
@@ -734,6 +800,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/pleine-nuit-002-beatrice-m-sevenbeatz-guests/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/10/photobfl2pkfu-z1vkacu.webp"
   },
   {
@@ -745,6 +812,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/juste-shani",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/496-field_illustration_id-1789812066.jpg?h=4ab845fb&itok=BVVX-dht"
   },
   {
@@ -756,6 +824,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/h.%C3%BC.l.k",
     "source": "sortie-13",
+    "genre": "Metal",
     "image_url": "https://static.wixstatic.com/media/89881d_3aee6ebbb1be41908f21685d2a66fb1a~mv2.png/v1/fill/w_1285,h_777,al_c/HULK%20-%20Sortie%2013.png"
   },
   {
@@ -767,6 +836,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/svinkels",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/7662_svinkelsfamilyfriends2026002creditphotoninalahyene.jpg?h=56d0ca2e&itok=emX3A-tT"
   },
   {
@@ -778,6 +848,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/crous-en-scene-12/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
@@ -789,6 +860,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/bertrand-belin",
     "source": "krakatoa",
+    "genre": "Chanson",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-05/Photo%202%20%28c%29%20Heloise%20Esquie%CC%81.jpg?h=e306595d&itok=uzwLtpCb"
   },
   {
@@ -800,6 +872,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1267/aloise-sauvage-1",
     "source": "rock-school-barbey",
+    "genre": "Pop",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/5ed5a6944a6fa74b91381bdf1a165212fbc5d01e.jpg"
   },
   {
@@ -811,6 +884,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/parallyx",
     "source": "sortie-13",
+    "genre": "Électro",
     "image_url": "https://static.wixstatic.com/media/89881d_4ec05b831c894773ae9035a438dd773b~mv2.jpg/v1/fill/w_6000,h_4000,al_c,q_90/Parallyx%20-%20Pessac.jpg"
   },
   {
@@ -822,6 +896,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/marguerite",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/492-field_illustration_id-1776954624.png?h=ca39eab6&itok=mNltRqHN"
   },
   {
@@ -833,6 +908,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/wildfire-release-party",
     "source": "sortie-13",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_5352017361954890bbedc37780e4d919~mv2.jpg/v1/fill/w_5000,h_2617,al_c,q_90/Wildfire%20-%20Release%20party.jpg"
   },
   {
@@ -844,6 +920,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/concert-noee/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/PHOTO-OFFICIELLE-PARKING--e1786913036346.jpg"
   },
   {
@@ -855,6 +932,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/robot-rock-alive-tribute-daft-punk-28-janvier-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Électro",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_c92cc6b4a2.jpg"
   },
   {
@@ -866,6 +944,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/altin-gun",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/527-field_illustration_id-1791282256.jpg?h=3d409711&itok=VAKDVCOo"
   },
   {
@@ -877,6 +956,7 @@
     "price": null,
     "url": "https://www.lastrodomebdx.fr/2026/09/05/29-01-johnny-mafia-18bourbon-street/",
     "source": "astroshow",
+    "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3f06bc14343fcf3cee58a4daa86b39b4/500x500-000000-80-0-0.jpg"
   },
   {
@@ -888,6 +968,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/venin-carmin",
     "source": "sortie-13",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_ec1c695a4c124a03b8b45706dd2ec3ab~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/Venin%20Carmin%20-%20Sortie%2013.jpg"
   },
   {
@@ -899,6 +980,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/adele-castillon",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-04/adele_fond_blanc_retouche_web_0.jpg?h=9a4aac47&itok=ftYK-LWw"
   },
   {
@@ -910,6 +992,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/zaoui",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/491-field_illustration_id-1790604183.jpg?h=2ee0935c&itok=cOzsWHyn"
   },
   {
@@ -921,6 +1004,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/deep-purple-en-concert-02-fevrier-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rock",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Deep_Purple_4aa8b36055.jpg"
   },
   {
@@ -932,6 +1016,7 @@
     "price": null,
     "url": "https://www.lastrodomebdx.fr/2026/09/15/05-11-camp-claude-guest-vivres-de-lart/",
     "source": "astroshow",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4f18f0923511317aa165a785833e0895/500x500-000000-80-0-0.jpg"
   },
   {
@@ -943,6 +1028,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/la-feve-finis-les-tour-04-fevrier-2027",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_La_Feve_8af58aea9d.jpg"
   },
   {
@@ -954,6 +1040,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/le-bal-chaloupe-release-party-bordeaux/",
     "source": "bien-public",
+    "genre": "Folk / Monde",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2024/07/og.jpg"
   },
   {
@@ -965,6 +1052,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/pomme",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/490-field_illustration_id-1789639958.jpg?h=5bb89fe2&itok=uIvTmLSh"
   },
   {
@@ -976,6 +1064,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/leman/",
     "source": "bien-public",
+    "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/09/leman-780x560-1.jpg"
   },
   {
@@ -987,6 +1076,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/pass-3-concerts-club",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/551-field_illustration_id-1795621914.jpg?h=fd09d7f6&itok=9DAfrcZN"
   },
   {
@@ -998,6 +1088,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/hello-quebec",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-10/leslouanges_credit_jean-francoissauve-_934236_web-1762971380.jpg?h=a11f52a0&itok=2JMf1hD9"
   },
   {
@@ -1009,6 +1100,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/soiree-etudiante-a-lopera/",
     "source": "mac-3",
+    "genre": "Chanson",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/opera.png"
   },
   {
@@ -1020,6 +1112,7 @@
     "price": null,
     "url": "https://www.lentrepot-lehaillan.com/events/lea-et-la-boite-a-colere-spectacle-scolaire/",
     "source": "lentrepot",
+    "genre": "Chanson",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2027-02-09_lea-et-la-boite-a-colere_500x500.jpg"
   },
   {
@@ -1031,6 +1124,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/crous-en-scene-13/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
@@ -1042,6 +1136,7 @@
     "price": null,
     "url": "https://www.ublo-bordeaux.fr/agenda/enola-cox-2027-02-10",
     "source": "ublo",
+    "genre": "Pop",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/93481155-d8c6-4c2f-8f0e-966bf1e05edc.webp?width=1200&height=630&quality=85&resize=cover"
   },
   {
@@ -1053,6 +1148,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/acid-arab-live",
     "source": "krakatoa",
+    "genre": "Électro",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/507-field_illustration_id-1780495558.jpg?h=a4c2eda1&itok=V9NbYSaV"
   },
   {
@@ -1064,6 +1160,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/55asky-bien-public/",
     "source": "bien-public",
+    "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/09/photo-annonce-768x768.png"
   },
   {
@@ -1075,6 +1172,7 @@
     "price": null,
     "url": "https://www.lentrepot-lehaillan.com/events/les-messagers-cie-attractions-et-phenomenes/",
     "source": "lentrepot",
+    "genre": "Chanson",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2027-02-12_les-messagers_500x500.jpg"
   },
   {
@@ -1086,6 +1184,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/aupinard",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/516-field_illustration_id-1788778660.jpeg?h=04537bd6&itok=2T4V0jwa"
   },
   {
@@ -1097,6 +1196,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/mono",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-04/MONO%20Snowdrop%20Promo%20Photo%201x1%20%28Photo%20by%20Carlos%20Cruz%20courtesy%20of%20KEXP%29.jpg?h=f405c703&itok=mOFCmG-p"
   },
   {
@@ -1108,6 +1208,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/tremplin-pulsations-demi-finale-regionale-4/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/demi-pulsations-regionale.png"
   },
   {
@@ -1119,6 +1220,7 @@
     "price": null,
     "url": "https://www.ublo-bordeaux.fr/agenda/a2h-2027-02-19",
     "source": "ublo",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/5a89e02f-38b2-4f10-b653-2505ba6223c2.png?width=1200&height=630&quality=85&resize=cover"
   },
   {
@@ -1130,6 +1232,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/chest",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/535-field_illustration_id-1793785391.jpg?h=bc49cc3c&itok=FTqlelBR"
   },
   {
@@ -1141,6 +1244,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/pamela",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/528-field_illustration_id-1793873863.jpeg?h=b2e3fccf&itok=vcX19TOw"
   },
   {
@@ -1152,6 +1256,7 @@
     "price": "10 €",
     "url": "https://linconnue.fr/event/sourdure-1ere-partie/",
     "source": "linconnue",
+    "genre": "Folk / Monde",
     "image_url": "https://linconnue.fr/wp-content/uploads/2026/09/c-Eloise-Decazes-1.jpg"
   },
   {
@@ -1163,6 +1268,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/bigaranx",
     "source": "krakatoa",
+    "genre": "Reggae / Dub",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/capture_decran_2026-11-24_a_11.23.30.png?h=695936c4&itok=AnGkyCc8"
   },
   {
@@ -1174,6 +1280,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/les-musiques-de-john-williams-et-hans-zimmer-en-concert-symphonique-06-mars-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_John_Williams_et_Hans_Zimmer_name_5a1dd9371e.jpg"
   },
   {
@@ -1185,6 +1292,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/high-fade-7-mars-bien-public/",
     "source": "bien-public",
+    "genre": "Jazz / Soul",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/alt-main-860x1440.jpg"
   },
   {
@@ -1196,6 +1304,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/le-bus-des-curiosites-en-mars/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2025/07/banniere-le-Bus-des-curiosites.png"
   },
   {
@@ -1207,6 +1316,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/coilguns",
     "source": "krakatoa",
+    "genre": "Metal",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/532-field_illustration_id-1793379139.jpg?h=9eb0d413&itok=ehh3X1KV"
   },
   {
@@ -1218,6 +1328,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/m%C3%A9tro-verlaine",
     "source": "sortie-13",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_90f34428f8aa40b08f672296872484f0~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/Metro%20Verlaine%20-%20Sortie%2013.jpg"
   },
   {
@@ -1229,6 +1340,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/thea",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-04/photo-tournee-c-clovis-porcher.png?h=025ea1d0&itok=YuAqN_vo"
   },
   {
@@ -1240,6 +1352,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/l2b-en-concert-13-mars-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_L2_B_82aab841b1.jpg"
   },
   {
@@ -1251,6 +1364,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/frustration-tramhaus",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-10/frustration_2024_-_titouan_masse-3.jpg?h=0a8b6f8b&itok=56_DTTnj"
   },
   {
@@ -1262,6 +1376,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/crous-en-scene-edition-a-la-mac-3/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
@@ -1273,6 +1388,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/tremplin-pulsations-finale-regionale-4/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/FINALE-NATIO-PULSATIONS.png"
   },
   {
@@ -1284,6 +1400,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/general-elektriks",
     "source": "krakatoa",
+    "genre": "Électro",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/495-field_illustration_id-1788270330.png?h=e8711843&itok=h3hD8PXQ"
   },
   {
@@ -1295,6 +1412,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/jain",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/517-field_illustration_id-1789377400.jpg?h=59edfdc0&itok=gVseJ-9T"
   },
   {
@@ -1306,6 +1424,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/ninho-quattro-tour-24-mars-au-25-mars-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_N_Inho_f51ad009ef.jpg"
   },
   {
@@ -1317,6 +1436,7 @@
     "price": null,
     "url": "https://www.lentrepot-lehaillan.com/events/arthur-h/",
     "source": "lentrepot",
+    "genre": "Chanson",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2027-03-25_arthur-h_500x500.jpg"
   },
   {
@@ -1328,6 +1448,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/camilla-sparksss-no-sex-last-night",
     "source": "krakatoa",
+    "genre": "Électro",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/533-field_illustration_id-1793631804.jpg?h=c0c7dbfc&itok=yaE64dzt"
   },
   {
@@ -1339,6 +1460,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/all-good-002-hunee-guests/",
     "source": "bien-public",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/10/hunee.jpg"
   },
   {
@@ -1350,6 +1472,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/ibrahim-maalouf-20-ans-de-live-26-mars-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Jazz / Soul",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Ibrahim_Maalouf_6c019eb75d.jpg"
   },
   {
@@ -1361,6 +1484,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/lgmx",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/526-field_illustration_id-1790954768.jpg?h=b25f87a8&itok=5hyNUXur"
   },
   {
@@ -1372,6 +1496,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/isaac-delusion",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/483-field_illustration_id-1788252841.jpg?h=e8711843&itok=d55afZRs"
   },
   {
@@ -1383,6 +1508,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/sdm-en-concert-28-mars-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_SDM_1a6140f1d1.jpg"
   },
   {
@@ -1394,6 +1520,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/christophe-mae-en-concert-01-avril-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Christophe_Mae_aa27138f4d.jpg"
   },
   {
@@ -1405,6 +1532,7 @@
     "price": null,
     "url": "https://www.ublo-bordeaux.fr/agenda/lushe-2027-04-01",
     "source": "ublo",
+    "genre": "Électro",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/629ad712-2e19-42d2-94f3-36d25af59af4.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
@@ -1416,6 +1544,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/rover",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-09/ROVER_3683_web.jpg?h=8888850f&itok=7MM1Enh8"
   },
   {
@@ -1427,6 +1556,7 @@
     "price": null,
     "url": "https://www.bdxc.fr/evenements/bordeaux/2027-04-03/niro/",
     "source": "salle-des-fetes-grand-parc",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://www.bdxc.fr/media/events/niro-7bbbc236.webp"
   },
   {
@@ -1438,6 +1568,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/asfar-shamsi",
     "source": "krakatoa",
+    "genre": "Jazz / Soul",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-12/4-c-pedro-summer-3-web.jpg?h=a469e014&itok=PwXtJO8_"
   },
   {
@@ -1449,6 +1580,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/peter-hook-light",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/514-field_illustration_id-1788336389.JPG?h=e35e0636&itok=by3jL28r"
   },
   {
@@ -1460,6 +1592,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/ghinzu",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/ghinzu_-_compresse.jpg?h=de412ffe&itok=nSta6FS0"
   },
   {
@@ -1471,6 +1604,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/crous-en-scene-14/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
@@ -1482,6 +1616,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/assassin",
     "source": "krakatoa",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/474-illustration_id-1772726613.jpeg?h=ac120b43&itok=F-s3rrL-"
   },
   {
@@ -1493,6 +1628,7 @@
     "price": null,
     "url": "https://www.ublo-bordeaux.fr/agenda/tks-2g-2027-04-16",
     "source": "ublo",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/f4eb4214-850c-4212-b8c8-f6f38e6802a2.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
@@ -1504,6 +1640,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/mpl",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/524-field_illustration_id-1790699934.jpg?h=4ab845fb&itok=bsDZ67cK"
   },
   {
@@ -1515,6 +1652,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/french-79",
     "source": "krakatoa",
+    "genre": "Électro",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/546-field_illustration_id-1794933588.jpg?h=8f92ba3f&itok=VLajDyA1"
   },
   {
@@ -1526,6 +1664,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/tayc-joya-tour-18-avril-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Tayc_43c66b324c.jpg"
   },
   {
@@ -1537,6 +1676,7 @@
     "price": null,
     "url": "https://www.sortie-13.com/evenementiel/felipe-baldomir-au",
     "source": "sortie-13",
+    "genre": "Folk / Monde",
     "image_url": "https://static.wixstatic.com/media/89881d_2d40834dfdbd415e87a6a693610797ce~mv2.jpg/v1/fill/w_3200,h_1600,al_c,q_90/Felipe%20Baldomir%20-%20Beach%20Day%20World%20Tour%20TICKET%20LINK%20PHOTO%20(Humanitix%203200x1600)%20by%20Cass%20J%20V.jpg"
   },
   {
@@ -1548,6 +1688,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/keen-v-a-nos-20-ans-21-avril-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Keen_V_4597f50abd.jpg"
   },
   {
@@ -1559,6 +1700,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/duo-jatekok",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/529-field_illustration_id-1791299352.jpg?h=8297b541&itok=_MQDdHj0"
   },
   {
@@ -1570,6 +1712,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/dali",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-11/PHOTO%20PRESSE.jpeg?h=d7111ac9&itok=8T4fkDaL"
   },
   {
@@ -1581,6 +1724,7 @@
     "price": null,
     "url": "https://www.ublo-bordeaux.fr/agenda/sheng-2027-04-23",
     "source": "ublo",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/4d67f4bd-e4ce-4e50-9d39-13be89803778.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
@@ -1592,6 +1736,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/speed-meeting-techniciens-artistes/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/speed-meeting.png"
   },
   {
@@ -1603,6 +1748,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/hello-holland",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/540-field_illustration_id-1794241034.jpg?h=abeb97ad&itok=4o9UOd4y"
   },
   {
@@ -1614,6 +1760,7 @@
     "price": null,
     "url": "https://www.bdxc.fr/evenements/bordeaux/2027-05-08/sortilege-high-power-wildfire-les-legendes-ne-meurent-jamais/",
     "source": "salle-des-fetes-grand-parc",
+    "genre": "Metal",
     "image_url": "https://www.bdxc.fr/media/events/sortilege-high-power-wildfire-les-legendes-ne-meurent-jamais-a68fec15.webp"
   },
   {
@@ -1625,6 +1772,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/meute-en-concert-13-mai-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Jazz / Soul",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Meute_New_0eb0e4e048.jpg"
   },
   {
@@ -1636,6 +1784,7 @@
     "price": null,
     "url": "https://www.ublo-bordeaux.fr/agenda/sami-landri-2027-05-18",
     "source": "ublo",
+    "genre": "Pop",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/cad9342b-ec19-428d-b72f-baac19167f8b.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
@@ -1647,6 +1796,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/vianney-22-mai-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Vianney_2cb5c424c0.jpg"
   },
   {
@@ -1658,6 +1808,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/noga-erez",
     "source": "krakatoa",
+    "genre": "Pop",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/541-field_illustration_id-1794476441.png?h=0a40e636&itok=YqDSTYIe"
   },
   {
@@ -1669,6 +1820,7 @@
     "price": null,
     "url": "https://www.crous-bordeaux.fr/evenement/tremplin-pulsations-demi-finale-nationale-2/",
     "source": "mac-3",
+    "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/FINALE-NATIO-PULSATIONS.png"
   },
   {
@@ -1680,6 +1832,7 @@
     "price": null,
     "url": "https://www.relache.fr/d-tails-et-inscription/relache-17-the-grogans-aus-gurl",
     "source": "relache",
+    "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/e1723f_6fd1c0b8c72b4b0d897647dbf92d5b34~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/e1723f_6fd1c0b8c72b4b0d897647dbf92d5b34~mv2.jpg"
   },
   {
@@ -1691,6 +1844,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/cake",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/547-field_illustration_id-1795448782.jpg?h=9eb0d413&itok=RNOSmvSQ"
   },
   {
@@ -1702,6 +1856,7 @@
     "price": null,
     "url": "https://www.lentrepot-lehaillan.com/events/pi-ja-ma/",
     "source": "lentrepot",
+    "genre": "Pop",
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/pi-ja-ma_500x500.jpg"
   },
   {
@@ -1713,6 +1868,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/queens-of-the-stone-age-perfecth-world-tour-15-juin-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rock",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Queens_of_the_stone_age_91019e4815.jpg"
   },
   {
@@ -1724,6 +1880,7 @@
     "price": "10 €",
     "url": "https://www.laryrock-festival.fr/event/laryrock-festival-2027-2",
     "source": "festival-laryrock",
+    "genre": "Rock",
     "image_url": "https://www.laryrock-festival.fr/laryrock_website/static/src/img/entree-web.jpg"
   },
   {
@@ -1735,6 +1892,7 @@
     "price": null,
     "url": "https://www.festival666.com/",
     "source": "festival-666",
+    "genre": "Metal",
     "image_url": null
   },
   {
@@ -1746,6 +1904,7 @@
     "price": null,
     "url": "https://pagaille-festival.fr/artiste/fontaines-d-c/",
     "source": "festival-pagaille",
+    "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ee622eb8af3748a4e56c53c20f99a651/500x500-000000-80-0-0.jpg"
   },
   {
@@ -1757,6 +1916,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/archive",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/521-field_illustration_id-1790604938.png?h=57024e64&itok=wtkK4gwi"
   },
   {
@@ -1768,6 +1928,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/bigflo-et-oli-karma-tour-16-octobre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Bigflo_and_Oli_7a15bf8c6b.jpg"
   },
   {
@@ -1779,6 +1940,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/angele-instinct-tour-23-octobre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_c1cc4fddda.jpg"
   },
   {
@@ -1790,6 +1952,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/mika-everything-in-cartoon-motion-everywhere-02-novembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Mika_fb04444c2f.jpg"
   },
   {
@@ -1801,6 +1964,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/vitalic",
     "source": "krakatoa",
+    "genre": "Électro",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/542-field_illustration_id-1794317321.jpg?h=9eb0d413&itok=eg_iz21x"
   },
   {
@@ -1812,6 +1976,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/forever-90-s-la-tournee-06-novembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Forever_90_877d67391e.jpg"
   },
   {
@@ -1823,6 +1988,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/interstellar-live-en-cine-concert-13-novembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Interstellar_4dcd942700.jpg"
   },
   {
@@ -1834,6 +2000,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/jenifer-dj-tour-21-novembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Jenifer_58b7b8c455.jpg"
   },
   {
@@ -1845,6 +2012,7 @@
     "price": null,
     "url": "https://krakatoa.org/agenda/izia",
     "source": "krakatoa",
+    "genre": "Rock",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/512-field_illustration_id-1781773519.jpg?h=c6151371&itok=Z-sITqlB"
   },
   {
@@ -1856,6 +2024,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/leto-en-concert-05-decembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Letojpg_b5ac1efcc8.jpg"
   },
   {
@@ -1867,6 +2036,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/bouss-pour-le-peuple-11-decembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Boussjpg_1e2048c468.jpg"
   },
   {
@@ -1878,6 +2048,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/michael-gregorio-symphonique-13-fevrier-2028-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Chanson",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Michael_Gregorio_2b70e24fcf.jpg"
   },
   {
@@ -1889,6 +2060,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/vitaa-et-slimane-versus-tour-ii-14-septembre-2028-au-15-septembre-2028-billetterie-bordeaux",
     "source": "arkea-arena",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_vitaa_et_slimane_8f3bb03b8a.jpg"
   }
 ]

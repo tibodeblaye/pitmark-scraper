@@ -170,7 +170,7 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertEqual(cleaned[1].date, f"{future_a}T20:30:00")
         self.assertEqual(cleaned[1].url, "https://krakatoa.org/agenda/ibeyi")
 
-        expected_keys = {"id", "artist", "date", "venue", "city", "price", "url", "source", "image_url"}
+        expected_keys = {"id", "artist", "date", "venue", "city", "price", "url", "source", "genre", "image_url"}
         for concert in cleaned:
             self.assertEqual(set(concert.model_dump().keys()), expected_keys)
             self.assertEqual(

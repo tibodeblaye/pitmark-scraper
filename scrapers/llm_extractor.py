@@ -23,6 +23,7 @@ from utils.cleaning import (
     generate_concert_id,
     normalize_artist_name,
     normalize_date,
+    normalize_genre,
     normalize_price,
     normalize_url,
 )
@@ -190,6 +191,7 @@ def _build_batch_prompt(batch: list[PendingLlmItem]) -> str:
         "    - Si TYPE=festival : laisser null si le concert a lieu sur le site du festival ; renseigner une salle seulement si le festival est multi-salles.\n"
         "  * city : laisser null sauf si le concert a lieu dans une autre ville explicitement citée.\n"
         "  * price : tarif propre (ex: '15 €', '12 € - 18 €', 'Gratuit'), ou null si inconnu.\n"
+        "  * genre : étiquette de genre musical principal parmi UNIQUEMENT : 'Rock', 'Metal', 'Électro', 'Rap / Hip-Hop', 'Pop', 'Chanson', 'Jazz / Soul', 'Reggae / Dub', 'Folk / Monde' (déduis-le du texte ou de ta connaissance de l'artiste, null si vraiment incertain).\n"
         "  * url : URL exacte issue des balises [URL: ...] du bloc correspondant, sinon null.\n"
         "- Pour un bloc TYPE=festival : extrais les artistes annoncés avec leur date ; si aucun artiste n'est encore annoncé mais que les dates de la prochaine édition sont connues, crée une seule entrée avec le nom du festival en artist.\n"
         "- N'invente aucune donnée absente du texte.\n\n"
@@ -371,6 +373,7 @@ def extract_concerts_batch_with_gemini(
         venue = clean_text(extracted.venue) or source.venue
         city = clean_text(extracted.city) or source.city
         price = normalize_price(extracted.price)
+        genre = normalize_genre(extracted.genre, fallback_context=artist)
         url = normalize_url(extracted.url, matched_item.base_url)
         concert_id = generate_concert_id(artist, iso_date, venue)
 
@@ -384,6 +387,7 @@ def extract_concerts_batch_with_gemini(
                 price=price,
                 url=url,
                 source=source.source,
+                genre=genre,
             )
         )
 
