@@ -9,8 +9,11 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from models.concert import SourceConfig
-from scrapers.llm_extractor import DEFAULT_GEMINI_MODEL
+from models.concert import Concert, SourceConfig
+from scrapers.llm_extractor import (
+    DEFAULT_GEMINI_MODEL,
+    DEFAULT_MAX_BATCH_SOURCES,
+)
 from scrapers.pipeline import run_pipeline
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -34,6 +37,20 @@ def load_sources(path: Path) -> list[SourceConfig]:
     with path.open("r", encoding="utf-8") as fh:
         raw_items = json.load(fh)
     return [SourceConfig.model_validate(item) for item in raw_items]
+
+
+def load_existing_concerts(path: Path) -> list[Concert]:
+    if not path.exists():
+        return []
+    try:
+        with path.open("r", encoding="utf-8") as fh:
+            raw_items = json.load(fh)
+        if not isinstance(raw_items, list):
+            return []
+        return [Concert.model_validate(item) for item in raw_items]
+    except Exception as exc:
+        logging.warning("Impossible de lire le cache existant %s (%s) — ignoré.", path, exc)
+        return []
 
 
 def export_concerts(concerts: list, output_path: Path) -> None:
@@ -79,6 +96,17 @@ def parse_args() -> argparse.Namespace:
         help="Inclure aussi les concerts dont la date est passée",
     )
     parser.add_argument(
+        "--batch-size",
+        type=int,
+        default=int(os.getenv("GEMINI_BATCH_SIZE", str(DEFAULT_MAX_BATCH_SOURCES))),
+        help=f"Nombre max de sources regroupées par appel Gemini (défaut: {DEFAULT_MAX_BATCH_SOURCES})",
+    )
+    parser.add_argument(
+        "--no-cache",
+        action="store_true",
+        help="Ne pas conserver les concerts précédents d'une source en cas d'erreur",
+    )
+    parser.add_argument(
         "-v",
         "--verbose",
         action="store_true",
@@ -98,6 +126,9 @@ def main() -> int:
 
     sources = load_sources(args.sources)
     api_key = os.getenv("GEMINI_API_KEY", "").strip() or None
+    previous_concerts = [] if args.no_cache else load_existing_concerts(args.output)
+    if previous_concerts:
+        logging.info("Cache chargé : %d concert(s) existant(s) depuis %s.", len(previous_concerts), args.output)
 
     concerts = run_pipeline(
         sources,
@@ -105,6 +136,8 @@ def main() -> int:
         gemini_model=args.model,
         delay_seconds=args.delay,
         include_past=args.include_past,
+        previous_concerts=previous_concerts,
+        max_batch_sources=max(1, args.batch_size),
     )
 
     export_concerts(concerts, args.output)

@@ -1,12 +1,18 @@
 from __future__ import annotations
 
-import json
 import unittest
 from datetime import datetime, timedelta
+from unittest.mock import patch
 
 from models.concert import Concert, SourceConfig
 from scrapers.jsonld_extractor import extract_concerts_from_jsonld
-from scrapers.llm_extractor import extract_clean_content
+from scrapers.llm_extractor import (
+    DailyQuotaExceededError,
+    PendingLlmItem,
+    build_llm_batches,
+    extract_clean_content,
+)
+from scrapers.pipeline import run_pipeline
 from utils.cleaning import (
     deduplicate_and_sort,
     generate_concert_id,
@@ -89,7 +95,6 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         cleaned = deduplicate_and_sort(raw, include_past=False)
         self.assertEqual(len(cleaned), 2)
 
-        # Tri chronologique : future_b avant future_a
         self.assertEqual(cleaned[0].artist, "Kid Kapichi")
         self.assertEqual(cleaned[0].price, "Gratuit")
         self.assertEqual(cleaned[1].artist, "Ibeyi")
@@ -97,7 +102,6 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertEqual(cleaned[1].date, f"{future_a}T20:30:00")
         self.assertEqual(cleaned[1].url, "https://krakatoa.org/agenda/ibeyi")
 
-        # Vérifie le schéma JSON exact attendu
         expected_keys = {"id", "artist", "date", "venue", "city", "price", "url", "source"}
         for concert in cleaned:
             self.assertEqual(set(concert.model_dump().keys()), expected_keys)
@@ -128,6 +132,120 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertIn("https://krakatoa.org/agenda/ibeyi", cleaned)
         self.assertNotIn("var x = 1", cleaned)
         self.assertNotIn("Mentions légales", cleaned)
+
+
+class TestBatchingAndCachePreservation(unittest.TestCase):
+    def test_build_llm_batches_packs_19_sources_efficiently(self) -> None:
+        # Tailles réalistes des 19 sources non-JSON-LD (après plafond 16k/source)
+        realistic_sizes = [
+            16000, 16000, 9086, 8664, 6505, 4104, 3793, 3769, 3538,
+            3305, 3045, 2612, 2249, 2239, 1013, 959, 889, 833, 216,
+        ]
+        items = [
+            PendingLlmItem(
+                source=SourceConfig(
+                    source=f"src-{i}",
+                    venue=f"Salle {i}",
+                    city="Bordeaux",
+                    url=f"https://example.org/{i}",
+                ),
+                base_url=f"https://example.org/{i}",
+                cleaned_text="x" * size,
+            )
+            for i, size in enumerate(realistic_sizes)
+        ]
+
+        batches = build_llm_batches(items, max_batch_chars=24_000, max_batch_sources=5)
+        self.assertLessEqual(len(batches), 5)
+        self.assertEqual(sum(len(b) for b in batches), len(items))
+        for batch in batches:
+            self.assertLessEqual(len(batch), 5)
+            self.assertLessEqual(sum(len(i.cleaned_text) for i in batch), 24_000)
+
+    def test_pipeline_preserves_cache_and_stops_on_daily_quota(self) -> None:
+        future_date = (datetime.now() + timedelta(days=15)).strftime("%Y-%m-%dT20:30:00")
+        past_date = (datetime.now() - timedelta(days=3)).strftime("%Y-%m-%dT20:30:00")
+
+        sources = [
+            SourceConfig(source="src-ok", venue="Salle OK", city="Bordeaux", url="https://ok.test"),
+            SourceConfig(source="src-quota-1", venue="Salle Q1", city="Bordeaux", url="https://q1.test"),
+            SourceConfig(source="src-quota-2", venue="Salle Q2", city="Bordeaux", url="https://q2.test"),
+        ]
+
+        previous = [
+            Concert(
+                id=generate_concert_id("Old Artist Replaced", future_date, "Salle OK"),
+                artist="Old Artist Replaced",
+                date=future_date,
+                venue="Salle OK",
+                city="Bordeaux",
+                price=None,
+                url="https://ok.test/old",
+                source="src-ok",
+            ),
+            Concert(
+                id=generate_concert_id("Cached Future Artist", future_date, "Salle Q1"),
+                artist="Cached Future Artist",
+                date=future_date,
+                venue="Salle Q1",
+                city="Bordeaux",
+                price="15 €",
+                url="https://q1.test/cached",
+                source="src-quota-1",
+            ),
+            Concert(
+                id=generate_concert_id("Cached Past Artist", past_date, "Salle Q1"),
+                artist="Cached Past Artist",
+                date=past_date,
+                venue="Salle Q1",
+                city="Bordeaux",
+                price=None,
+                url="https://q1.test/past",
+                source="src-quota-1",
+            ),
+        ]
+
+        jsonld_html = f"""
+        <html><head><script type="application/ld+json">
+        {{"@type":"MusicEvent","name":"Fresh Artist","startDate":"{future_date}","url":"https://ok.test/fresh"}}
+        </script></head><body></body></html>
+        """
+        plain_html = "<html><body><main>" + ("Concert à venir très bientôt " * 10) + "</main></body></html>"
+
+        def fake_fetch(self_fetcher, url: str) -> tuple[str, str]:
+            if "ok.test" in url:
+                return jsonld_html, url
+            return plain_html, url
+
+        call_count = 0
+
+        def fake_gemini_batch(batch, *, api_key, model):
+            nonlocal call_count
+            call_count += 1
+            raise DailyQuotaExceededError("Quota journalier atteint")
+
+        with patch("scrapers.fetcher.PoliteFetcher.fetch", fake_fetch), patch(
+            "scrapers.pipeline.extract_concerts_batch_with_gemini",
+            side_effect=fake_gemini_batch,
+        ):
+            result = run_pipeline(
+                sources,
+                api_key="dummy-key",
+                delay_seconds=0.0,
+                previous_concerts=previous,
+                max_batch_sources=1,  # Force 2 lots pour vérifier l'arrêt immédiat au 1er 429
+            )
+
+        # Le 2e lot Gemini ne doit JAMAIS être appelé après un DailyQuotaExceededError
+        self.assertEqual(call_count, 1)
+
+        artists = {c.artist for c in result}
+        # src-ok a été rafraîchi (Fresh Artist remplace Old Artist Replaced)
+        self.assertIn("Fresh Artist", artists)
+        self.assertNotIn("Old Artist Replaced", artists)
+        # src-quota-1 a conservé son concert à venir du cache mais purgé le concert passé
+        self.assertIn("Cached Future Artist", artists)
+        self.assertNotIn("Cached Past Artist", artists)
 
 
 if __name__ == "__main__":

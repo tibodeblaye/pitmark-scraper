@@ -65,3 +65,18 @@ class ExtractedConcertList(BaseModel):
     """Conteneur racine retourné par l'API Gemini en mode JSON structuré."""
 
     concerts: list[ExtractedConcert] = Field(default_factory=list)
+
+
+class BatchExtractedConcert(ExtractedConcert):
+    """Concert extrait dans un lot multi-sources Gemini, rattaché à son identifiant de source."""
+
+    source: str = Field(
+        ...,
+        description="Identifiant exact de la source indiqué dans l'en-tête === SOURCE: <id> ===",
+    )
+
+
+class BatchExtractedConcertList(BaseModel):
+    """Conteneur racine retourné par Gemini lors d'une extraction par lots multi-sources."""
+
+    concerts: list[BatchExtractedConcert] = Field(default_factory=list)

@@ -3,6 +3,7 @@ from __future__ import annotations
 import logging
 import re
 import time
+from dataclasses import dataclass
 from datetime import datetime
 from typing import Optional
 from urllib.parse import urljoin
@@ -12,7 +13,11 @@ from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types
 
-from models.concert import Concert, ExtractedConcertList, SourceConfig
+from models.concert import (
+    BatchExtractedConcertList,
+    Concert,
+    SourceConfig,
+)
 from utils.cleaning import (
     clean_text,
     generate_concert_id,
@@ -24,6 +29,10 @@ from utils.cleaning import (
 logger = logging.getLogger(__name__)
 
 DEFAULT_GEMINI_MODEL = "gemini-3.8-flash"
+DEFAULT_MAX_SOURCE_CHARS = 16_000
+DEFAULT_MAX_BATCH_CHARS = 24_000
+DEFAULT_MAX_BATCH_SOURCES = 5
+
 NOISY_TAGS = (
     "script",
     "style",
@@ -42,11 +51,24 @@ NOISY_TAGS = (
 )
 
 
+class DailyQuotaExceededError(RuntimeError):
+    """Levée lorsque le quota journalier Gemini (Free Tier) est épuisé."""
+
+
+@dataclass(frozen=True)
+class PendingLlmItem:
+    """Page déjà téléchargée et nettoyée, en attente d'extraction Gemini par lot."""
+
+    source: SourceConfig
+    base_url: str
+    cleaned_text: str
+
+
 def extract_clean_content(
     html: str,
     base_url: str,
     *,
-    max_chars: int = 35_000,
+    max_chars: int = DEFAULT_MAX_SOURCE_CHARS,
 ) -> str:
     """Nettoie le DOM HTML (sans menus, footers, scripts) tout en conservant les liens utiles."""
     soup = BeautifulSoup(html, "html.parser")
@@ -94,109 +116,163 @@ def extract_clean_content(
     return cleaned_text
 
 
-def _build_extraction_prompt(
-    cleaned_text: str,
-    source: SourceConfig,
-    base_url: str,
-) -> str:
-    today = datetime.now().strftime("%Y-%m-%d")
+def build_llm_batches(
+    items: list[PendingLlmItem],
+    *,
+    max_batch_chars: int = DEFAULT_MAX_BATCH_CHARS,
+    max_batch_sources: int = DEFAULT_MAX_BATCH_SOURCES,
+) -> list[list[PendingLlmItem]]:
+    """Regroupe les pages en lots optimisés (First-Fit Decreasing) pour limiter le nombre d'appels API."""
+    if not items:
+        return []
 
-    if source.type == "promoter":
-        context_line = f"Organisateur / Production : {source.venue} (zone : {source.city})."
-        venue_rule = (
-            "  * venue : nom exact de la salle ou du lieu où se déroule chaque concert (indispensable pour un organisateur multi-salles) ; null uniquement si aucun lieu n'est mentionné.\n"
-            "  * city : ville du concert si précisée (ex: 'Bordeaux', 'Talence', 'Pessac'), sinon null.\n"
+    sorted_items = sorted(items, key=lambda item: len(item.cleaned_text), reverse=True)
+    batches: list[list[PendingLlmItem]] = []
+    batch_sizes: list[int] = []
+
+    for item in sorted_items:
+        item_len = len(item.cleaned_text)
+        placed = False
+        for idx, batch in enumerate(batches):
+            if (
+                len(batch) < max_batch_sources
+                and batch_sizes[idx] + item_len <= max_batch_chars
+            ):
+                batch.append(item)
+                batch_sizes[idx] += item_len
+                placed = True
+                break
+        if not placed:
+            batches.append([item])
+            batch_sizes.append(item_len)
+
+    return batches
+
+
+def _build_batch_prompt(batch: list[PendingLlmItem]) -> str:
+    today = datetime.now().strftime("%Y-%m-%d")
+    source_ids = ", ".join(item.source.source for item in batch)
+
+    sections: list[str] = []
+    for item in batch:
+        s = item.source
+        sections.append(
+            f"=== SOURCE: {s.source} | TYPE: {s.type} | LIEU_PAR_DEFAUT: {s.venue} | "
+            f"VILLE_PAR_DEFAUT: {s.city} | URL_AGENDA: {item.base_url} ===\n"
+            f"{item.cleaned_text}\n"
+            f"=== FIN SOURCE: {s.source} ==="
         )
-        scope_rule = (
-            "- Extrais tous les concerts, spectacles musicaux, DJ sets ou soirées musicales listés dans le texte ci-dessous.\n"
-        )
-    elif source.type == "festival":
-        context_line = f"Festival : {source.venue} ({source.city})."
-        venue_rule = (
-            "  * venue : laisser null si le concert a lieu sur le site du festival ; renseigner un lieu précis uniquement si le festival est multi-salles et indique une salle spécifique.\n"
-            "  * city : ville si différente de celle du festival, sinon null.\n"
-        )
-        scope_rule = (
-            "- Extrais les artistes / groupes programmés pour la prochaine édition du festival avec leur date exacte (ou la date d'ouverture du festival si seul le week-end global est annoncé et que des artistes sont déjà confirmés).\n"
-            "- Si aucun artiste individuel n'est encore annoncé mais que les dates de la prochaine édition sont indiquées, crée une seule entrée avec le nom du festival en tant qu'artist.\n"
-        )
-    else:
-        context_line = f"Salle par défaut : {source.venue} ({source.city})."
-        venue_rule = (
-            "  * venue : laisser null si le concert a lieu dans la salle par défaut (y compris si un sous-espace interne comme 'Grande Salle', 'Club', 'Salon' ou 'Salle 650' est mentionné) ; ne renseigner un autre nom que pour un concert hors-les-murs dans un lieu tiers distinct.\n"
-            "  * city : laisser null sauf si le concert hors-les-murs a lieu dans une autre ville explicitement citée.\n"
-        )
-        scope_rule = (
-            "- Extrais tous les concerts, spectacles musicaux, DJ sets ou soirées musicales listés dans le texte ci-dessous.\n"
-        )
+
+    joined_sections = "\n\n".join(sections)
 
     return (
         "Tu es un extracteur de données musicales strict et précis.\n"
         f"Date du jour : {today}.\n"
-        f"{context_line}\n"
-        f"URL de l'agenda : {base_url}\n\n"
-        "Consignes :\n"
-        f"{scope_rule}"
-        "- Ignore les événements annulés ('Annulé'), les spectacles d'humour/théâtre/danse pure/sport, les ateliers non-concerts, projections cinéma, actualités génériques, éléments de navigation ou publicités.\n"
-        "- Pour chaque concert :\n"
-        "  * artist : nom de l'artiste, du groupe ou de l'affiche principale (propre, sans date, sans prix et sans mention comme '[COMPLET]' ou 'Complet').\n"
-        "  * date : format ISO-8601 strict YYYY-MM-DDTHH:MM:SS (utilise 20:00:00 si l'heure n'est pas indiquée ; déduis l'année cohérente à partir de la date du jour si elle n'est pas répétée).\n"
-        f"{venue_rule}"
-        "  * price : tarif propre (ex: '15 €', '12 € - 18 €', 'Gratuit'), ou null si non indiqué.\n"
-        "  * url : URL exacte vers la fiche concert ou billetterie présente dans les balises [URL: ...], sinon null.\n"
+        f"Tu vas analyser {len(batch)} page(s) d'agenda ci-dessous (identifiants : {source_ids}).\n\n"
+        "Consignes générales :\n"
+        "- Extrais uniquement les concerts, spectacles musicaux, DJ sets ou soirées musicales à venir.\n"
+        "- Ignore les événements annulés ('Annulé'), les spectacles d'humour/théâtre/danse pure/sport, "
+        "les ateliers non-concerts, projections cinéma, conférences, actualités génériques et publicités.\n"
+        "- Pour chaque concert extrait :\n"
+        "  * source : OBLIGATOIRE, recopie exactement l'identifiant indiqué après '=== SOURCE: ' du bloc d'origine.\n"
+        "  * artist : nom de l'artiste, du groupe ou de l'affiche principale (propre, sans date, sans prix et sans '[COMPLET]' ou 'Complet').\n"
+        "  * date : format ISO-8601 strict YYYY-MM-DDTHH:MM:SS (utilise 20:00:00 si l'heure manque ; déduis l'année cohérente à partir de la date du jour).\n"
+        "  * venue :\n"
+        "    - Si TYPE=venue : laisser null si le concert a lieu dans LIEU_PAR_DEFAUT (même si un sous-espace interne comme 'Grande Salle', 'Club', 'Salon', 'Salle 650' est mentionné) ; renseigner un autre nom uniquement pour un hors-les-murs.\n"
+        "    - Si TYPE=promoter : renseigner impérativement le nom exact de la salle ou du lieu où se déroule chaque concert (null seulement si aucun lieu n'est mentionné).\n"
+        "    - Si TYPE=festival : laisser null si le concert a lieu sur le site du festival ; renseigner une salle seulement si le festival est multi-salles.\n"
+        "  * city : laisser null sauf si le concert a lieu dans une autre ville explicitement citée.\n"
+        "  * price : tarif propre (ex: '15 €', '12 € - 18 €', 'Gratuit'), ou null si inconnu.\n"
+        "  * url : URL exacte issue des balises [URL: ...] du bloc correspondant, sinon null.\n"
+        "- Pour un bloc TYPE=festival : extrais les artistes annoncés avec leur date ; si aucun artiste n'est encore annoncé mais que les dates de la prochaine édition sont connues, crée une seule entrée avec le nom du festival en artist.\n"
         "- N'invente aucune donnée absente du texte.\n\n"
-        "=== CONTENU DE LA PAGE ===\n"
-        f"{cleaned_text}\n"
+        f"{joined_sections}\n"
     )
 
 
-def extract_concerts_with_gemini(
-    html: str,
-    source: SourceConfig,
-    base_url: str,
+def _is_daily_quota_error(exc: genai_errors.APIError) -> bool:
+    if exc.code != 429:
+        return False
+    msg = str(exc).lower()
+    return any(
+        marker in msg
+        for marker in (
+            "perday",
+            "per day",
+            "requests per day",
+            "free_tier_requests",
+            "generaterequestsperday",
+        )
+    )
+
+
+def _build_thinking_config(model: str) -> Optional[types.ThinkingConfig]:
+    lowered = model.lower()
+    if "gemini-3" in lowered:
+        return types.ThinkingConfig(thinking_level=types.ThinkingLevel.MINIMAL)
+    if "gemini-2.5" in lowered:
+        return types.ThinkingConfig(thinking_budget=0)
+    return None
+
+
+def extract_concerts_batch_with_gemini(
+    batch: list[PendingLlmItem],
     *,
     api_key: Optional[str],
     model: str = DEFAULT_GEMINI_MODEL,
-) -> list[Concert]:
-    """Étape 2 (Fallback IA) : extrait les concerts via Gemini Flash en sortie JSON structurée."""
+) -> dict[str, list[Concert]]:
+    """Extrait les concerts d'un lot de pages en un seul appel Gemini structuré."""
+    if not batch:
+        return {}
+
     if not api_key:
-        logger.warning(
-            "[%s] Aucune donnée JSON-LD trouvée et GEMINI_API_KEY absente — fallback IA ignoré.",
-            source.source,
-        )
-        return []
+        logger.warning("GEMINI_API_KEY absente — extraction IA ignorée pour %d source(s).", len(batch))
+        return {}
 
-    cleaned_text = extract_clean_content(html, base_url)
-    if len(cleaned_text) < 50:
-        logger.warning("[%s] Contenu texte trop court après nettoyage (%d chars).", source.source, len(cleaned_text))
-        return []
-
-    prompt = _build_extraction_prompt(cleaned_text, source, base_url)
+    prompt = _build_batch_prompt(batch)
     client = genai.Client(
         api_key=api_key,
-        http_options=types.HttpOptions(timeout=60_000),
+        http_options=types.HttpOptions(timeout=90_000),
     )
 
+    thinking_cfg = _build_thinking_config(model)
+    config_kwargs: dict = {
+        "response_mime_type": "application/json",
+        "response_schema": BatchExtractedConcertList,
+        "temperature": 0.1,
+    }
+    if thinking_cfg is not None:
+        config_kwargs["thinking_config"] = thinking_cfg
+
+    batch_label = ", ".join(item.source.source for item in batch)
     max_retries = 2
     response = None
+
     for attempt in range(max_retries + 1):
         try:
             response = client.models.generate_content(
                 model=model,
                 contents=prompt,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    response_schema=ExtractedConcertList,
-                    temperature=0.1,
-                ),
+                config=types.GenerateContentConfig(**config_kwargs),
             )
             break
         except genai_errors.APIError as exc:
+            # Si le modèle rejette thinking_config (HTTP 400), on retente sans
+            if exc.code == 400 and "thinking" in str(exc).lower() and "thinking_config" in config_kwargs:
+                logger.warning("[%s] thinking_config non supporté par %s — nouvelle tentative sans.", batch_label, model)
+                config_kwargs.pop("thinking_config", None)
+                continue
+
+            if _is_daily_quota_error(exc):
+                raise DailyQuotaExceededError(
+                    f"Quota journalier Gemini épuisé sur {model} (HTTP 429)."
+                ) from exc
+
             if exc.code in {429, 500, 503, 504} and attempt < max_retries:
-                backoff = 3.0 * (attempt + 1)
+                backoff = 4.0 * (attempt + 1)
                 logger.warning(
                     "[%s] Gemini temporairement indisponible (HTTP %s) — nouvelle tentative dans %.0fs (%d/%d)",
-                    source.source,
+                    batch_label,
                     exc.code,
                     backoff,
                     attempt + 1,
@@ -206,32 +282,42 @@ def extract_concerts_with_gemini(
                 continue
             raise
 
+    results: dict[str, list[Concert]] = {item.source.source: [] for item in batch}
     if response is None:
-        return []
+        return results
 
-    parsed: Optional[ExtractedConcertList] = None
+    parsed: Optional[BatchExtractedConcertList] = None
     if getattr(response, "parsed", None) is not None:
         parsed = response.parsed
     elif response.text:
-        parsed = ExtractedConcertList.model_validate_json(response.text)
+        parsed = BatchExtractedConcertList.model_validate_json(response.text)
 
     if not parsed or not parsed.concerts:
-        return []
+        return results
 
-    concerts: list[Concert] = []
-    for item in parsed.concerts:
-        artist = clean_text(item.artist)
-        iso_date = normalize_date(item.date)
+    items_by_source = {item.source.source: item for item in batch}
+    default_item = batch[0] if len(batch) == 1 else None
+
+    for extracted in parsed.concerts:
+        src_key = clean_text(extracted.source)
+        matched_item = items_by_source.get(src_key) or default_item
+        if matched_item is None:
+            logger.debug("Concert ignoré : source inconnue '%s' retournée par Gemini.", src_key)
+            continue
+
+        source = matched_item.source
+        artist = clean_text(extracted.artist)
+        iso_date = normalize_date(extracted.date)
         if not artist or not iso_date:
             continue
 
-        venue = clean_text(item.venue) or source.venue
-        city = clean_text(item.city) or source.city
-        price = normalize_price(item.price)
-        url = normalize_url(item.url, base_url)
+        venue = clean_text(extracted.venue) or source.venue
+        city = clean_text(extracted.city) or source.city
+        price = normalize_price(extracted.price)
+        url = normalize_url(extracted.url, matched_item.base_url)
         concert_id = generate_concert_id(artist, iso_date, venue)
 
-        concerts.append(
+        results[source.source].append(
             Concert(
                 id=concert_id,
                 artist=artist,
@@ -244,4 +330,22 @@ def extract_concerts_with_gemini(
             )
         )
 
-    return concerts
+    return results
+
+
+def extract_concerts_with_gemini(
+    html: str,
+    source: SourceConfig,
+    base_url: str,
+    *,
+    api_key: Optional[str],
+    model: str = DEFAULT_GEMINI_MODEL,
+) -> list[Concert]:
+    """Compatibilité mono-source : nettoie une page et l'extrait via Gemini."""
+    cleaned_text = extract_clean_content(html, base_url)
+    if len(cleaned_text) < 50:
+        logger.warning("[%s] Contenu texte trop court après nettoyage (%d chars).", source.source, len(cleaned_text))
+        return []
+    item = PendingLlmItem(source=source, base_url=base_url, cleaned_text=cleaned_text)
+    batch_result = extract_concerts_batch_with_gemini([item], api_key=api_key, model=model)
+    return batch_result.get(source.source, [])
