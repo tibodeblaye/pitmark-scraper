@@ -288,6 +288,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/bdfa1f3db30bce2460801a75f44cb5b3/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "67201212a631cff7",
+    "artist": "Nohz + Turquoise + Absolu + Electric Doom Synthesis",
+    "date": "2026-12-01T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "12 €",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
     "id": "adc1146c9891e7ee",
     "artist": "Nuit Incolore",
     "date": "2026-12-01T20:00:00",
@@ -526,6 +538,18 @@
     "source": "la-bellevilloise",
     "genre": null,
     "image_url": "https://www.labellevilloise.com/uploads/2026/10/c4e06-20.jpeg"
+  },
+  {
+    "id": "9ac2e0c7582d6cee",
+    "artist": "It It Anita + Arnaud Fournier",
+    "date": "2026-12-02T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "12/14 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/a873a70e637b&sa=D&source=editors&ust=1796168801677428&usg=AOvVaw3vIvlcRtdRElS7pGF3EBla",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/619e18c8b31fb5ca4d53a2157c508669/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "57c755f82966972b",
@@ -1056,6 +1080,18 @@
     "image_url": null
   },
   {
+    "id": "d7de832ccd59c374",
+    "artist": "Xeno & Oaklander + Suzanne Landier",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "2O€",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/wwkw2x-xeno-oaklander-suzanne-landier-3rd-dec-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1796168801678871&usg=AOvVaw0Ks5DCz4ozdvcP41g9h4w3",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/9ce5e29baef0c25aae36306d3181bb0c/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "45d77373c3151700",
     "artist": "Cœur de Pirate + Suzanne Belaubre",
     "date": "2026-12-03T20:30:00",
@@ -1137,6 +1173,18 @@
     "url": "https://www.pointephemere.org/event/radio-sofa-et-parodia-sassocient-pour-un-format-cl",
     "source": "point-ephemere",
     "genre": "Reggae / Dub",
+    "image_url": null
+  },
+  {
+    "id": "efea514b7017a916",
+    "artist": "Technosterone",
+    "date": "2026-12-04T00:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://nouveaucasino.fr/",
+    "source": "nouveau-casino",
+    "genre": "Électro",
     "image_url": null
   },
   {
@@ -1476,6 +1524,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/39dab7a50542c2698d998b351a95dacc/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "ce1f1fd5fd24c11f",
+    "artist": "Parachute & Canapé Bleu",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "5/8/10 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/parachute-canape-bleu?utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAad0GzeRtWS1TEHo7GbHxjsoVor__fNx7vZ6pkWJCFW9MTQ0MWToIVdN3hCF0w_aem_bQ7tHMAAexNTLJ0A6MPvZw&sa=D&source=editors&ust=1796168801679787&usg=AOvVaw1aG2EFoVc-aG3K1eRll8aY",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "33e67dc74c7ee3a8",
     "artist": "Phoebe Bridgers",
     "date": "2026-12-04T20:00:00",
@@ -1534,6 +1594,18 @@
     "source": "sortie-13",
     "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/89881d_759d26e947264771bafbdf477f3546bd~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/Billetterie.jpg"
+  },
+  {
+    "id": "0614ea43521f07f8",
+    "artist": "The Tubs + Kael & Les Remous + Wum",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/H0985f31abb1&sa=D&source=editors&ust=1796168801679471&usg=AOvVaw3kBph-9DjXSot-KzWtuvbh",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/7e0f9b5233ce89072942226cdbf4a33b/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "dc5835268fcf0856",
@@ -1702,6 +1774,18 @@
     "source": "mains-doeuvres",
     "genre": "Électro",
     "image_url": null
+  },
+  {
+    "id": "28427b0586baae08",
+    "artist": "12 Mémoires",
+    "date": "2026-12-05T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/concert-du-president-12-memoires",
+    "source": "nouveau-casino",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/b21b3321bcf6c9c1f49a25c261fe941c/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "2a9aef3b6936b547",
@@ -2016,6 +2100,18 @@
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/telecharger.png"
   },
   {
+    "id": "225b52431378c1df",
+    "artist": "Klaps, Mza, Digem0m0",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/05-12-26-after-oclock-klaps-mza-digem0m0/",
+    "source": "glazart",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "ea5cb7aff1ef8d85",
     "artist": "La Culottée",
     "date": "2026-12-05T20:00:00",
@@ -2074,6 +2170,30 @@
     "source": "la-bellevilloise",
     "genre": "Jazz / Soul",
     "image_url": "https://www.labellevilloise.com/uploads/2026/10/1.jpg"
+  },
+  {
+    "id": "8e0216a96a0ef3a5",
+    "artist": "Maco Maria + Emeraude + Austher & Sphinx",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "8,99/11 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/club-eterno-maco-maria-emeraude-austher-sphinx&sa=D&source=editors&ust=1796168801681148&usg=AOvVaw3WhwKlBXcDUtbgZ3bA_eDd",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
+    "id": "f4fabb64e43bda16",
+    "artist": "Mantra Machine + High Mountain + Môt",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "13/15 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/below-the-sun/evenements/mantra-machine-hight-mountain-et-mot-au-chinois-montreuil?fbclid%3DIwY2xjawVWoD9leHRuA2FlbQIxMABwZG9mAWJyaWQRMU5YTnN0cndNSFhIOUR2U0RzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfkvSFKgGHaVHW0nFxPnkIrpQPMiphDNBYZhgym0cPjBTpyzyu71pVv8OF500_aem_uaY-JZfOGnQ4_qZQGF3-_g&sa=D&source=editors&ust=1796168801680407&usg=AOvVaw1xy3YoWIyRad-skSKQ0H7l",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/c1dd51bb339a4658c73ef61e12e3c175/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "b3ce38a256899c92",
@@ -2412,6 +2532,18 @@
     "image_url": "http://www.legrandrex.com/images/evenements/05e1681ca826bc7c3b8302ecf1a6db47.jpg"
   },
   {
+    "id": "04457ae6216f0555",
+    "artist": "Kontravoid + Spike Hellis",
+    "date": "2026-12-06T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "23 €",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/l8m8el-kontravoid-spike-hellis-6th-dec-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1796168801681500&usg=AOvVaw04WFZzchWV1KbI16LrWd5b",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/3d0cddae821c70fcdf5f72f41f89414c/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "0ffdaf5f60f39f01",
     "artist": "Shaârghot",
     "date": "2026-12-06T20:00:00",
@@ -2458,6 +2590,18 @@
     "source": "elysee-montmartre",
     "genre": "Metal",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/thrown-elysee-montmartre.jpg"
+  },
+  {
+    "id": "c2811c5352e5277f",
+    "artist": "Toscan Haas, Azo",
+    "date": "2026-12-06T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/06-12-26-after-oclock-toscan-haas-azo/",
+    "source": "glazart",
+    "genre": "Électro",
+    "image_url": null
   },
   {
     "id": "d8261a9e00aa6f85",
@@ -2784,6 +2928,18 @@
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2026/08/CROUS-EN-SC7NE-MAC-3.png"
   },
   {
+    "id": "3b0284ef0bc3056d",
+    "artist": "Superthaï",
+    "date": "2026-12-09T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://nouveaucasino.fr/",
+    "source": "nouveau-casino",
+    "genre": null,
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/547319b3323a002ad6df2608cb06a4b7/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "80ba0e630d4d8c60",
     "artist": "Lémofil",
     "date": "2026-12-09T19:30:00",
@@ -2916,6 +3072,18 @@
     "image_url": "https://files.offi.fr/programmation/3254644/images/1000/e8a7f8d36f2d03e1b8a06c0725adb396.jpg"
   },
   {
+    "id": "9703e17e68c03d3f",
+    "artist": "Point Mort + In Der Welt + Personal War",
+    "date": "2026-12-09T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "13/15 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/almost-famous/evenements/concert-point-mort-in-der-welt-personal-war-le-chinois-montreuil&sa=D&source=editors&ust=1796168801681841&usg=AOvVaw1FbY67-fqD7n0hbvLBCKIv",
+    "source": "le-chinois",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/e62988da28b0d18b9ab05667e5a7ed30/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "89325b8906026aef",
     "artist": "Polyphia",
     "date": "2026-12-09T20:00:00",
@@ -3022,6 +3190,18 @@
     "source": "rocher-de-palmer",
     "genre": "Pop",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2026-11/site_2.jpg?h=6f8e2d4a&itok=Kqq-SGyw"
+  },
+  {
+    "id": "33aed52d106d3498",
+    "artist": "Creamy G",
+    "date": "2026-12-10T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/creamy-g-nouveau-casino-paris",
+    "source": "nouveau-casino",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/3b554e4aede4d0e15bc557cc16d27286/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "78c922f1baf66f0c",
@@ -3264,6 +3444,18 @@
     "image_url": "https://static.weezevent.com/ticket/images/O2674075/a0ec8e99-2ac2-4d20-957f-f7bc82a2f065.jpeg"
   },
   {
+    "id": "58a51c134edc93d8",
+    "artist": "The Big Idea + Princesse Gilbert & Mateo Vermot + Sacha Gordon",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "5/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/oe4cef0bb17f&sa=D&source=editors&ust=1796168801682147&usg=AOvVaw1wnhcX4t01ZoPoEBgfTfcK",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/9c951424db1c5a95593a08734a70fb0c/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "48c105bd9db0ac15",
     "artist": "David Walters",
     "date": "2026-12-10T20:30:00",
@@ -3346,6 +3538,18 @@
     "source": "le-triton",
     "genre": "Jazz / Soul",
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M1KTVWQQBEZH4JBFM305RQGS.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261201%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261201T170306Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=d8d724b3408d681f1c4cefc41560ae93f58dc8f0df3e60c676b82d1e9bde5c63"
+  },
+  {
+    "id": "d4819d94aebea102",
+    "artist": "Blood Xmas",
+    "date": "2026-12-11T00:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/blood-christmas-thomk-izis-armel-bizzman-yjl",
+    "source": "nouveau-casino",
+    "genre": "Rap / Hip-Hop",
+    "image_url": null
   },
   {
     "id": "94118dc7db1f53cb",
@@ -3432,6 +3636,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a26de827127d657239221.png"
   },
   {
+    "id": "dd7a5dd2eca6decc",
+    "artist": "Desinteresse + Crush of Souls",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "16 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/desinteresse-crush-of-souls&sa=D&source=editors&ust=1796168801682347&usg=AOvVaw0lcZCefR3Bd69tRyg7By_N",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/69b8586653ba5ca0cfbcdd0873dd2064/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "06a016dec88cbd52",
     "artist": "Hollywood Porn Stars",
     "date": "2026-12-11T20:00:00",
@@ -3514,6 +3730,18 @@
     "source": "popup-paris",
     "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-07-08/80f43d6e-7894-4f37-a9f2-36b643d373ee.jpg?rect=0%2C450%2C2250%2C1350&w=1300&h=630&auto=compress"
+  },
+  {
+    "id": "6fc3ae3929dfbe48",
+    "artist": "Montreuil Is Tropical #3",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "8/10/12 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/montreuil-tropical-3&sa=D&source=editors&ust=1796168801682633&usg=AOvVaw0q7eV0Co1xrrzY-FBDvCsk",
+    "source": "le-chinois",
+    "genre": "Folk / Monde",
+    "image_url": null
   },
   {
     "id": "56c11a56b845994e",
@@ -3744,6 +3972,18 @@
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/08/1-mini-club-vertical.webp"
   },
   {
+    "id": "bc6b4ea5de3d37f2",
+    "artist": "Don't Tell Mum!",
+    "date": "2026-12-12T00:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/en/events/don-t-tell-mum-december-26",
+    "source": "nouveau-casino",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/3a9be3c50d18832a0db8678ac39a17d2/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "135395aafcf8e121",
     "artist": "Insula Combo",
     "date": "2026-12-12T16:30:00",
@@ -3838,6 +4078,18 @@
     "source": "mac-3",
     "genre": "Pop",
     "image_url": "https://www.crous-bordeaux.fr/wp-content/uploads/sites/5/2025/07/banniere-le-Bus-des-curiosites.png"
+  },
+  {
+    "id": "b3891147e51a186a",
+    "artist": "Alex Henry Foster",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.ticketmaster.fr/fr/manifestation/alex-henry-foster-billet/idmanif/659745/idseance/4340303",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/2ad5e9f43a171df525ec382922e00a58/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "a2888bc2625a2d78",
@@ -4032,6 +4284,18 @@
     "image_url": "http://www.legrandrex.com/images/evenements/be83b4bb453033ac3cb51b6ba680564d.jpg"
   },
   {
+    "id": "7ba2088c7b2790fb",
+    "artist": "Ksenia Kamikaza, Raziel Tymrak, Dclviii",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/12-12-26-after-oclock-ksenia-kamikaza-raziel-tymrak-dclviii/",
+    "source": "glazart",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "9ffbd6ea22ea59f5",
     "artist": "La Mona | Shy One, DJ Steaw, Nick V … & Dance Class",
     "date": "2026-12-12T20:00:00",
@@ -4068,6 +4332,18 @@
     "image_url": "https://dice-media.imgix.net/attachments/2026-07-08/80f43d6e-7894-4f37-a9f2-36b643d373ee.jpg?rect=0%2C450%2C2250%2C1350&w=1300&h=630&auto=compress"
   },
   {
+    "id": "4624215d4d77a11e",
+    "artist": "Nesh Mayday + Kou2tatane + Manolo",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "9,50/13 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/satellite-by-ufo-nesh-mayday-kou-2-tatane-manolo?organizer%3D209762&sa=D&source=editors&ust=1796168801683150&usg=AOvVaw0L1vEMOLp_BTIQBi8Ie9SX",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "4a2d73c5ef4df8a2",
     "artist": "Noizey Kids Invites T.no X +33Virgile X Onoema X Kimo X K-Jackpot",
     "date": "2026-12-12T20:00:00",
@@ -4090,6 +4366,18 @@
     "source": "la-machine",
     "genre": "Électro",
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/09/nyokobop-festival-2026-header-12dec-1b-1.jpg"
+  },
+  {
+    "id": "4dad8e77bc2ccd91",
+    "artist": "Oonagh Haines + Undae Tropic + Johana Beaussart",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "8/10/12 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/les-derniers-hommes/evenements/raeve-presente-oonagh-haines-et-undae-tropic&sa=D&source=editors&ust=1796168801682906&usg=AOvVaw2-FONDTtRHPHr_tDl2OBOO",
+    "source": "le-chinois",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/4834a3782232b969934185a684e8c710/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "fdb07f803900e682",
@@ -4320,6 +4608,18 @@
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/10/morbidfest-paris-header.png"
   },
   {
+    "id": "e87dc762b748ee35",
+    "artist": "Panzerfaust + Nexion",
+    "date": "2026-12-13T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "19,50 €",
+    "url": "https://www.google.com/url?q=https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6a6352f14f86e34851005cd1?fbclid%3DIwY2xjawTQQTRleHRuA2FlbQIxMABicmlkETFnTklRRUZYZnZtR0dMZllDc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHmgRTMCs0dsRCsHM0w27nzYsAHGi6C80GSZIBjN1JETUjujd6tRRlZOy8P2__aem_JNmXzgPIkp1xrriSix4qSA&sa=D&source=editors&ust=1796168801683435&usg=AOvVaw3_NAV3q_XUivOfT3CWR3jg",
+    "source": "le-chinois",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/ce86048425c512f295db9a6e04a8d79a/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "6437e865ce2b96ed",
     "artist": "Rob Armus",
     "date": "2026-12-13T20:00:00",
@@ -4402,6 +4702,18 @@
     "source": "backstage-btm",
     "genre": "Metal",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/933584c1e8781ee7f5cdc201956a1614/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "f4b7b0b3435edd20",
+    "artist": "Downtown Boys + Prise Rapide + Antimoine",
+    "date": "2026-12-14T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/u2f473397f97&sa=D&source=editors&ust=1796168801684012&usg=AOvVaw1NDiM4z5K65QXLKo2U32V3",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/a315dd8dfd502d7f6cdbb10f375a4dfc/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "2a95979ec461a141",
@@ -4594,6 +4906,18 @@
     "source": "la-cigale",
     "genre": "Folk / Monde",
     "image_url": "https://lacigale.fr/wp-content/uploads/2023/07/ladaniva_photo-carree.png"
+  },
+  {
+    "id": "c89a68e99dd845b1",
+    "artist": "Molly’s Cake + Rigged + La Pire Anna",
+    "date": "2026-12-15T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "Prix libre",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/pantomime/evenements/pantomime-2-15-12-chinois?utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaci4b4fZXQ1A6phsnkzqvijF1tGmOZwF9a_qMfRwGGJ4tS2IlGYGC-x5hJwVg_aem_GaKf_0kxyZ-UYgXPVuNBJg&sa=D&source=editors&ust=1796168801684752&usg=AOvVaw1zuxrpZoXB5tR7HgQ1MN5j",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/0275ae501b0e78ee838123417856ed20/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "728745b51778c386",
@@ -4860,6 +5184,18 @@
     "image_url": "https://files.offi.fr/programmation/3225756/images/1000/913447b13274d8caa2240130696ff489.jpg"
   },
   {
+    "id": "548a86c275ad5032",
+    "artist": "TankrusT + Corrosive Elements + Tempt Fate + Orob",
+    "date": "2026-12-16T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "12/15 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/almost-famous/evenements/tankrust-corrosive-elements-tempt-fate-orob-le-chinois-montreuil&sa=D&source=editors&ust=1796168801685043&usg=AOvVaw2_2OSZqm4xCAYtg5r_n9_T",
+    "source": "le-chinois",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/1dc8137ad2cb9a132e768c86c359157e/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "41142a854890a22d",
     "artist": "Véronique Sanson",
     "date": "2026-12-16T20:00:00",
@@ -4978,6 +5314,18 @@
     "source": "badaboum",
     "genre": "Électro",
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/10/EVENT-1712-BADABOUM2026-1024x537.png"
+  },
+  {
+    "id": "0badd53a84c13dcf",
+    "artist": "Les Nanarchistes + Miss Me Yet + Letsylame",
+    "date": "2026-12-17T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "7/8 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/ca7da6c0016f&sa=D&source=editors&ust=1796168801685314&usg=AOvVaw2IsUHh_IRNW6EgCPtiFuef",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "db28012595142e33",
@@ -5112,6 +5460,18 @@
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/import_billetterie/2035-field_illustration_id-1780050456.jpg?h=a1cfd576&itok=18AeGYOZ"
   },
   {
+    "id": "48065c5fb65fc144",
+    "artist": "Mush",
+    "date": "2026-12-18T00:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/mush-invite-vass-nouveau-casino",
+    "source": "nouveau-casino",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/e23066163f21176a822b54001ee648a2/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "80b2eacbe58ee55c",
     "artist": "Programme Phare",
     "date": "2026-12-18T19:00:00",
@@ -5160,6 +5520,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a23d9a4a54f54385075d43ca44b5fc4e/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "abf6a535795da648",
+    "artist": "2Geeked + 888Rks + Binkslacheuf + Termina + 3Faces",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "7/10 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/5-a-club&sa=D&source=editors&ust=1796168801685879&usg=AOvVaw1wPbZh1VnxgH0qTmOwulfi",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/446fa50ecee312e85849738bc6527a75/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "693ffb04ea73b97f",
     "artist": "Académie Jaroussky",
     "date": "2026-12-18T20:00:00",
@@ -5184,6 +5556,18 @@
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-26/61b2b610-078b-471f-a13e-9601deb814a6.jpg?rect=0%2C702%2C2160%2C1296&w=1300&h=630&auto=compress"
   },
   {
+    "id": "aeb620b40636b597",
+    "artist": "City of the Sun",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/city-of-the-sun",
+    "source": "nouveau-casino",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/445e8571fdbe15b0aacd334215c84ad1/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "4a38df57e8ac2585",
     "artist": "Dakeez",
     "date": "2026-12-18T20:00:00",
@@ -5194,6 +5578,18 @@
     "source": "olympia",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3254645/images/1000/f31b22adc1052a1524936ed55982566f.jpg"
+  },
+  {
+    "id": "703525b384eb8951",
+    "artist": "Ellah A. Thaun + Charlotte Leclerc + Terrine",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Df6cf78fbc26&sa=D&source=editors&ust=1796168801685601&usg=AOvVaw14CdT3RnxZNjG_kvmF16el",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/84efd9a33f3aa569774a1449b1c5b063/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "fd777ea815b46d2a",
@@ -5472,6 +5868,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a1620ffbee920b31c2500e7f125004f8/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "d3baf6aa0c513df8",
+    "artist": "Less Drama More Techno",
+    "date": "2026-12-19T00:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/en/events/ldmt1912",
+    "source": "nouveau-casino",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "45b3eb3b0f176d9a",
     "artist": "Intégrale des Quatuors de Beethoven (3)",
     "date": "2026-12-19T16:00:00",
@@ -5518,6 +5926,18 @@
     "source": "la-maroquinerie",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/492376b54a6c2e3eaa027559ce42ea22/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "0f554c1260993c7f",
+    "artist": "2Geeked + 888Rks + Binkslacheuf + Termina + 3Faces",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "7/10 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/5-a-club?utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaerci01wFHW-P4UE1mLjzrjdVkwCNdfaAqix6NQyxYuf6JBv1cJ1OR3PzpJMg_aem_N-sjmI0nyzfp-8vA67Nf3w&sa=D&source=editors&ust=1796168801686583&usg=AOvVaw1C0cdBZZw9CZ1RFoQdmH1c",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/446fa50ecee312e85849738bc6527a75/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "f18ae9f88252dc32",
@@ -5674,6 +6094,18 @@
     "source": "accor-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3225756/images/1000/913447b13274d8caa2240130696ff489.jpg"
+  },
+  {
+    "id": "3812e39931e990e2",
+    "artist": "Ronker + Rest Up + Spare Skin",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "Prix libre",
+    "url": "https://www.google.com/url?q=https://www.instagram.com/p/Df7kr_PkVVb/?hl%3Dfr%26img_index%3D1&sa=D&source=editors&ust=1796168801686275&usg=AOvVaw1OmkqPUkJ7C_IXYBuArCDK",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/f8ac36741f0271e7abac6957912adfed/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "1d642c151d5b5924",
@@ -6444,6 +6876,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c9b8446abc85538c344e2dd665bb1a50/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "ad3ab3921aabf16b",
+    "artist": "A Void + Lisatyd + The Streamliner",
+    "date": "2027-01-07T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/8 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/steroid-asteroid/evenements/concert-le-chinois-a-void-lisatyd-st-negus?fbclid%3DIwY2xjawVpIVpleHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfzjUlse0qarnxXxo3HSZGp0G-VNORMRjp7yl2q1HmXQIOzZ0n6Z6p-63bFoE_aem_H3RtLhtvWu4hiKM--sWR9g&sa=D&source=editors&ust=1796168801687082&usg=AOvVaw2UDB59NaCLonBmv4mdjV8B",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/74b9e2624194a33b57d9ea62ada10db4/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "8ec8594d282f6acc",
     "artist": "Autōmata + Baleine + Lethal Sister",
     "date": "2027-01-07T20:00:00",
@@ -6478,6 +6922,18 @@
     "source": "bien-public",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/3de35abe-85a8-4430-b169-5fe12434b44e.jpeg"
+  },
+  {
+    "id": "ec67d8bc2668dd4a",
+    "artist": "Sweat #5",
+    "date": "2027-01-08T00:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/sweat-5",
+    "source": "nouveau-casino",
+    "genre": "Électro",
+    "image_url": null
   },
   {
     "id": "5576c2fbd156aa99",
@@ -6564,6 +7020,18 @@
     "image_url": null
   },
   {
+    "id": "06821f098dfbdd74",
+    "artist": "Twat Union",
+    "date": "2027-01-08T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "5/8/10 €",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/nvryk9-twat-union-uk-guests-8th-jan-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1796168801687257&usg=AOvVaw2vVOHzuMZvvWU7FLnE_HPZ",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/297ec2997ab54a15cf5b97e8f44c91da/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "f37ac7eb41fe145d",
     "artist": "Brandee Younger Trio",
     "date": "2027-01-08T20:30:00",
@@ -6586,6 +7054,18 @@
     "source": "point-ephemere",
     "genre": "Électro",
     "image_url": null
+  },
+  {
+    "id": "2dcb2831abdac143",
+    "artist": "Emo Night Brooklyn",
+    "date": "2027-01-09T18:30:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.eventbrite.com/e/emo-night-brooklyn-at-nouveau-casino-tickets-2000316304915?aff=bw-venue",
+    "source": "nouveau-casino",
+    "genre": "Pop",
+    "image_url": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198689756%252F2531849742951%252F1%252Foriginal.20261125-162014%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3D8419d60a1535adbf4a589c86887c8439&w=940&q=75"
   },
   {
     "id": "8daedd86abf1dda7",
@@ -6670,6 +7150,18 @@
     "source": "backstage-btm",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3ba06566a6e0515ddef7a9390d118410/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "8c7f2b802b2e4d10",
+    "artist": "Homecoming + We Left in June + Long Lost",
+    "date": "2027-01-09T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "Prix libre",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/091d40f786e8d7bdde12990e3163d154/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "3ea2f5bccfca6922",
@@ -6982,6 +7474,18 @@
     "source": "le-trabendo",
     "genre": "Pop",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-27.jpg"
+  },
+  {
+    "id": "40389c4123663a87",
+    "artist": "La Commune + Dawnchaser + Mangrove",
+    "date": "2027-01-14T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/12 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/2-minutes-sans-soleil/evenements/la-commune-dawnchaser-mangrove-le-chinois-montreuil&sa=D&source=editors&ust=1796168801687643&usg=AOvVaw3k-TME8L8jKkHdRZVk9XD9",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/df64ca147c6346ccff3d0260cd9ce5a7/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "a58568435138b4ce",
@@ -7356,6 +7860,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c4391b28ae91b76d5c3180b9697a6215/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "caae4c53d393c0ad",
+    "artist": "Red Cobra + Sweet Potat'r Serenaders + Canyon Blvd",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/12 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/musique-de-vieux-pour-les-jeunes/evenements/red-cobra-release-party?fbclid%3DIwY2xjawVo9D1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf1QEOUr4nOQusKt0QV5GUaT3nvRU45ieDmcvIKHiBjWL8FeC7idHgQRK4YjU_aem_GkcgHUNT-cEMYW-dKbea7A&sa=D&source=editors&ust=1796168801687911&usg=AOvVaw0ddryftov5VJSV13wtE42t",
+    "source": "le-chinois",
+    "genre": "Folk / Monde",
+    "image_url": null
+  },
+  {
     "id": "dba66867a0030135",
     "artist": "Éclats John Adams (2)",
     "date": "2027-01-16T20:00:00",
@@ -7582,6 +8098,18 @@
     "source": "la-maroquinerie",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/78718e286c73b0631627584c3c464964/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "1bebb0f9878d122c",
+    "artist": "Amour Courtois + Julien Gasc + Ponette Sarde",
+    "date": "2027-01-20T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "tba",
+    "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
+    "source": "le-chinois",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/2661a0f6cf7435d043204a5483d99035/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "0c3fc9c39d49084b",
@@ -7944,6 +8472,18 @@
     "image_url": null
   },
   {
+    "id": "8d071dc94d02611a",
+    "artist": "Jad Wio + Guerre Froide",
+    "date": "2027-01-23T19:30:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/jad-wio-guerre-froide",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/51f77d766f2cf630b2a130b42664b827/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "7202e33d3bc7a1f9",
     "artist": "The Milk Carton Kids",
     "date": "2027-01-23T19:30:00",
@@ -7966,6 +8506,18 @@
     "source": "bataclan",
     "genre": "Folk / Monde",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_1_200e74eaca.jpg"
+  },
+  {
+    "id": "eba59e09966a1374",
+    "artist": "Cancervo + Oda + Witchbox",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "12/14 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/below-the-sun/evenements/cancervo-oda-et-witchbox-au-chinois-montreuil-le-samedi-23-janvier-2027?fbclid%3DIwY2xjawVLYRpleHRuA2FlbQIxMABwZG9mAWJyaWQRMTJxY2VJcDhuZEJBOWZNdW1zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEecEplNfv8-0Cs-KPhivSCvfW-09tO_uwQkOyJ-cbKG_PGHWh9HFLzNpJx3i0_aem_yBGsb2bRDJ9S1T_kva9tQQ&sa=D&source=editors&ust=1796168801688328&usg=AOvVaw3jTHJCrCnBxHJMT5-zj1Oz",
+    "source": "le-chinois",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/ae14ac76c41baaafb2641f2623fa6918/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "644e48f3e491f18f",
@@ -8184,6 +8736,18 @@
     "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/11/Sha-la-lees_paris-copie-2.jpg.jpeg"
   },
   {
+    "id": "e76218b143b3902b",
+    "artist": "Nouveau Mardi #1",
+    "date": "2027-01-26T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/nouveau-mardi-1-chest-basic-partner-knife-crime",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
     "id": "10a0c9f67cb04f02",
     "artist": "Bach : Messe en Si",
     "date": "2027-01-26T20:00:00",
@@ -8376,6 +8940,18 @@
     "image_url": "https://files.offi.fr/programmation/3254646/images/1000/1235a7d9100e2a762089c15e15d7f594.jpg"
   },
   {
+    "id": "ac0ec45c6a131e0f",
+    "artist": "Quentin Sauvé + Lola Sauvageot + Vanessee Vulcane",
+    "date": "2027-01-27T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/x31ab30ccde5&sa=D&source=editors&ust=1796168801688588&usg=AOvVaw1EXPkfZd9W4MmDs4XZAmKs",
+    "source": "le-chinois",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/c4d60dac552ae60c925c4d9b9c70a5d2/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "e410779b9d33e6e2",
     "artist": "Slow Pulp",
     "date": "2027-01-27T20:00:00",
@@ -8410,6 +8986,18 @@
     "source": "la-maroquinerie",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/eb238c92b48ec47679b41a17d0de7174/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "c483857e7445382c",
+    "artist": "Bibi Club",
+    "date": "2027-01-28T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/z3be3d0c3f82&sa=D&source=editors&ust=1796168801688760&usg=AOvVaw0QlYG9B2imvTbRfQTDdg9I",
+    "source": "le-chinois",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/ab4bd9dd451898c3998a83d9fff81e7b/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "b36d023c9a1cfdd4",
@@ -8676,6 +9264,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8763.jpg"
   },
   {
+    "id": "e55cd3d2c35d0fef",
+    "artist": "Sunburn&co",
+    "date": "2027-01-30T18:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/sunburn-co-1st-edition",
+    "source": "nouveau-casino",
+    "genre": null,
+    "image_url": null
+  },
+  {
     "id": "0098fe09462789ad",
     "artist": "Al'Tarba + Yoshi Meets S.o.a.p + Lewca",
     "date": "2027-01-30T19:30:00",
@@ -8710,6 +9310,18 @@
     "source": "le-trabendo",
     "genre": "Pop",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/tidal-wave-sam-kristofski-press-photo-768x431.png"
+  },
+  {
+    "id": "3645fa29ba7d25e6",
+    "artist": "Dummy + Magasin + Freshberry",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/11/13 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Yd857838aa2c&sa=D&source=editors&ust=1796168801688940&usg=AOvVaw3RJZhtGXpIJJGKRp7av1vb",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/5f10264522129e39a5c1e843d0a72d82/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "a8a996fa32b852cc",
@@ -8770,6 +9382,18 @@
     "source": "la-cigale",
     "genre": "Metal",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/04/resolve-2026-aurelien-mariat-scaled.jpg"
+  },
+  {
+    "id": "c15b80e83cdfc0d7",
+    "artist": "Sotherion",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/30-01-27-concert-sotherion/",
+    "source": "glazart",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/46fdc12ad2442d968fe1a56a0f247d8f/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "8f0485358c6a4230",
@@ -8868,6 +9492,18 @@
     "image_url": "https://files.offi.fr/programmation/3254647/images/1000/c1e0d11d9387bc07d71472c1449f9fba.jpg"
   },
   {
+    "id": "f61fd65fba3fa7a0",
+    "artist": "Mynolia",
+    "date": "2027-02-01T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Wa158faedeef&sa=D&source=editors&ust=1796168801689206&usg=AOvVaw1pSzasseQZGBq8suuoif9v",
+    "source": "le-chinois",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/b2aed4562c3d4673326936494566a486/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "0949e7d0ad61dd68",
     "artist": "Mü",
     "date": "2027-02-01T20:00:00",
@@ -8890,6 +9526,18 @@
     "source": "le-trabendo",
     "genre": "Folk / Monde",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo-8.jpg"
+  },
+  {
+    "id": "e78bce0a44fd602e",
+    "artist": "Nouveau Mardi #2",
+    "date": "2027-02-02T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/nouveau-mardi-2-bryansmagictears-stonks-sarakiniko",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "910f111299c84b97",
@@ -8926,6 +9574,18 @@
     "source": "la-cigale",
     "genre": "Pop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2023/07/format-site-eloise-sauvage-e1782830897583.png"
+  },
+  {
+    "id": "bcebd2dbd076658b",
+    "artist": "Boddy Horror",
+    "date": "2027-02-02T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "7/12/14 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/bd6f10718004&sa=D&source=editors&ust=1796168801689356&usg=AOvVaw0-hjkE2veaVTYN2mo5U83P",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "08d7e961d68d1711",
@@ -9348,6 +10008,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6da1596bc36fbe93f5c87c13c25d9cde/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "2d8beb1437d2fd80",
+    "artist": "Disorder Festival",
+    "date": "2027-02-06T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "48/81 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/disorder-festival-a-dark-celebration&sa=D&source=editors&ust=1796168801689494&usg=AOvVaw3UZoSuwC0wWlCNUDIbEwlN",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/A4-DISORDER-FESTIVAL-Full-Lineup-scaled.jpg"
+  },
+  {
     "id": "46fe41d402235d79",
     "artist": "Disorder Festival : A Dark Celebration Festival",
     "date": "2027-02-06T20:00:00",
@@ -9624,6 +10296,18 @@
     "image_url": "https://www.lentrepot-lehaillan.com/wp-content/uploads/2026/09/2027-02-09_lea-et-la-boite-a-colere_500x500.jpg"
   },
   {
+    "id": "519bef7633c79708",
+    "artist": "Nouveau Mardi #3",
+    "date": "2027-02-09T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/nouveau-mardi-3-thewytches-holymotors-disarme",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
     "id": "1c155f2a71d472bf",
     "artist": "Charlotte Wessels",
     "date": "2027-02-09T20:00:00",
@@ -9718,6 +10402,18 @@
     "source": "la-bellevilloise",
     "genre": "Reggae / Dub",
     "image_url": "https://www.labellevilloise.com/uploads/2026/09/post-ig-768x960.png"
+  },
+  {
+    "id": "daf32b7e641845db",
+    "artist": "Cardiel",
+    "date": "2027-02-10T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/v97bd7794de4&sa=D&source=editors&ust=1796168801689691&usg=AOvVaw0b285Or1bYTupwkim5KvCo",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/f3f77d451848edce055e3c05c9ee3fc7/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "2d2c1b27a095cb99",
@@ -9838,6 +10534,18 @@
     "source": "le-trabendo",
     "genre": "Rock",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo.png"
+  },
+  {
+    "id": "a2c055b68f3697ee",
+    "artist": "Mercy Girls",
+    "date": "2027-02-11T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "18 €",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/l8m52r-mercy-girl-11th-feb-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1796168801689867&usg=AOvVaw29a3gsBym0a6f8J-0FZarA",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "11632a7449bc9bd1",
@@ -10236,6 +10944,18 @@
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/09/banniere-scaled.jpg"
   },
   {
+    "id": "ef12cdeae629f556",
+    "artist": "Pain of Truth + Headbussa + Big Boy",
+    "date": "2027-02-14T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/14-02-27-concert-pain-of-truth/",
+    "source": "glazart",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/a954f612dbb0d8fb5b9a05ef63b0d3bc/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "ec8e36397e9421bf",
     "artist": "Sunday Tribute – Rock Love Breakup Songs",
     "date": "2027-02-14T20:00:00",
@@ -10260,18 +10980,6 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/the-molotovs-photo-promo-credit_-rankin.jpg"
   },
   {
-    "id": "7fb2c3862bfe4aac",
-    "artist": "Buzz Kull - Otto Diva",
-    "date": "2027-02-15T19:30:00",
-    "venue": "Le Chinois",
-    "city": "Montreuil",
-    "price": null,
-    "url": "https://www.offi.fr/concerts/le-chinois-6070/buzz-kull-otto-diva-3397578.html",
-    "source": "le-chinois",
-    "genre": "Pop",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/babfaaf884e221e14b10841480b6b781/500x500-000000-80-0-0.jpg"
-  },
-  {
     "id": "0dbee20ce510a9e9",
     "artist": "Electric Callboy",
     "date": "2027-02-15T19:30:00",
@@ -10294,6 +11002,18 @@
     "source": "gaite-lyrique",
     "genre": "Folk / Monde",
     "image_url": "https://osuny-1b4da.kxcdn.com/n2rmu63tty2gu7kuwtuamx3kt17o?width=1200&height=0&fit=inside&quality=80"
+  },
+  {
+    "id": "7fb2c3862bfe4aac",
+    "artist": "Buzz Kull + Otto Diva",
+    "date": "2027-02-15T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "14/20 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/punk-issues-5-buzz-kull-otto-diva&sa=D&source=editors&ust=1796168801690086&usg=AOvVaw2rKP60nfgfYg5timB1K-eQ",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/babfaaf884e221e14b10841480b6b781/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "c2d39344e107c997",
@@ -10330,6 +11050,18 @@
     "source": "la-cigale",
     "genre": "Rock",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-1024x1024.png"
+  },
+  {
+    "id": "3dddd389d9c4cd4f",
+    "artist": "Nouveau Mardi #4",
+    "date": "2027-02-16T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/nouveau-mardi-4-hallan-paintedvein-romance",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "cf61dab1f27d8244",
@@ -10776,6 +11508,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4b0442076d1ad1d8b4b3dfdc303bb2a9/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "eaeb1b341858545f",
+    "artist": "Aurat",
+    "date": "2027-02-20T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "17 €",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/bvlmok-aurat-20th-feb-le-chinois-paris-tickets&sa=D&source=editors&ust=1796168801690273&usg=AOvVaw12gG1MWsIpY9fDUgiqRNki",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/e00f7f49f8b2a98d3021345e82f90ce6/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "e6aac42f459d5161",
     "artist": "Avant-Scènes",
     "date": "2027-02-20T20:00:00",
@@ -10846,6 +11590,18 @@
     "source": "backstage-btm",
     "genre": "Metal",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/415a5b1d017abf32f2dc00651aae41ef/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "82b606fcad413782",
+    "artist": "Raskolnikov",
+    "date": "2027-02-20T20:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/raskolnikov-release-party-undying-turbulence",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/4aa70e7c7022cb6c53232600e132e3e9/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "52989dbc48481d32",
@@ -11436,6 +12192,18 @@
     "image_url": "https://files.offi.fr/lieu/7027/images/1000/1bff5b3a3e7875114ad3b4c1c49fb5f6.jpg"
   },
   {
+    "id": "559c60e803c6d347",
+    "artist": "Micha",
+    "date": "2027-02-27T19:30:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/micha",
+    "source": "nouveau-casino",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/8e5d979c1088c86972d11583dc8bba9b/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "b6a71bdf06477293",
     "artist": "Dynamite Shakers",
     "date": "2027-02-27T20:00:00",
@@ -11542,6 +12310,18 @@
     "source": "philharmonie-1",
     "genre": "Jazz / Soul",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/0609eafac9a07385b78c78ec7a49e575/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "f921c88080578630",
+    "artist": "Baphy + Midsummer Blaze + In Der Welt",
+    "date": "2027-02-28T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "15 €",
+    "url": "https://www.google.com/url?q=https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6af44b3a978b3167c838047d?fbclid%3DIwY2xjawViXtRleHRuA2FlbQIxMABwZG9mAWJyaWQRMVBCRWdyTjBYRkF4SHlVSktzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfrXiOTX7ygdTOxsgLrqpdGPmp4JTfulrsVFSF9cPeRz2of6mJNpRpl5COaXs_aem_kmBy2tXnOoJvKRHs_7MkQw&sa=D&source=editors&ust=1796168801690684&usg=AOvVaw1_3Pho9Q0sKW1t07SNNgGM",
+    "source": "le-chinois",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/5fc53c22eb80c658df1f44cd3cd3bcce/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "98232aad90cb2bca",
@@ -11662,6 +12442,18 @@
     "source": "le-trianon",
     "genre": null,
     "image_url": "https://www.letrianon.fr/wp-content/uploads/charles-dore-trianon.jpg"
+  },
+  {
+    "id": "14ac754e60f80d3a",
+    "artist": "Dead Butterflies + Sun Sign",
+    "date": "2027-03-02T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "15/18 €",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/headache-booking/evenements/dead-butterflies-sunsign-prix-libre&sa=D&source=editors&ust=1796168801691036&usg=AOvVaw1OAw03s-KO5b-aYSSiSxi_",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/f9fd76f2bd5184ad2b291fe52686853e/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "e868689d6de2532d",
@@ -12324,6 +13116,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ac37f257e073923575252.jpg"
   },
   {
+    "id": "a5327b54ab9d4c6b",
+    "artist": "Jonathan Personne",
+    "date": "2027-03-08T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/8/10 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/kfb019d9b5af&sa=D&source=editors&ust=1796168801691207&usg=AOvVaw3jNs2JNwz_T26Z1XjY8963",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/fa527daac1aebdfa1e58a356e773d79c/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "738b54b0fd40ce45",
     "artist": "Kate Voegele",
     "date": "2027-03-08T20:00:00",
@@ -12456,6 +13260,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/04/650x650_cigale.png"
   },
   {
+    "id": "869fa9a450f207f6",
+    "artist": "Theocracy + Sunburst + Signum Regis",
+    "date": "2027-03-09T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "20 €",
+    "url": "https://www.google.com/url?q=https://billetterie.seetickets.fr/theocracy-sunburst-signum-regis-concert-le-chinois-montreuil-09-mars-2027-css5-billetterie3ctour-pg101-ri11967417.html&sa=D&source=editors&ust=1796168801691461&usg=AOvVaw0fQv-r7HyR9wXH1EdFfyHp",
+    "source": "le-chinois",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/b4c8f0fff0492d4e8ca1c6a86001cce9/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "20f74baef77b8ce3",
     "artist": "Siân Pottok",
     "date": "2027-03-09T20:30:00",
@@ -12466,6 +13282,18 @@
     "source": "new-morning",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8757.jpg"
+  },
+  {
+    "id": "3ade18fc319daa75",
+    "artist": "Chase Matthew",
+    "date": "2027-03-10T19:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.livenation.fr/event/chase-matthew-paris-tickets-edp1707353?utm_medium=referral&utm_source=livenationnorthamerica",
+    "source": "nouveau-casino",
+    "genre": "Folk / Monde",
+    "image_url": "https://dynamicmedia.livenationinternational.com/u/a/n/2e414e2e-50a3-432c-a1ca-96b51ff30b83.png"
   },
   {
     "id": "84ce3ca704ffca43",
@@ -12802,6 +13630,18 @@
     "source": "olympia",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3360151/images/1000/5d3772aba3279c6cc886be0152c0636b.jpg"
+  },
+  {
+    "id": "7416d62b58d518a8",
+    "artist": "Peelingflesh",
+    "date": "2027-03-12T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/12-03-27-concert-peelingflesh/",
+    "source": "glazart",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/aa1b573062f715d3f1ce502498712582/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "ece29ad58a763a3b",
@@ -14040,6 +14880,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_N_Inho_f51ad009ef.jpg"
   },
   {
+    "id": "1fdbf607daefc3c1",
+    "artist": "Party Cannon X Internal Bleeding",
+    "date": "2027-03-24T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/24-03-27-concert-party-cannon-x-internal-bleeding/",
+    "source": "glazart",
+    "genre": "Metal",
+    "image_url": null
+  },
+  {
     "id": "ef9a2694b62c228c",
     "artist": "Petar Pejčić",
     "date": "2027-03-24T20:00:00",
@@ -14374,6 +15226,18 @@
     "source": "zenith-paris",
     "genre": "Électro",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69e22f480608d078360656.png"
+  },
+  {
+    "id": "10ed6afc63f41c8f",
+    "artist": "L'Expédition",
+    "date": "2027-03-27T20:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/l-expedition-hommage-aux-cowboys-fringants",
+    "source": "nouveau-casino",
+    "genre": "Chanson",
+    "image_url": null
   },
   {
     "id": "9051946971133bff",
@@ -14796,6 +15660,18 @@
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2027/04/SOFIE-BIRCH-CARRE-768x768.png"
   },
   {
+    "id": "799bbecd11c82f2a",
+    "artist": "Swansea Sound + The Flatmates + Summer Camp Girlfriend",
+    "date": "2027-04-02T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "15/26 €",
+    "url": "https://www.google.com/url?q=https://www.billetweb.fr/paris-springfest?fbclid%3DIwY2xjawVqWYRleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQ0TmRUUmNTRHd0Mk50Q25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf6WMsP3mpLXGXcJyRzdIdpMkT9xS7ZOr16zrSuiYOdm6vES3SjDqqX4KuXVQ_aem_-y5It5x7wKFftMUt4_UT_Q&sa=D&source=editors&ust=1796168801691838&usg=AOvVaw1LIx_t0Dxu3r0_4-uLgFq4",
+    "source": "le-chinois",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/d5601c79f359ec094dd1992fc7d47654/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "f330b17289ceff4e",
     "artist": "Omar",
     "date": "2027-04-02T20:30:00",
@@ -14878,6 +15754,30 @@
     "source": "le-trianon",
     "genre": null,
     "image_url": "https://www.letrianon.fr/wp-content/uploads/enola-cox-trianon.jpg"
+  },
+  {
+    "id": "4363e381feac5c50",
+    "artist": "Feel + Radhika + Red Sleeping Beauty",
+    "date": "2027-04-03T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "15/26 €",
+    "url": "https://www.google.com/url?q=https://www.billetweb.fr/paris-springfest?fbclid%3DIwY2xjawVqWYRleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQ0TmRUUmNTRHd0Mk50Q25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf6WMsP3mpLXGXcJyRzdIdpMkT9xS7ZOr16zrSuiYOdm6vES3SjDqqX4KuXVQ_aem_-y5It5x7wKFftMUt4_UT_Q&sa=D&source=editors&ust=1796168801692022&usg=AOvVaw2scHdMuatL2qQv0CUSDNvv",
+    "source": "le-chinois",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/55529879c252c9432cd0f5bba40cffb5/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "4cbcce3b7a2f7542",
+    "artist": "Konvent",
+    "date": "2027-04-03T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/03-04-27-concert-konvent/",
+    "source": "glazart",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/a476e24285f074437a2445b9da48c37b/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "5d43d74dae0d790a",
@@ -15120,6 +16020,18 @@
     "image_url": "https://files.offi.fr/programmation/3360215/images/1000/91ba490eb5380eeb860e7372b16ba292.jpg"
   },
   {
+    "id": "53db82f74065de2a",
+    "artist": "Antimatter + Sleeping Pulse",
+    "date": "2027-04-09T19:30:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://nouveaucasino.fr/",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/6c12fe19e679449664d54a628e3a1994/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "55825a15ee3ac164",
     "artist": "Dragonforce",
     "date": "2027-04-09T20:00:00",
@@ -15214,6 +16126,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/560fa8613b7a6793533b9d2022d81d90/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "00dbb4ad1075fdd1",
+    "artist": "Dead Pioneers",
+    "date": "2027-04-10T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "7/12/14 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Zff44fc90a16&sa=D&source=editors&ust=1796168801692243&usg=AOvVaw3Yn5t7EgCv7Gg0KmlDKguK",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/c9ca6775e964ce8c3a95ccb50f032dc0/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "76342bcad88c70bb",
@@ -15708,6 +16632,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/524-field_illustration_id-1790699934.jpg?h=4ab845fb&itok=bsDZ67cK"
   },
   {
+    "id": "9b6054ab778c179d",
+    "artist": "Diabolo Fraiz",
+    "date": "2027-04-17T19:30:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.billetweb.fr/diabolo-fraiz-nouveau-casino",
+    "source": "nouveau-casino",
+    "genre": "Rock",
+    "image_url": "https://www.billetweb.fr/files/page/thumb/diabolo-fraiz-nouveau-casino.jpg?v=1793792406"
+  },
+  {
     "id": "4fce57bd7d36df65",
     "artist": "Dubioza Kolektiv",
     "date": "2027-04-17T20:00:00",
@@ -15778,6 +16714,18 @@
     "source": "bataclan",
     "genre": "Électro",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1080x1080_2_c336aea390.jpg"
+  },
+  {
+    "id": "59c15c8be3bba539",
+    "artist": "Rue Oberkampf",
+    "date": "2027-04-17T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "19 €",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/nvrgr5-rue-oberkampf-17th-apr-le-chinois-paris-tickets?dice_id%3Dwd0e3bdcaf00%26fbclid%3DIwY2xjawU68VZleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ5MXFZRW52THllMjAySU5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEex8xClIspPz7KiDDMUfSevtd0V6GQLmzQho9QQs2RXTB29btrsg2z0fgqpXE_aem_Ro6tuN9bNzcu4sdwsT8uZQ%26_branch_match_id%3D978738993366403553%26utm_source%3Ddice.fm%26utm_campaign%3Devent_share%26utm_medium%3Devent_share%26_branch_referrer%3DH4sIAAAAAAAAA03IzU6DMAAA4LfZcSM4EEwWU7axoXZaBmNyIUALFMqPLVjowWc33vyOXzWOg3jabBjtmjWmOVkX7UZijTxkOE8LTXv%252By4Ti3f9cFVnOKN558lOf61SGpnWLGTn7E9BdliFvhsCR8cluQfSypBHyYYAMeHdjPzL04MwYrMFyDQ2Vd37ttK7MXXuIHbDA2pNQNfNFlVtYA%252Fl%252BaBYAjmS25j3zxPChHl%252Fp4QDD4kq%252BR6zdzBN6axWqehshofv3wNHtbOSi1JVWlF%252FD%252FZikpE383hyni51dVD5tBZYisKYYrX44KQjntCuTjPdSEL7bV7xvyS8tjdc4GAEAAA%253D%253D%26lng%3Dfr&sa=D&source=editors&ust=1796168801692675&usg=AOvVaw1VU0OYO6T0zeR_AXq0gc5C",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/ea3e8f2bbd551fbc86c2c6257369d547/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "41c45e629b79c583",
@@ -16896,6 +17844,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Meute_New_0eb0e4e048.jpg"
   },
   {
+    "id": "b849091854fba12a",
+    "artist": "Fisher Z",
+    "date": "2027-05-14T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "25 €",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/l89yex-fischer-z-guest-14th-may-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1796168801692991&usg=AOvVaw2zn7GG615FroMBYKtTVotL",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
     "id": "ca8bee14e9e97032",
     "artist": "Florence Road",
     "date": "2027-05-14T20:00:00",
@@ -17016,6 +17976,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo.jpg"
   },
   {
+    "id": "ed06200532930743",
+    "artist": "Johnny Delaware",
+    "date": "2027-05-18T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "18 €",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/johnny-delaware&sa=D&source=editors&ust=1796168801693196&usg=AOvVaw0KzPY15JS6uhItxD1M7uo0",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/a08cf8de2500133bf3e609abdca13ca9/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "0e380289999932c8",
     "artist": "Sami Landri",
     "date": "2027-05-18T20:00:00",
@@ -17098,6 +18070,18 @@
     "source": "le-trabendo",
     "genre": "Rock",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-22.jpg"
+  },
+  {
+    "id": "f358bd1056ad85cf",
+    "artist": "Naima Bock",
+    "date": "2027-05-20T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "6/10/12 €",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/D483632bbe04&sa=D&source=editors&ust=1796168801693347&usg=AOvVaw1do5Q1gofBhizf7maL5uJB",
+    "source": "le-chinois",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/b9addb0a175796c0eb65f1086f7a8ea2/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "55d2239172132ac2",
@@ -18672,6 +19656,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/08/Image-site-Trabendo-1.png"
   },
   {
+    "id": "282c74dd4dc79c0d",
+    "artist": "Declan J. Donovan",
+    "date": "2027-10-13T13:30:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://shotgun.live/fr/events/declan-j-donovan",
+    "source": "nouveau-casino",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/1ffc5a57578fc8dce41272be28a86d99/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "c43c324076d212eb",
     "artist": "Sniper",
     "date": "2027-10-14T20:00:00",
@@ -19534,6 +20530,18 @@
     "source": "la-defense-arena",
     "genre": "Folk / Monde",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/42e01987ff2d6bd98f3e92a39cbaddcb/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "63e6edf45a484ec7",
+    "artist": "Mental Cruelty",
+    "date": "2027-12-04T20:00:00",
+    "venue": "Glazart",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.glazart.com/04-12-27-concert-mental-cruelty/",
+    "source": "glazart",
+    "genre": "Metal",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/1a36be6db2f2f0053265a5be57450110/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "dd17da9918217a8f",
