@@ -3024,8 +3024,8 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/Foudres26_Affiche_Line_Up_16_9_VF_b05aaf766f.jpg"
   },
   {
-    "id": "7db864c1e516cd75",
-    "artist": "Mica Millar",
+    "id": "8cba5eacb39c61d9",
+    "artist": "Mica Millar + 1ère Partie",
     "date": "2026-12-10T20:00:00",
     "venue": "La Sirène",
     "city": "La Rochelle",
@@ -4812,6 +4812,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2023/03/650x650.png"
   },
   {
+    "id": "6624ff45b8b38903",
+    "artist": "Izïa + 1ère Partie",
+    "date": "2026-12-16T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/izia-2/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5238-carre-902.jpg"
+  },
+  {
     "id": "3515d3989465e46e",
     "artist": "Kalika",
     "date": "2026-12-16T20:00:00",
@@ -5665,7 +5677,7 @@
   },
   {
     "id": "9a2dfa6eb29f09af",
-    "artist": "Ami.e-Ami.e Santa Club Bonne Nuit + Nord//noir + Droges + Maicee + No Sex Last Night + M4r4",
+    "artist": "Ami.e-Ami.e Santa Club Bonne Nuit + Nord//noir + Droges + Maicee + No Sex Last Night + M4r4…",
     "date": "2026-12-19T20:00:00",
     "venue": "La Sirène",
     "city": "La Rochelle",
@@ -6708,8 +6720,8 @@
     "image_url": "https://www.billetweb.fr/files/page/thumb/noks-x-blonk.png?v=1795205380"
   },
   {
-    "id": "ad22fb1e71606edf",
-    "artist": "NTO",
+    "id": "eec68fc09aab3bd6",
+    "artist": "NTO + 1ère Partie & After Club",
     "date": "2027-01-08T20:00:00",
     "venue": "La Sirène",
     "city": "La Rochelle",
@@ -6996,8 +7008,8 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/julie-pujols-experience-elysee-montmartre.jpg"
   },
   {
-    "id": "4b3e6f1bb926c09c",
-    "artist": "Miossec",
+    "id": "ddfce5a8c8dfefe8",
+    "artist": "Miossec + 1ère Partie",
     "date": "2027-01-10T20:00:00",
     "venue": "La Sirène",
     "city": "La Rochelle",
@@ -9684,8 +9696,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f59bd38e2114fd2daf5961a4e1077f78/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "403da9a73fd3ce7f",
-    "artist": "Dominique a",
+    "id": "6edb8c2b68dfe316",
+    "artist": "Dominique a + 1ère Partie",
     "date": "2027-02-05T20:00:00",
     "venue": "La Sirène",
     "city": "La Rochelle",
@@ -11206,6 +11218,18 @@
     "source": "ublo",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/5a89e02f-38b2-4f10-b653-2505ba6223c2.png?width=1200&height=630&quality=85&resize=cover"
+  },
+  {
+    "id": "7814562832d50e55",
+    "artist": "Acid Arab + 1ère Partie + After Club",
+    "date": "2027-02-19T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/acid-arab-2/",
+    "source": "la-sirene",
+    "genre": "Électro",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5198-carre-895.jpg"
   },
   {
     "id": "e063295d761d97f8",
@@ -12816,6 +12840,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/55cc62168dcd48e8aa940977bb1f48b1/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "4b7708f9b0ebec0e",
+    "artist": "Thylacine + 1ère Partie + After Club",
+    "date": "2027-03-06T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/thylacine-2/",
+    "source": "la-sirene",
+    "genre": "Électro",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5180-carre-891.jpg"
+  },
+  {
     "id": "78629ac8b5ffd5cd",
     "artist": "Vive la Fête + Potochkine",
     "date": "2027-03-06T20:00:00",
@@ -12886,6 +12922,18 @@
     "source": "bien-public",
     "genre": "Jazz / Soul",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/alt-main-860x1440.jpg"
+  },
+  {
+    "id": "f48856f907387b18",
+    "artist": "Jahneration + 1ère Partie",
+    "date": "2027-03-07T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/jahneration/",
+    "source": "la-sirene",
+    "genre": "Reggae / Dub",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5301-carre-919.jpg"
   },
   {
     "id": "7433cc444a0b0b52",
@@ -13428,6 +13476,18 @@
     "image_url": null
   },
   {
+    "id": "202e47e0a4042693",
+    "artist": "Ayron Jones + 1ère Partie",
+    "date": "2027-03-12T20:00:00",
+    "venue": "CROSSROAD",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/ayron-jones-2/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5095-carre-870.jpg"
+  },
+  {
     "id": "0d7651496eb1a4a5",
     "artist": "Blanco White",
     "date": "2027-03-12T20:00:00",
@@ -13656,6 +13716,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_462276cba5.jpg"
   },
   {
+    "id": "d0dd86aa2b0646c2",
+    "artist": "Jain + 1ere Partie",
+    "date": "2027-03-13T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/jain-2/",
+    "source": "la-sirene",
+    "genre": "Pop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5339-carre-928.jpg"
+  },
+  {
     "id": "80690e81b0559089",
     "artist": "Kyo",
     "date": "2027-03-13T20:00:00",
@@ -13824,6 +13896,18 @@
     "image_url": null
   },
   {
+    "id": "8cd82a6342b20640",
+    "artist": "Adult Dvd + Ak’Chamel",
+    "date": "2027-03-15T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": "Gratuit",
+    "url": "https://la-sirene.fr/adult-dvd/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5469-carre-953.jpg"
+  },
+  {
     "id": "8c9451a5d8573240",
     "artist": "Jacob Banks",
     "date": "2027-03-15T20:00:00",
@@ -13980,6 +14064,18 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/shygirl-swallow-elysee-montmartre.jpg"
   },
   {
+    "id": "193afcd967b83a51",
+    "artist": "Sinclair + Talisco",
+    "date": "2027-03-16T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/sinclair/",
+    "source": "la-sirene",
+    "genre": "Jazz / Soul",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/4987-carre-848.jpg"
+  },
+  {
     "id": "e326af5f20a26eea",
     "artist": "South Arcade",
     "date": "2027-03-16T20:00:00",
@@ -14038,6 +14134,18 @@
     "source": "casino-de-paris",
     "genre": "Folk / Monde",
     "image_url": null
+  },
+  {
+    "id": "ca6d059f80ad4c50",
+    "artist": "Raul Midón",
+    "date": "2027-03-17T20:00:00",
+    "venue": "AU CUBE",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/raul-midon/",
+    "source": "la-sirene",
+    "genre": "Folk / Monde",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5245-carre-904.jpg"
   },
   {
     "id": "ddf8e14f60afc900",
@@ -14280,6 +14388,18 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/elephanz-elysee-montmartre.png"
   },
   {
+    "id": "e10d0f9e1ec64677",
+    "artist": "Flavia Coelho",
+    "date": "2027-03-19T20:00:00",
+    "venue": "L’AGORA DE ST-XANDRE",
+    "city": "Saint-Xandre",
+    "price": null,
+    "url": "https://la-sirene.fr/flavia-coelho-2/",
+    "source": "la-sirene",
+    "genre": "Folk / Monde",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5272-carre-911.jpg"
+  },
+  {
     "id": "bee2ef878a5671b2",
     "artist": "Madam",
     "date": "2027-03-19T20:00:00",
@@ -14398,6 +14518,18 @@
     "source": "elysee-montmartre",
     "genre": "Pop",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/colours-in-the-street-elysee-montmartre.jpg"
+  },
+  {
+    "id": "00e568de1f102754",
+    "artist": "General Elektriks + 1ère Partie + After Club",
+    "date": "2027-03-20T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/general-elektriks-2/",
+    "source": "la-sirene",
+    "genre": "Pop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5305-carre-921.jpg"
   },
   {
     "id": "4d8fea90fae9ad14",
@@ -14856,6 +14988,18 @@
     "image_url": "https://www.lanef-musiques.com/wp-content/uploads/2026/04/lada-photo.png"
   },
   {
+    "id": "78973dcf5a9d19f0",
+    "artist": "Lescop + 1ere Partie",
+    "date": "2027-03-25T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/lescop/",
+    "source": "la-sirene",
+    "genre": "Pop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5427-carre-945.jpg"
+  },
+  {
     "id": "cbc0c0326fbc4268",
     "artist": "Moses Boyd",
     "date": "2027-03-25T20:00:00",
@@ -15048,6 +15192,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4864a7307ccc02073c0f9b5cb7356284/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "dcdf3a6a5a6f068e",
+    "artist": "Lescop + 1ere Partie",
+    "date": "2027-03-26T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/lescop/",
+    "source": "la-sirene",
+    "genre": "Pop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5427-carre-945.jpg"
+  },
+  {
     "id": "505dd953037ada54",
     "artist": "St Graal",
     "date": "2027-03-26T20:00:00",
@@ -15144,6 +15300,18 @@
     "image_url": null
   },
   {
+    "id": "578ef2c95c88aa16",
+    "artist": "Marguerite + 1ère Partie",
+    "date": "2027-03-27T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/marguerite/",
+    "source": "la-sirene",
+    "genre": "Pop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5115-carre-875.jpg"
+  },
+  {
     "id": "9051946971133bff",
     "artist": "Michelle Gurevich",
     "date": "2027-03-27T20:00:00",
@@ -15214,6 +15382,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_SDM_1a6140f1d1.jpg"
+  },
+  {
+    "id": "a712763d8b2a8467",
+    "artist": "Sniper + 1ere Partie",
+    "date": "2027-03-28T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/sniper/",
+    "source": "la-sirene",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5331-carre-926.jpg"
   },
   {
     "id": "ae1050ed91f85fdc",
@@ -15732,6 +15912,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/lecya-cigale-photo-650x650-1.jpg"
   },
   {
+    "id": "b18a48498902a258",
+    "artist": "Bad Nerves + 1ere Partie",
+    "date": "2027-04-04T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/bad-nerves/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5509-carre-962.jpg"
+  },
+  {
     "id": "08a61b833fa18613",
     "artist": "Lecya",
     "date": "2027-04-05T18:00:00",
@@ -15886,6 +16078,18 @@
     "source": "krakatoa",
     "genre": "Jazz / Soul",
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/2026-12/4-c-pedro-summer-3-web.jpg?h=a469e014&itok=PwXtJO8_"
+  },
+  {
+    "id": "44740df54cb08cca",
+    "artist": "Bertrand Belin + 1ere Partie",
+    "date": "2027-04-08T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/bertrand-belin-4/",
+    "source": "la-sirene",
+    "genre": "Chanson",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5440-carre-948.jpg"
   },
   {
     "id": "2eebda214b254a32",
@@ -16104,6 +16308,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_2a4432af19.jpg"
   },
   {
+    "id": "24d684b9763b0be6",
+    "artist": "Knives + Gâtechien + Gerald Noise",
+    "date": "2027-04-10T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/knives/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5488-carre-957.jpg"
+  },
+  {
     "id": "566125103509d3a6",
     "artist": "Niska",
     "date": "2027-04-10T20:00:00",
@@ -16234,6 +16450,18 @@
     "source": "grand-rex",
     "genre": null,
     "image_url": "http://www.legrandrex.com/images/evenements/1e2040fe9c91fd197853442de349ed1a.jpg"
+  },
+  {
+    "id": "1e4cfc58f54887af",
+    "artist": "Ghinzu + 1ere Partie",
+    "date": "2027-04-11T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/ghinzu/",
+    "source": "la-sirene",
+    "genre": "Rock",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5484-carre-956.jpg"
   },
   {
     "id": "08205813aea927ff",
@@ -19342,6 +19570,18 @@
     "source": "la-defense-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Jokair_1e19dc9e28.jpg"
+  },
+  {
+    "id": "c61b0b2a1eb9f747",
+    "artist": "Vitalic + 1ère Partie & After Club",
+    "date": "2027-09-25T20:00:00",
+    "venue": "La Sirène",
+    "city": "La Rochelle",
+    "price": null,
+    "url": "https://la-sirene.fr/vitalic-2/",
+    "source": "la-sirene",
+    "genre": "Électro",
+    "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5475-carre-954.jpg"
   },
   {
     "id": "22c19e6b06d22020",

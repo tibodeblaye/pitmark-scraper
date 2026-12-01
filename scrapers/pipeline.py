@@ -4,7 +4,7 @@ import hashlib
 import logging
 import re
 from typing import Optional
-from urllib.parse import parse_qs, urljoin, urlparse
+from urllib.parse import parse_qs, urlencode, urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -87,6 +87,18 @@ def find_next_page_url(
             return candidate
         if target_wp_pattern.search(parsed.path):
             return candidate
+
+    # 4. Pagination Formidable Forms Views (ex: La Sirène — frm-view-id="1554" -> ?frm-page-1554=2)
+    frm_anchor = soup.find("a", attrs={"frm-view-id": True, "frm-page": True})
+    if frm_anchor is not None:
+        view_id = str(frm_anchor.get("frm-view-id", "")).strip()
+        if view_id.isdigit():
+            parsed_cur = urlparse(current_url)
+            next_qs = parse_qs(parsed_cur.query, keep_blank_values=True)
+            next_qs[f"frm-page-{view_id}"] = [str(page_number + 1)]
+            candidate = parsed_cur._replace(query=urlencode(next_qs, doseq=True)).geturl()
+            if candidate not in visited_urls:
+                return candidate
 
     return None
 

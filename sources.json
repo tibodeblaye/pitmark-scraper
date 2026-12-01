@@ -649,7 +649,7 @@
     "city": "La Rochelle",
     "url": "https://la-sirene.fr/agenda/",
     "type": "venue",
-    "max_pages": 3,
+    "max_pages": 5,
     "enabled": true
   },
   {

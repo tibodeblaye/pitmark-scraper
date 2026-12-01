@@ -213,6 +213,18 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertIn("https://www.arkeaarena.com/evenements/muse-the-wow-signal-europa-tour-12-janvier-au-13-janvier-billetterie-bordeaux", cleaned)
         self.assertNotIn("[URL: https://www.arkeaarena.com/]", cleaned)
 
+    def test_find_next_page_url_formidable_views(self) -> None:
+        from scrapers.pipeline import find_next_page_url
+
+        frm_html = '<div class="frm_pagination_cont"><a href="#" frm-page="1" frm-view-id="1554">Faire défiler pour charger plus</a></div>'
+        self.assertEqual(
+            find_next_page_url(frm_html, "https://la-sirene.fr/agenda/", page_number=1, visited_urls=set()),
+            "https://la-sirene.fr/agenda/?frm-page-1554=2",
+        )
+        self.assertIsNone(
+            find_next_page_url("<div>Fin de liste</div>", "https://la-sirene.fr/agenda/?frm-page-1554=4", page_number=4, visited_urls=set()),
+        )
+
 
 class TestBatchingAndCachePreservation(unittest.TestCase):
     def test_build_llm_batches_packs_19_sources_efficiently(self) -> None:
