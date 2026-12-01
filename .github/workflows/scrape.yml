@@ -1,0 +1,47 @@
+name: Scrape Concerts
+
+on:
+  schedule:
+    # Exécution automatique chaque nuit à 03h00 UTC (04h00 / 05h00 heure de Paris)
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Pitmark scraper
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python main.py
+
+      - name: Commit updated concerts.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet concerts.json; then
+            echo "Aucun changement détecté dans concerts.json."
+          else
+            git add concerts.json
+            git commit -m "chore(data): update concerts.json ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi

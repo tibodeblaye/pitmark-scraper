@@ -1,0 +1,272 @@
+[
+  {
+    "id": "c17138fb8042930a",
+    "artist": "MINITEL - TRIBUTE TÉLÉPHONE",
+    "date": "2026-12-01T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1249/minitel",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "45d77373c3151700",
+    "artist": "CŒUR DE PIRATE + SUZANNE BELAUBRE",
+    "date": "2026-12-03T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/coeur-de-pirate-0",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "a20e164c9eaf4da8",
+    "artist": "JOACHIM PASTOR - JORIS DELACROIX & TEHO : PACT + THAYLO",
+    "date": "2026-12-03T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/pact",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "65c36408880fffc2",
+    "artist": "MAD PROFESSOR - Sound System session + LYRICAL BASS SOUND 4 BASS",
+    "date": "2026-12-03T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/mad-professor",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "f36b73dffc2d0bce",
+    "artist": "JAVA MCANUFF",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1221/java-mcanuff",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "aedfcb62ba93be16",
+    "artist": "JAVA MCANUFF",
+    "date": "2026-12-05T20:00:00",
+    "venue": "GRANDE SALLE",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1221/java-mcanuff",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "395646f4358b50e0",
+    "artist": "WAMEN + CHLOËMOI",
+    "date": "2026-12-05T20:00:00",
+    "venue": "CLUB",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1234/wamen",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "6a340133cf801594",
+    "artist": "Lendemain de veille",
+    "date": "2026-12-07T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1272/lendemain-de-veille",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "9c7385074d02f6ee",
+    "artist": "L'ARBRE SANS FIN de Camille Arcache et Eliott Khosla",
+    "date": "2026-12-08T20:00:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/larbre-sans-fin",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "4164ab6ac4b4120c",
+    "artist": "KID KAPICHI + DEMOB HAPPY",
+    "date": "2026-12-10T20:00:00",
+    "venue": "BARBEY INDIE CLUB",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1219/kid-kapichi",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "803248ba9c67f156",
+    "artist": "MAGMA + MANUEL BIENVENU",
+    "date": "2026-12-10T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/magma-1",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "5a99a7d190090a49",
+    "artist": "DAKEEZ + OZZY",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1220/dakeez",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "157e1473ca3efab6",
+    "artist": "MICA MILLAR",
+    "date": "2026-12-11T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/mica-millar",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "9d9afc90aebff83b",
+    "artist": "SNIPER",
+    "date": "2026-12-11T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/sniper-0",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "eb3916c3e3371cbc",
+    "artist": "VINCENT PEIRANI - Living Being IV + KAOUANN",
+    "date": "2026-12-17T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/vincent-peirani-0",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "3d5e9c0e89b799db",
+    "artist": "JOYCE JONATHAN",
+    "date": "2026-12-18T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/joyce-jonathan",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "2cf998cce8480343",
+    "artist": "ALI AMRAN + TIWIZA",
+    "date": "2027-01-09T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/ali-amran-1",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "982533a1c0776fe5",
+    "artist": "CHLOÉ",
+    "date": "2027-01-09T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/chloe",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "bc075c854667add9",
+    "artist": "MIOSSEC + SVOLTA",
+    "date": "2027-01-09T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/miossec",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "2f3d243e5e0bef8b",
+    "artist": "ORPHEUS 21",
+    "date": "2027-01-15T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/orpheus-21",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "1cfd17c3a7b3b28b",
+    "artist": "ZAMDANE",
+    "date": "2027-01-15T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/zamdane-0",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "0c957239744ca662",
+    "artist": "TREMPLIN ACTION JAZZ",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": "Gratuit",
+    "url": "https://lerocherdepalmer.fr/agenda/tremplin-action-jazz-1",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "8030040fb54a9c06",
+    "artist": "NTO",
+    "date": "2027-01-16T20:30:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/nto",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "e68bc256d996968a",
+    "artist": "RHAPSODY OF FIRE + SERIOUS BLACK",
+    "date": "2027-01-17T19:00:00",
+    "venue": "Le Rocher de Palmer",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/rhapsody-fire-serious-black",
+    "source": "rocher-de-palmer"
+  },
+  {
+    "id": "f290674c88e55aaf",
+    "artist": "BERTRAND BELIN",
+    "date": "2027-01-21T20:00:00",
+    "venue": "AU PIN GALANT",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1239/bertrand-belin-3",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "aa7988c0c4d13b8f",
+    "artist": "ALOÏSE SAUVAGE",
+    "date": "2027-01-22T20:00:00",
+    "venue": "GRANDE SALLE",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.rockschool-barbey.com/agenda/1267/aloise-sauvage-1",
+    "source": "rock-school-barbey"
+  },
+  {
+    "id": "f9701ece2a8b0003",
+    "artist": "ALOÏSE SAUVAGE",
+    "date": "2027-01-22T20:30:00",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://lerocherdepalmer.fr/agenda/aloise-sauvage",
+    "source": "rocher-de-palmer"
+  }
+]

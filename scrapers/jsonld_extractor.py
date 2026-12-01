@@ -1,0 +1,222 @@
+from __future__ import annotations
+
+import json
+import logging
+from typing import Any, Optional
+
+from bs4 import BeautifulSoup
+
+from models.concert import Concert, SourceConfig
+from utils.cleaning import (
+    clean_text,
+    generate_concert_id,
+    normalize_date,
+    normalize_price,
+    normalize_url,
+)
+
+logger = logging.getLogger(__name__)
+
+EVENT_TYPES = {"musicevent", "event", "festival", "concert"}
+
+
+def _is_event_type(raw_type: Any) -> bool:
+    if isinstance(raw_type, str):
+        token = raw_type.rsplit("/", 1)[-1].rsplit(":", 1)[-1].lower()
+        return token in EVENT_TYPES
+    if isinstance(raw_type, list):
+        return any(_is_event_type(item) for item in raw_type)
+    return False
+
+
+def _collect_event_nodes(node: Any, collected: list[dict[str, Any]]) -> None:
+    """Parcourt récursivement les structures JSON-LD (objet, liste, @graph, itemListElement)."""
+    if isinstance(node, list):
+        for item in node:
+            _collect_event_nodes(item, collected)
+        return
+
+    if not isinstance(node, dict):
+        return
+
+    if _is_event_type(node.get("@type")):
+        collected.append(node)
+        return
+
+    if "@graph" in node:
+        _collect_event_nodes(node["@graph"], collected)
+
+    if "itemListElement" in node:
+        elements = node["itemListElement"]
+        if isinstance(elements, list):
+            for el in elements:
+                if isinstance(el, dict) and "item" in el:
+                    _collect_event_nodes(el["item"], collected)
+                else:
+                    _collect_event_nodes(el, collected)
+        else:
+            _collect_event_nodes(elements, collected)
+
+    if "subEvent" in node:
+        _collect_event_nodes(node["subEvent"], collected)
+
+
+def _extract_artist(event: dict[str, Any]) -> str:
+    performer = event.get("performer")
+    names: list[str] = []
+
+    if isinstance(performer, str):
+        names.append(clean_text(performer))
+    elif isinstance(performer, dict):
+        name = clean_text(performer.get("name"))
+        if name:
+            names.append(name)
+    elif isinstance(performer, list):
+        for item in performer:
+            if isinstance(item, str) and clean_text(item):
+                names.append(clean_text(item))
+            elif isinstance(item, dict) and clean_text(item.get("name")):
+                names.append(clean_text(item.get("name")))
+
+    if names:
+        # Déduplication simple en préservant l'ordre
+        unique = list(dict.fromkeys(names))
+        return " + ".join(unique)
+
+    return clean_text(event.get("name"))
+
+
+def _extract_venue_and_city(
+    event: dict[str, Any],
+    source: SourceConfig,
+) -> tuple[str, str]:
+    location = event.get("location")
+    venue_name = ""
+    city_name = ""
+
+    if isinstance(location, list) and location:
+        location = location[0]
+
+    if isinstance(location, str):
+        venue_name = clean_text(location)
+    elif isinstance(location, dict):
+        venue_name = clean_text(location.get("name"))
+        address = location.get("address")
+        if isinstance(address, dict):
+            city_name = clean_text(address.get("addressLocality"))
+
+    return venue_name or source.venue, city_name or source.city
+
+
+def _extract_price_and_offer_url(event: dict[str, Any]) -> tuple[Optional[str], Optional[str]]:
+    is_free = event.get("isAccessibleForFree")
+    if isinstance(is_free, str):
+        is_free = is_free.strip().lower() == "true"
+
+    offers = event.get("offers")
+    offer_url: Optional[str] = None
+
+    if not offers:
+        return normalize_price(None, is_free=bool(is_free)), None
+
+    offer_list = offers if isinstance(offers, list) else [offers]
+    numeric_prices: list[float] = []
+    text_prices: list[str] = []
+    currency: Optional[str] = None
+
+    for offer in offer_list:
+        if not isinstance(offer, dict):
+            continue
+
+        if not offer_url and isinstance(offer.get("url"), str):
+            offer_url = offer["url"]
+
+        if not currency and isinstance(offer.get("priceCurrency"), str):
+            currency = offer["priceCurrency"]
+
+        low = offer.get("lowPrice")
+        high = offer.get("highPrice")
+        single = offer.get("price")
+
+        for raw in (low, high, single):
+            if raw is None or raw == "":
+                continue
+            try:
+                numeric_prices.append(float(str(raw).replace(",", ".").strip()))
+            except ValueError:
+                normalized = normalize_price(raw, currency=currency)
+                if normalized:
+                    text_prices.append(normalized)
+
+    if is_free is True:
+        return "Gratuit", offer_url
+
+    if numeric_prices:
+        min_p = min(numeric_prices)
+        max_p = max(numeric_prices)
+        if max_p <= 0:
+            return "Gratuit", offer_url
+        if min_p == max_p:
+            return normalize_price(min_p, currency=currency), offer_url
+        min_str = normalize_price(min_p, currency=currency)
+        max_str = normalize_price(max_p, currency=currency)
+        if min_str and max_str:
+            return f"{min_str} - {max_str}", offer_url
+
+    if text_prices:
+        return text_prices[0], offer_url
+
+    return None, offer_url
+
+
+def extract_concerts_from_jsonld(
+    html: str,
+    source: SourceConfig,
+    base_url: str,
+) -> list[Concert]:
+    """Étape 1 : extrait les concerts depuis les balises JSON-LD (schema.org/MusicEvent ou Event)."""
+    soup = BeautifulSoup(html, "html.parser")
+    scripts = soup.find_all("script", attrs={"type": "application/ld+json"})
+
+    if not scripts:
+        return []
+
+    event_nodes: list[dict[str, Any]] = []
+    for script in scripts:
+        raw_content = script.string or script.get_text()
+        if not raw_content or not raw_content.strip():
+            continue
+        try:
+            payload = json.loads(raw_content.strip(), strict=False)
+        except json.JSONDecodeError as exc:
+            logger.debug("[%s] Bloc JSON-LD ignoré (JSON invalide: %s)", source.source, exc)
+            continue
+        _collect_event_nodes(payload, event_nodes)
+
+    concerts: list[Concert] = []
+    for event in event_nodes:
+        artist = _extract_artist(event)
+        iso_date = normalize_date(event.get("startDate"))
+        if not artist or not iso_date:
+            continue
+
+        venue, city = _extract_venue_and_city(event, source)
+        price, offer_url = _extract_price_and_offer_url(event)
+        raw_url = event.get("url") or offer_url
+        url = normalize_url(raw_url if isinstance(raw_url, str) else None, base_url)
+
+        concert_id = generate_concert_id(artist, iso_date, venue)
+        concerts.append(
+            Concert(
+                id=concert_id,
+                artist=artist,
+                date=iso_date,
+                venue=venue,
+                city=city,
+                price=price,
+                url=url,
+                source=source.source,
+            )
+        )
+
+    return concerts

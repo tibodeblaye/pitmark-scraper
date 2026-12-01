@@ -1,0 +1,178 @@
+[
+  {
+    "source": "arkea-arena",
+    "venue": "Arkéa Arena",
+    "city": "Floirac",
+    "url": "https://www.arkeaarena.com/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "rocher-de-palmer",
+    "venue": "Le Rocher de Palmer",
+    "city": "Cenon",
+    "url": "https://lerocherdepalmer.fr/agenda/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "rock-school-barbey",
+    "venue": "Rock School Barbey",
+    "city": "Bordeaux",
+    "url": "https://www.rockschool-barbey.com/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "krakatoa",
+    "venue": "Le Krakatoa",
+    "city": "Mérignac",
+    "url": "https://krakatoa.org/agenda",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "bien-public",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "url": "https://bienpublic-bordeaux.com/programme/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "linconnue",
+    "venue": "L'Inconnue",
+    "city": "Talence",
+    "url": "https://linconnue.fr/evenements-agenda/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "ublo",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "url": "https://www.ublo-bordeaux.fr/agenda",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "deus-ex-machina",
+    "venue": "Deus Ex Machina",
+    "city": "Bordeaux",
+    "url": "https://www.bdxc.fr/lieu/deus-ex-machina/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "pulp",
+    "venue": "Pulp Club",
+    "city": "Bordeaux",
+    "url": "https://www.pulpquartierlibrebordeaux.com/programmation-concert-w1",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "sortie-13",
+    "venue": "Sortie 13",
+    "city": "Pessac",
+    "url": "https://www.sortie-13.com/agenda-billetterie-sortie13",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "salle-des-fetes-grand-parc",
+    "venue": "Salle des Fêtes du Grand Parc",
+    "city": "Bordeaux",
+    "url": "https://www.bdxc.fr/lieu/salle-des-fetes-bordeaux-grand-parc/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "mac-3",
+    "venue": "MAC 3",
+    "city": "Pessac",
+    "url": "https://www.crous-bordeaux.fr/evenement/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "le-salem",
+    "venue": "Le Salem",
+    "city": "Le Haillan",
+    "url": "https://www.bdxc.fr/lieu/salem/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "lentrepot",
+    "venue": "L'Entrepôt",
+    "city": "Le Haillan",
+    "url": "https://www.lentrepot-lehaillan.com/agenda/",
+    "type": "venue",
+    "enabled": true
+  },
+  {
+    "source": "astroshow",
+    "venue": "L'Astrodøme / Astroshow",
+    "city": "Bordeaux",
+    "url": "https://www.lastrodomebdx.fr/programmation/",
+    "type": "promoter",
+    "enabled": true
+  },
+  {
+    "source": "allez-les-filles",
+    "venue": "Allez les Filles",
+    "city": "Bordeaux",
+    "url": "https://allezlesfilles.fr/",
+    "type": "promoter",
+    "enabled": true
+  },
+  {
+    "source": "bordeaux-rock",
+    "venue": "Bordeaux Rock",
+    "city": "Bordeaux",
+    "url": "https://bordeauxrock.com/bordeaux-rock/saison-concerts/",
+    "type": "promoter",
+    "enabled": true
+  },
+  {
+    "source": "relache",
+    "venue": "Festival Relâche",
+    "city": "Bordeaux",
+    "url": "https://www.relache.fr/",
+    "type": "festival",
+    "enabled": true
+  },
+  {
+    "source": "festival-pagaille",
+    "venue": "Festival Pagaille",
+    "city": "Bordeaux",
+    "url": "https://pagaille-festival.fr/line-up/",
+    "type": "festival",
+    "enabled": true
+  },
+  {
+    "source": "festival-laryrock",
+    "venue": "LaryRock Festival",
+    "city": "Chevanceaux",
+    "url": "https://www.laryrock-festival.fr/",
+    "type": "festival",
+    "enabled": true
+  },
+  {
+    "source": "festival-bourgdhell",
+    "venue": "Bourg d'Hell",
+    "city": "Bourg-sur-Gironde",
+    "url": "https://bourgdhell.fr/",
+    "type": "festival",
+    "enabled": true
+  },
+  {
+    "source": "festival-666",
+    "venue": "Festival 666",
+    "city": "Cercoux",
+    "url": "https://www.festival666.com/",
+    "type": "festival",
+    "enabled": true
+  }
+]
