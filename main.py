@@ -171,7 +171,7 @@ def main() -> int:
     sources = load_sources(args.sources)
     api_key = os.getenv("GEMINI_API_KEY", "").strip() or None
     previous_concerts = [] if args.no_cache else load_existing_concerts(args.output)
-    previous_hashes = {} if (args.no_cache or args.force_llm) else load_content_hashes(args.hashes)
+    previous_hashes = {} if args.no_cache else load_content_hashes(args.hashes)
     if previous_concerts:
         logging.info("Cache chargé : %d concert(s) existant(s) depuis %s.", len(previous_concerts), args.output)
     if previous_hashes:

@@ -224,7 +224,7 @@
     "source": "la-machine",
     "venue": "La Machine du Moulin Rouge",
     "city": "Paris",
-    "url": "https://www.lamachinedumoulinrouge.com/evenements/",
+    "url": "https://www.lamachinedumoulinrouge.com/agenda/",
     "type": "venue",
     "max_pages": 1,
     "enabled": true
@@ -296,7 +296,7 @@
     "source": "gaite-lyrique",
     "venue": "La Gaîté Lyrique",
     "city": "Paris",
-    "url": "https://www.gaite-lyrique.net/agenda",
+    "url": "https://www.gaite-lyrique.net/agenda/concerts",
     "type": "venue",
     "max_pages": 1,
     "enabled": true
@@ -360,6 +360,285 @@
     "venue": "Le Triton",
     "city": "Les Lilas",
     "url": "https://www.letriton.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "backstage-btm",
+    "venue": "Backstage by The Mill",
+    "city": "Paris",
+    "url": "https://www.backstage-btm.com/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-chinois",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "url": "https://www.offi.fr/concerts/le-chinois-6070.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "badaboum",
+    "venue": "Badaboum",
+    "city": "Paris",
+    "url": "https://badaboum.paris/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-maroquinerie",
+    "venue": "La Maroquinerie",
+    "city": "Paris",
+    "url": "https://www.lamaroquinerie.fr/fr/agenda",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "olympia",
+    "venue": "L'Olympia",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/lolympia-2874.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "accor-arena",
+    "venue": "Accor Arena",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "cafe-de-la-danse",
+    "venue": "Café de la Danse",
+    "city": "Paris",
+    "url": "https://www.cafedeladanse.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "philharmonie-1",
+    "venue": "Philharmonie de Paris",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/philharmonie-1-6135.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "philharmonie-2",
+    "venue": "Cité de la Musique – Philharmonie",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/philharmonie-2-1850.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "grand-rex",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "url": "https://www.legrandrex.com/evenement/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "casino-de-paris",
+    "venue": "Casino de Paris",
+    "city": "Paris",
+    "url": "https://www.casinodeparis.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "glazart",
+    "venue": "Glazart",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/glazart-2397.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "la-station",
+    "venue": "La Station – Gare des Mines",
+    "city": "Paris",
+    "url": "https://lastation.paris/stationgdm/agenda",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-klub",
+    "venue": "Le Klub",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/au-klub-4125.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "hasard-ludique",
+    "venue": "Le Hasard Ludique",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/le-hasard-ludique-6987.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "fgo-barbara",
+    "venue": "FGO-Barbara",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/centre-fleury-goutte-dor-3802.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "popup-paris",
+    "venue": "PopUp!",
+    "city": "Paris",
+    "url": "https://www.popup.paris/agenda/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "supersonic-records",
+    "venue": "Supersonic Records",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/supersonic-records-7545.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "peniche-antipode",
+    "venue": "Péniche Antipode",
+    "city": "Paris",
+    "url": "https://www.penicheantipode.fr/peniche_concerts-events.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "dame-de-canton",
+    "venue": "La Dame de Canton",
+    "city": "Paris",
+    "url": "https://www.damedecanton.com/event-list",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "cirque-electrique",
+    "venue": "Le Cirque Électrique",
+    "city": "Paris",
+    "url": "https://cirque-electrique.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "nouveau-casino",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "url": "https://www.offi.fr/concerts/le-nouveau-casino-2855.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "les-etoiles",
+    "venue": "Les Étoiles",
+    "city": "Paris",
+    "url": "https://www.etoiles.paris/agenda",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "alhambra-paris",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "url": "https://www.alhambra-paris.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "instants-chavires",
+    "venue": "Les Instants Chavirés",
+    "city": "Montreuil",
+    "url": "https://www.offi.fr/concerts/les-instants-chavires-2498.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "mains-doeuvres",
+    "venue": "Mains d'Œuvres",
+    "city": "Saint-Ouen",
+    "url": "https://www.mainsdoeuvres.org/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-hangar-ivry",
+    "venue": "Le Hangar",
+    "city": "Ivry-sur-Seine",
+    "url": "https://www.offi.fr/concerts/le-hangar-4999.html",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-kilowatt",
+    "venue": "Le Kilowatt",
+    "city": "Vitry-sur-Seine",
+    "url": "https://shotgun.live/fr/venues/le-kilowatt",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": false
+  },
+  {
+    "source": "le-sub-vitry",
+    "venue": "Le Sub",
+    "city": "Vitry-sur-Seine",
+    "url": "https://sub.vitry94.fr/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "le-tamanoir",
+    "venue": "Le Tamanoir",
+    "city": "Gennevilliers",
+    "url": "https://www.letamanoir.com/",
+    "type": "venue",
+    "max_pages": 1,
+    "enabled": true
+  },
+  {
+    "source": "stade-de-france",
+    "venue": "Stade de France",
+    "city": "Saint-Denis",
+    "url": "https://www.offi.fr/concerts/stade-de-france-3801.html",
     "type": "venue",
     "max_pages": 1,
     "enabled": true
