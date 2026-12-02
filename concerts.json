@@ -48,18 +48,6 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/06/1800x1800-1024x1024.png"
   },
   {
-    "id": "55f62d06c01a95fd",
-    "artist": "Kadavar + Scott Hepple & The Sun Band",
-    "date": "2026-12-02T19:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "27 €",
-    "url": "https://lebikini.com/2026/12/02/kadavar-scott-hepple-and-the-sun-band",
-    "source": "le-bikini",
-    "genre": "Rock",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e3d9bf319cf4d53f44e5c755139887f51e5d0a3e-1320x900.png"
-  },
-  {
     "id": "981b4ae5dcf2abd3",
     "artist": "Modestep",
     "date": "2026-12-02T19:30:00",
@@ -111,12 +99,12 @@
     "id": "1bd02a4da076e0b8",
     "artist": "Disiz",
     "date": "2026-12-02T20:00:00",
-    "venue": "Zénith Toulouse Métropole",
-    "city": "Toulouse",
-    "price": "38 €",
+    "venue": "zenith toulouse metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
     "url": "https://lebikini.com/2026/12/02/disiz-zenith-toulouse-metropole",
     "source": "le-bikini",
-    "genre": "Pop",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7c4769b53d520d99e740879ac36b092416ce31dd-4000x2094.jpg"
   },
   {
@@ -190,6 +178,18 @@
     "source": "la-station",
     "genre": "Électro",
     "image_url": "https://lastation.paris/media/pages/stationgdm/rendez-vous/2026-12-02-release-party-j-zebel/a059d3f559-1794921519/jzbel_edit_final_lineup2-2-1200x630-crop.webp"
+  },
+  {
+    "id": "affc14cc530fabcc",
+    "artist": "Kadavar Scott Hepple and the Sun Band",
+    "date": "2026-12-02T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/02/kadavar-scott-hepple-and-the-sun-band",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e3d9bf319cf4d53f44e5c755139887f51e5d0a3e-1320x900.png"
   },
   {
     "id": "cb1ece5daa2ae9c0",
@@ -454,18 +454,6 @@
     "source": "la-boule-noire",
     "genre": null,
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/09/1800_1800-1024x1024.png"
-  },
-  {
-    "id": "29612c25b0f16c6b",
-    "artist": "Sniper + Mona Guba",
-    "date": "2026-12-03T19:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": null,
-    "url": "https://lebikini.com/2026/12/03/sniper",
-    "source": "le-bikini",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/091b68195f3e583016e868fe1173d158547e8b31-4117x6175.jpg"
   },
   {
     "id": "363179f816a42384",
@@ -807,9 +795,9 @@
     "id": "edaa9f2e732ac6dd",
     "artist": "Saez",
     "date": "2026-12-03T20:00:00",
-    "venue": "Zénith Toulouse Métropole",
-    "city": "Toulouse",
-    "price": "60 €",
+    "venue": "zenith toulouse metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
     "url": "https://lebikini.com/2026/12/03/saez-zenith-toulouse-metropole",
     "source": "le-bikini",
     "genre": "Rock",
@@ -826,6 +814,18 @@
     "source": "la-cigale",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/03/format-pour-la-cigale-650x650-1.jpg"
+  },
+  {
+    "id": "33149efbbea77ba8",
+    "artist": "Sniper",
+    "date": "2026-12-03T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/03/sniper",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/091b68195f3e583016e868fe1173d158547e8b31-4117x6175.jpg"
   },
   {
     "id": "91641d408d93128c",
@@ -1344,6 +1344,18 @@
     "image_url": "https://lastation.paris/media/pages/stationgdm/rendez-vous/2026-12-04-la-creole/6d59ce005d-1794922597/flyer1c-1200x630-crop.webp"
   },
   {
+    "id": "126d87c482a6d8f6",
+    "artist": "La Navette",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/04/la-navette-club-du-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "8f675e399e4414de",
     "artist": "Lowey",
     "date": "2026-12-04T20:00:00",
@@ -1498,6 +1510,18 @@
     "source": "elysee-montmartre",
     "genre": "Rock",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/portugal-the-man-elysee-montmartre.jpg"
+  },
+  {
+    "id": "fd96d08d68691734",
+    "artist": "Rave on Creeds Gonzi Barbara Lago Alexa Rose",
+    "date": "2026-12-04T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/04/rave-on-creeds-gonzi-barbara-lago-alexa-rose",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/a2fee0f8310cf91c386af11bf7635600f5d9a5d2-1320x900.png"
   },
   {
     "id": "71b53d5fddba380a",
@@ -1764,18 +1788,6 @@
     "image_url": null
   },
   {
-    "id": "5968938df033bd86",
-    "artist": "Creeds + Gonzi + Barbara Lago + Alexa Røse",
-    "date": "2026-12-04T23:55:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "23,70 €",
-    "url": "https://lebikini.com/2026/12/04/rave-on-creeds-gonzi-barbara-lago-alexa-rose",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/a2fee0f8310cf91c386af11bf7635600f5d9a5d2-1320x900.png"
-  },
-  {
     "id": "d04c1177b75a8e91",
     "artist": "Mini Club",
     "date": "2026-12-04T23:55:00",
@@ -1920,18 +1932,6 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/09/carre-1024x1024.png"
   },
   {
-    "id": "346ecad35abd8184",
-    "artist": "Ben Plg + Unisature",
-    "date": "2026-12-05T19:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": null,
-    "url": "https://lebikini.com/2026/12/05/ben-plg",
-    "source": "le-bikini",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2f675ea66d2a823b87dad3fc03db53b524c20184-1320x900.png"
-  },
-  {
     "id": "5d978b4f5f24685c",
     "artist": "Broken Back",
     "date": "2026-12-05T19:30:00",
@@ -1966,18 +1966,6 @@
     "source": "le-rex-toulouse",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a352e6ab435218d6b2d5adecf0447304/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "41b3dd35a1531f5b",
-    "artist": "Java McANUFF",
-    "date": "2026-12-05T19:30:00",
-    "venue": "La Cabane",
-    "city": "Ramonville-Saint-Agne",
-    "price": "34,90 €",
-    "url": "https://lebikini.com/2026/12/05/java-mcanuff",
-    "source": "le-bikini",
-    "genre": "Reggae / Dub",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/cd7822ac482d41594c8366b0dc51fe8ab6793efc-571x571.png"
   },
   {
     "id": "a586dd5b8e57ddc8",
@@ -2028,6 +2016,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/0e5dfd75cfa185a59eeae5fb554c2b34/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "d1e9edf53f585697",
+    "artist": "2Much 2Nd Birthday Afem Syko DJ Football Justin Jay Paralich Zorza",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/05/2much-2nd-birthday-afem-syko-dj-football-justin-jay-paralich-zorza",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5896615d1452bb012ceb2ce06bcddeb3a99e1db1-1398x786.png"
+  },
+  {
     "id": "34b275f23714be57",
     "artist": "Absolem",
     "date": "2026-12-05T20:00:00",
@@ -2038,6 +2038,18 @@
     "source": "alhambra-paris",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://www.alhambra-paris.com/files/125/2609231148170.png"
+  },
+  {
+    "id": "04b26c65577574c4",
+    "artist": "Ben Plg",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/05/ben-plg",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2f675ea66d2a823b87dad3fc03db53b524c20184-1320x900.png"
   },
   {
     "id": "edfe098773329314",
@@ -2206,6 +2218,18 @@
     "source": "rock-school-barbey",
     "genre": "Reggae / Dub",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/b5f3874e4024fe700eed06fe790f6191f31f2fc6.png"
+  },
+  {
+    "id": "2e2bd0da17d4fa0d",
+    "artist": "Java Mcanuff",
+    "date": "2026-12-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/05/java-mcanuff",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/cd7822ac482d41594c8366b0dc51fe8ab6793efc-571x571.png"
   },
   {
     "id": "920fdabb662ff525",
@@ -2700,18 +2724,6 @@
     "image_url": null
   },
   {
-    "id": "e9ad14d73c41e5f5",
-    "artist": "Afem Syko + DJ Football + Justin Jay + Paralich + Zorza",
-    "date": "2026-12-05T23:55:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "13,70 €",
-    "url": "https://lebikini.com/2026/12/05/2much-2nd-birthday-afem-syko-dj-football-justin-jay-paralich-zorza",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5896615d1452bb012ceb2ce06bcddeb3a99e1db1-1398x786.png"
-  },
-  {
     "id": "9aea3413d780eace",
     "artist": "La Dancing",
     "date": "2026-12-05T23:55:00",
@@ -2904,10 +2916,10 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/dede-saint-prix-trianon.jpg"
   },
   {
-    "id": "9fc0e401e2bf8851",
-    "artist": "Giedré",
+    "id": "95877508524abefa",
+    "artist": "Giedre",
     "date": "2026-12-06T20:00:00",
-    "venue": "La Cabane",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2026/12/06/giedre-la-cabane",
@@ -3022,6 +3034,18 @@
     "source": "bataclan",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_1_39c99bf4d5.jpg"
+  },
+  {
+    "id": "cefad13bec92fb26",
+    "artist": "Wyld le Bikini Super Loto de Noel",
+    "date": "2026-12-06T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/06/wyld-le-bikini-super-loto-de-noel",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/3dcef3a4d9c74be589c1e857c7f038f9da1aa88b-1230x900.png"
   },
   {
     "id": "a6dfdb0cba051c87",
@@ -3180,18 +3204,6 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/00f8d591d581eaf24ed44f756fb604f9/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "434e1c8d0a040e08",
-    "artist": "Axel Bauer",
-    "date": "2026-12-08T19:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "30,50 €",
-    "url": "https://lebikini.com/2026/12/08/axel-bauer",
-    "source": "le-bikini",
-    "genre": "Rock",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/c78319cee07943b5e664c9ca14c4ea811f26f28b-1320x900.png"
-  },
-  {
     "id": "da1bdba8133edf42",
     "artist": "Minitel",
     "date": "2026-12-08T19:30:00",
@@ -3226,6 +3238,18 @@
     "source": "gaite-lyrique",
     "genre": "Pop",
     "image_url": "https://osuny-1b4da.kxcdn.com/iv1zylsrxa8hlkhndllkciaxipy4?width=1200&height=0&fit=inside&quality=80"
+  },
+  {
+    "id": "434e1c8d0a040e08",
+    "artist": "Axel Bauer",
+    "date": "2026-12-08T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/08/axel-bauer",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/c78319cee07943b5e664c9ca14c4ea811f26f28b-1320x900.png"
   },
   {
     "id": "6ab0d55099cf09cf",
@@ -3528,6 +3552,18 @@
     "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/119e0cf995184f398e99eaddf75c977c.full.image.jpg"
   },
   {
+    "id": "373385f572070677",
+    "artist": "Noam Sinseau",
+    "date": "2026-12-09T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/09/noam-sinseau",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2df0a7a181718f114a8bfc4e69abcb6684a87cfc-900x550.jpg"
+  },
+  {
     "id": "49c29a260684c078",
     "artist": "Nyokobop Festival | Tasha & Tracie | Deize Tigrona",
     "date": "2026-12-09T20:00:00",
@@ -3732,18 +3768,6 @@
     "image_url": "https://osuny-1b4da.kxcdn.com/sitz1xa7o46wmmvgypkahecb1j4v?width=1200&height=0&fit=inside&quality=80"
   },
   {
-    "id": "098b73157dd001b3",
-    "artist": "Camille",
-    "date": "2026-12-10T19:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "38 €",
-    "url": "https://lebikini.com/2026/12/10/camille",
-    "source": "le-bikini",
-    "genre": "Chanson",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/bfa1e0e6eb1bfdbd0c8c8c9760efcc39cc0fcb6f-4608x2592.jpg"
-  },
-  {
     "id": "c4ed82f6b7fa79a9",
     "artist": "Lakna",
     "date": "2026-12-10T19:30:00",
@@ -3778,6 +3802,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Bigflo_and_Oli_4351afc5cf.jpg"
+  },
+  {
+    "id": "098b73157dd001b3",
+    "artist": "Camille",
+    "date": "2026-12-10T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/10/camille",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/bfa1e0e6eb1bfdbd0c8c8c9760efcc39cc0fcb6f-4608x2592.jpg"
   },
   {
     "id": "c1afbeeff7912fbb",
@@ -4212,18 +4248,6 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/7e46bf54843f6e656004c6356a9943cc/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "a237649bdae2243a",
-    "artist": "Les Fatals Picards + Les Michels",
-    "date": "2026-12-11T19:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "30 €",
-    "url": "https://lebikini.com/2026/12/11/les-fatals-picards",
-    "source": "le-bikini",
-    "genre": "Rock",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7926a9c661955309abb9581e6dc0772594ab1ac5-1920x1080.jpg"
-  },
-  {
     "id": "91fa4b01711f2ae7",
     "artist": "Maddy Street",
     "date": "2026-12-11T19:30:00",
@@ -4342,6 +4366,18 @@
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/69b8586653ba5ca0cfbcdd0873dd2064/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "256855afc8776875",
+    "artist": "Fearz Karnage",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/11/fearz-karnage",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e1e9a24c75e1f58c5b4e192f764e875688e44107-1320x900.png"
   },
   {
     "id": "305f988b95eadb50",
@@ -4476,6 +4512,18 @@
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/11/rest-dcd0436e6b071af013b26c701ebe167c-jmmuomde.jpg"
   },
   {
+    "id": "c42d6c437f5adf98",
+    "artist": "La Navette",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/11/la-navette-club-du-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "3805a23310d1ebb5",
     "artist": "Les DJ Ont du Coeur",
     "date": "2026-12-11T20:00:00",
@@ -4486,6 +4534,18 @@
     "source": "le-cri-art",
     "genre": "Rock",
     "image_url": "https://www.cri-art.fr/wp-content/uploads/2025/03/les-dj-ont-du-coeur-1920-800.webp"
+  },
+  {
+    "id": "c3c2a330012b5c55",
+    "artist": "Les Fatals Picards",
+    "date": "2026-12-11T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/11/les-fatals-picards",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7926a9c661955309abb9581e6dc0772594ab1ac5-1920x1080.jpg"
   },
   {
     "id": "6693102e6f098712",
@@ -4836,18 +4896,6 @@
     "image_url": null
   },
   {
-    "id": "8d782d84ff31f282",
-    "artist": "Sickmode + Kenai + Schlot + Stv + Micella",
-    "date": "2026-12-11T23:55:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "25,70 €",
-    "url": "https://lebikini.com/2026/12/11/fearz-karnage",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e1e9a24c75e1f58c5b4e192f764e875688e44107-1320x900.png"
-  },
-  {
     "id": "bc6b4ea5de3d37f2",
     "artist": "Don't Tell Mum!",
     "date": "2026-12-12T00:00:00",
@@ -4870,18 +4918,6 @@
     "source": "seine-musicale",
     "genre": "Chanson",
     "image_url": null
-  },
-  {
-    "id": "ac2cd7481432ba96",
-    "artist": "Echos & Merveilles Festival",
-    "date": "2026-12-12T17:00:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "49,80 €",
-    "url": "https://lebikini.com/2026/12/12/echos-and-merveilles-festival-soiree-solidaire",
-    "source": "le-bikini",
-    "genre": "Folk / Monde",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ba1a737153ea2452d1765945fadc05e3a118d48f-1320x900.png"
   },
   {
     "id": "869b092c02617c65",
@@ -5124,6 +5160,18 @@
     "image_url": "https://leclubrodez.com/wp-content/uploads/2026/06/Publication-Instagram-11.png"
   },
   {
+    "id": "0348b58b1c032631",
+    "artist": "Critical Sound Kasra Waeys Gino Fade Black Visla",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/12/critical-sound-kasra-waeys-gino-fade-black-visla",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/4aa9583c623f01b5ad6e06c41cad57da193ba082-1320x900.jpg"
+  },
+  {
     "id": "9816bdb7c0095732",
     "artist": "Dubstation #83",
     "date": "2026-12-12T20:00:00",
@@ -5134,6 +5182,18 @@
     "source": "le-trabendo",
     "genre": "Reggae / Dub",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-21.jpg"
+  },
+  {
+    "id": "b408518e731de028",
+    "artist": "Echos and Merveilles Festival Soiree Solidaire",
+    "date": "2026-12-12T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/12/echos-and-merveilles-festival-soiree-solidaire",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ba1a737153ea2452d1765945fadc05e3a118d48f-1320x900.png"
   },
   {
     "id": "0f6f9991dda33a9d",
@@ -5568,18 +5628,6 @@
     "image_url": null
   },
   {
-    "id": "2cae618cefe01683",
-    "artist": "Kasra + Waeys + Gino + Fade Black + Visla",
-    "date": "2026-12-12T23:55:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "18,50 €",
-    "url": "https://lebikini.com/2026/12/12/critical-sound-kasra-waeys-gino-fade-black-visla",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/4aa9583c623f01b5ad6e06c41cad57da193ba082-1320x900.jpg"
-  },
-  {
     "id": "98cb861bd18f7587",
     "artist": "La Dancing",
     "date": "2026-12-12T23:55:00",
@@ -5614,18 +5662,6 @@
     "source": "interference-balma",
     "genre": "Électro",
     "image_url": "https://static.interference-toulouse.fr/event_covers/440_landscape_700x350.jpg?v=2"
-  },
-  {
-    "id": "384059d30f02663d",
-    "artist": "La Gayguette de Noël",
-    "date": "2026-12-13T14:00:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "10 €",
-    "url": "https://lebikini.com/2026/12/13/la-gayguette-de-noel",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/15165f58ff35df0647c2009bb543593b1b467ed2-1320x900.jpg"
   },
   {
     "id": "6466fff7de58eda4",
@@ -5746,6 +5782,18 @@
     "source": "arkea-arena",
     "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_kpop_Forever_b7ed59abbf.jpg"
+  },
+  {
+    "id": "384059d30f02663d",
+    "artist": "La Gayguette de Noel",
+    "date": "2026-12-13T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/13/la-gayguette-de-noel",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/15165f58ff35df0647c2009bb543593b1b467ed2-1320x900.jpg"
   },
   {
     "id": "d2352dcf8c90da7f",
@@ -6612,6 +6660,18 @@
     "image_url": null
   },
   {
+    "id": "9c9149cc5b6070f6",
+    "artist": "Soiree 2000 vs 2010",
+    "date": "2026-12-17T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/17/soiree-2000-vs-2010",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f27f28a3b0a1b3b974666e89097caca1720bc1ef-1320x900.png"
+  },
+  {
     "id": "cde140b419a1917e",
     "artist": "Sophie Shiran Etc et Secnd Self",
     "date": "2026-12-17T20:00:00",
@@ -6708,18 +6768,6 @@
     "image_url": null
   },
   {
-    "id": "9c9149cc5b6070f6",
-    "artist": "Soirée 2000 vs 2010",
-    "date": "2026-12-17T22:00:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "7,50 €",
-    "url": "https://lebikini.com/2026/12/17/soiree-2000-vs-2010",
-    "source": "le-bikini",
-    "genre": "Pop",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f27f28a3b0a1b3b974666e89097caca1720bc1ef-1320x900.png"
-  },
-  {
     "id": "48065c5fb65fc144",
     "artist": "Mush",
     "date": "2026-12-18T00:00:00",
@@ -6814,18 +6862,6 @@
     "source": "la-maroquinerie",
     "genre": "Reggae / Dub",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a23d9a4a54f54385075d43ca44b5fc4e/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "0fa8d7ca51d9495d",
-    "artist": "La Rvfleuze + Shippeur",
-    "date": "2026-12-18T19:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "36 €",
-    "url": "https://lebikini.com/2026/12/18/la-rvfleuze",
-    "source": "le-bikini",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5996ed2fc8881ee258277125d996e93256b0cba8-1320x900.png"
   },
   {
     "id": "abf6a535795da648",
@@ -6960,6 +6996,18 @@
     "image_url": null
   },
   {
+    "id": "8f3fe3d35d3b9c9f",
+    "artist": "La Navette",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/18/la-navette-club-du-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "475c867b3a79a606",
     "artist": "La Prochaine Fois Que Tu Mordras la Poussiere",
     "date": "2026-12-18T20:00:00",
@@ -6970,6 +7018,30 @@
     "source": "le-trianon",
     "genre": null,
     "image_url": "https://www.letrianon.fr/wp-content/uploads/la-prochaine-fois-que-tu-morderas-la-poussiere-trianon.jpg"
+  },
+  {
+    "id": "3eedbc9c3fa2af7d",
+    "artist": "La Qlub L Zwo Promis3 Belladonna Sohier",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/18/la-qlub-l-zwo-promis3-belladonna-sohier",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e19a78723c5101b56d7ebb1a3bdf9e867407cb6e-4404x3000.jpg"
+  },
+  {
+    "id": "3a1739dcf8d6c1ca",
+    "artist": "La Rvfleuze",
+    "date": "2026-12-18T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/18/la-rvfleuze",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5996ed2fc8881ee258277125d996e93256b0cba8-1320x900.png"
   },
   {
     "id": "7f97cc9bb16648fb",
@@ -7236,18 +7308,6 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a1620ffbee920b31c2500e7f125004f8/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "3e317af8ca18e124",
-    "artist": "L.zwo + Promis3 + Belladonna + Sohier",
-    "date": "2026-12-18T23:55:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "12 €",
-    "url": "https://lebikini.com/2026/12/18/la-qlub-l-zwo-promis3-belladonna-sohier",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e19a78723c5101b56d7ebb1a3bdf9e867407cb6e-4404x3000.jpg"
-  },
-  {
     "id": "686f18977403576a",
     "artist": "Plein Phare Inv. Reinier Zonneveld (4H Live)",
     "date": "2026-12-18T23:55:00",
@@ -7378,6 +7438,18 @@
     "source": "supersonic",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f692ad953c6d1cf2d43882721baba8da/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "16b918e02d1a8b13",
+    "artist": "Christmas Rave X Ritmo Fatale Kendal Vel Europe",
+    "date": "2026-12-19T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/19/christmas-rave-x-ritmo-fatale-kendal-vel-europe",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b7ba71f72d9f81430a92820d936653a433f4b4a3-7680x4320.png"
   },
   {
     "id": "909509944d1a6009",
@@ -7716,18 +7788,6 @@
     "image_url": "https://static.interference-toulouse.fr/event_covers/465_landscape_700x350.jpg?v=2"
   },
   {
-    "id": "e0afbc18335e2451",
-    "artist": "Kendal + Vel + Europe",
-    "date": "2026-12-19T23:55:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "12,50 €",
-    "url": "https://lebikini.com/2026/12/19/christmas-rave-x-ritmo-fatale-kendal-vel-europe",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b7ba71f72d9f81430a92820d936653a433f4b4a3-7680x4320.png"
-  },
-  {
     "id": "bff3de5e06f6b464",
     "artist": "Intégrale des Quatuors de Beethoven (5)",
     "date": "2026-12-20T11:00:00",
@@ -7750,18 +7810,6 @@
     "source": "philharmonie-1",
     "genre": "Folk / Monde",
     "image_url": null
-  },
-  {
-    "id": "e6a5902d2c43113f",
-    "artist": "Amor + Sowa + Miro + Ekiz + Félix + Sola + Ouass B2b Fasol",
-    "date": "2026-12-20T15:30:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "7,70 €",
-    "url": "https://lebikini.com/2026/12/20/biiig-sunday-is-back-amor-sowa-miro-ekiz-felix-sola-ouass-b2b-fasol",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b55103df0c437be2b8723944c8e3a762354c7338-1320x900.jpg"
   },
   {
     "id": "4a9ca19655db0f19",
@@ -7822,6 +7870,18 @@
     "source": "la-boule-noire",
     "genre": null,
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/09/1800X1800-3.jpg"
+  },
+  {
+    "id": "1b63b48fdfb8f6e8",
+    "artist": "Biiig Sunday Is Back Amor Sowa Miro Ekiz Felix Sola Ouass B2b Fasol",
+    "date": "2026-12-20T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/20/biiig-sunday-is-back-amor-sowa-miro-ekiz-felix-sola-ouass-b2b-fasol",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b55103df0c437be2b8723944c8e3a762354c7338-1320x900.jpg"
   },
   {
     "id": "2803e1ab72dd4cd1",
@@ -8304,6 +8364,18 @@
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/31-decembre-2026_Nouvel-An-Jazz-Swing_carre_1080x1080.jpg"
   },
   {
+    "id": "5ee494b99637bd27",
+    "artist": "Reveillon 44 Ans de Musique au Bikini",
+    "date": "2026-12-31T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2026/12/31/reveillon-44-ans-de-musique-au-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/9b2da14d8de7ac19fa1f6c280bab356829db6c36-1320x900.jpg"
+  },
+  {
     "id": "73396d8584955597",
     "artist": "Reveillon Rfx",
     "date": "2026-12-31T20:00:00",
@@ -8376,18 +8448,6 @@
     "image_url": null
   },
   {
-    "id": "5ee494b99637bd27",
-    "artist": "Réveillon : 44 Ans de Musique au Bikini",
-    "date": "2026-12-31T23:00:00",
-    "venue": "Le Bikini",
-    "city": "Ramonville-Saint-Agne",
-    "price": "20,50 € avec une conso",
-    "url": "https://lebikini.com/2026/12/31/reveillon-44-ans-de-musique-au-bikini",
-    "source": "le-bikini",
-    "genre": "Pop",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/9b2da14d8de7ac19fa1f6c280bab356829db6c36-1320x900.jpg"
-  },
-  {
     "id": "261e6ba3caf8eee1",
     "artist": "Cavalli Mongoli",
     "date": "2027-01-03T20:00:00",
@@ -8458,6 +8518,18 @@
     "source": "la-maroquinerie",
     "genre": "Chanson",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c9b8446abc85538c344e2dd665bb1a50/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "e719e32eb221358d",
+    "artist": "Ana Godefroy",
+    "date": "2027-01-06T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/06/ana-godefroy-la-cabane",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b3780b1d5e6ae3ea02be82b5a9d0c767172e40a5-1080x1080.jpg"
   },
   {
     "id": "7dea3359b31435ae",
@@ -8652,6 +8724,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/08/k-reen-cigale-650x650-1.jpg"
   },
   {
+    "id": "967eddde07a9d05b",
+    "artist": "La Navette",
+    "date": "2027-01-08T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/08/la-navette-club-du-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "b54a51655ee0d89f",
     "artist": "Noks X Blonk",
     "date": "2027-01-08T20:00:00",
@@ -8722,6 +8806,18 @@
     "source": "grand-rex",
     "genre": "Rock",
     "image_url": "http://www.legrandrex.com/images/evenements/SoFloydGrandRex700x900px002.jpg"
+  },
+  {
+    "id": "df6986a358f50097",
+    "artist": "Toulouse Massive 2027",
+    "date": "2027-01-08T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/08/toulouse-massive-2027",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/a1a73c9118fd86bf37f0bac8dab0422aade489ae-1320x900.jpg"
   },
   {
     "id": "01dcc8b14a9ff4a4",
@@ -8916,6 +9012,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/091d40f786e8d7bdde12990e3163d154/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "6fe14e2ccc91b0ff",
+    "artist": "Jersey",
+    "date": "2027-01-09T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/09/jersey",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/732467fb26c9ed1868740816c870864b18a36edc-1920x1050.png"
+  },
+  {
     "id": "3ea2f5bccfca6922",
     "artist": "Lacchesi & Mac Declos",
     "date": "2027-01-09T20:00:00",
@@ -8950,6 +9058,18 @@
     "source": "la-marbrerie",
     "genre": "Reggae / Dub",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/07/PSP4.png"
+  },
+  {
+    "id": "a59bf9e1f162d14b",
+    "artist": "Return Davyboi Antonym Felinae Revex",
+    "date": "2027-01-09T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/09/return-davyboi-antonym-felinae-revex",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/89f26e5bcf2ac6cc8f52e41a10aeb4533d188e41-1320x900.png"
   },
   {
     "id": "b1f4f58071fb53b2",
@@ -9324,6 +9444,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/df64ca147c6346ccff3d0260cd9ce5a7/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "9131c2ea60a47555",
+    "artist": "La Rue Ketanou",
+    "date": "2027-01-14T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/14/la-rue-ketanou",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6f1e35f5e27b7280a45fe88ed93bebde2270f14a-1320x900.png"
+  },
+  {
     "id": "a58568435138b4ce",
     "artist": "Slow Mass + Outlander + Youth Opportunities",
     "date": "2027-01-14T20:00:00",
@@ -9504,6 +9636,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69416bab4d646753986200.jpg"
   },
   {
+    "id": "58e97d447ff98e5c",
+    "artist": "La Navette",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/15/la-navette-club-du-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "81d68ae21e535dce",
     "artist": "La Rue Kétanou",
     "date": "2027-01-15T20:00:00",
@@ -9550,6 +9694,30 @@
     "source": "atabal-biarritz",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/svinkels-family-friends-atabal-concert-biarritz.jpg"
+  },
+  {
+    "id": "b0113c1fccc8c8cb",
+    "artist": "Vertiges 2 Pass 2 Jours Ax les Thermes",
+    "date": "2027-01-15T20:00:00",
+    "venue": "ax les thermes",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/15/vertiges-2-pass-2-jours-ax-les-thermes",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/d68a223cab3478c72ec4601e667c56799a5a4f3e-1320x900.jpg"
+  },
+  {
+    "id": "ffea85fea45a6a37",
+    "artist": "Vertiges 2 Pass Vendredi Furax Barbarossa Alpha Steppa DJ Hype 10Vers Big Ass Cat Shahzen Ax les Thermes",
+    "date": "2027-01-15T20:00:00",
+    "venue": "ax les thermes",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/15/vertiges-2-pass-vendredi-furax-barbarossa-alpha-steppa-dj-hype-10vers-big-ass-cat-shahzen-ax-les-thermes",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b744110350827a3bee10f203e1ec9bd85a2f61cc-1320x900.jpg"
   },
   {
     "id": "7e166aea71a8eb5b",
@@ -9792,6 +9960,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/photo_1920x1080_0_a95cb01ca5.jpg"
   },
   {
+    "id": "f759c6433169ce72",
+    "artist": "Manigance Club 13 Duno Lisa More Notinbed Recklessboise",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/16/manigance-club-13-duno-lisa-more-notinbed-recklessboise",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5d47b7f4ad4f1ad77d8457710faeb3645844fec8-1320x900.png"
+  },
+  {
     "id": "908f6da601f46b91",
     "artist": "Motocultor Across Europ Tour",
     "date": "2027-01-16T20:00:00",
@@ -9850,6 +10030,30 @@
     "source": "le-chinois",
     "genre": "Folk / Monde",
     "image_url": null
+  },
+  {
+    "id": "5c01f1475416b4d0",
+    "artist": "Vertiges 2 Pass Samedi Cassie Raptor Durdenhauer B2b Eshka Mezigue B2b Mad Rey Rebequita Figue B2b DJ Vafanculo Tunnel Ax les Thermes",
+    "date": "2027-01-16T20:00:00",
+    "venue": "ax les thermes",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/16/vertiges-2-pass-samedi-cassie-raptor-durdenhauer-b2b-eshka-mezigue-b2b-mad-rey-rebequita-figue-b2b-dj-vafanculo-tunnel-ax-les-thermes",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/3b2ddaf46d84175851467cdb0a1abb6a9e8e0e7c-1320x900.jpg"
+  },
+  {
+    "id": "ab8dcd751edff210",
+    "artist": "Zaoui",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/16/zaoui",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/599ae7f0fd9d461117f4009171dec769fe0cbf87-1320x900.png"
   },
   {
     "id": "dba66867a0030135",
@@ -10488,6 +10692,42 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_462276cba5.jpg"
   },
   {
+    "id": "ad962d818bf21033",
+    "artist": "Izia",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/22/izia",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/77498665c2a31ef083d7ab86b506477cfa88c4fe-1320x900.png"
+  },
+  {
+    "id": "2ac05b90fe6c9b15",
+    "artist": "Karnage X Wolf City Hysta Akira Drokz Kronos Bianka Emberline",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/22/karnage-x-wolf-city-hysta-akira-drokz-kronos-bianka-emberline",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/41e01fd2ef4d878ca677a0c2bfd7db13a44ea659-1320x900.jpg"
+  },
+  {
+    "id": "b8b7d292f8303513",
+    "artist": "La Navette",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/22/la-navette-club-du-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "a29bb3a026c40110",
     "artist": "Madam + Violent Sadie Mode + Pussy Miel",
     "date": "2027-01-22T20:00:00",
@@ -10522,6 +10762,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/cf3131cc886d2466c43ea7eb0193fa0f/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "ac21e01d00b12a8d",
+    "artist": "Spicy Box",
+    "date": "2027-01-22T20:00:00",
+    "venue": "le rex",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/22/spicy-box-le-rex",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7090cec5b2c4b6c740aa758cf9e4814ac9f100a8-800x500.webp"
   },
   {
     "id": "80e6451e5141ade0",
@@ -10752,6 +11004,18 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/wampas-trianon.jpg"
   },
   {
+    "id": "ae2b270aa167dafa",
+    "artist": "Marguerite",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/23/marguerite",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/abca9dd91361919cd7c5a2383c6784e323f4e3ad-1320x900.png"
+  },
+  {
     "id": "b077c41b9720e68a",
     "artist": "Pi Ja Ma",
     "date": "2027-01-23T20:00:00",
@@ -10762,6 +11026,18 @@
     "source": "le-sonambule",
     "genre": "Pop",
     "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/PORTRAITS-CROISES_Morgane-Guilbaud-026.jpeg"
+  },
+  {
+    "id": "d352d2c8aaae0b57",
+    "artist": "Reevolt Aerea Live Shdw Equae",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/23/reevolt-aerea-live-shdw-equae",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f219da9eab8579f1205ad52a23de2a68cb1148cf-1920x1080.png"
   },
   {
     "id": "8bb973ec02b6d1c9",
@@ -11232,6 +11508,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/07/Image-site-Trabendo-1.jpg"
   },
   {
+    "id": "c400c19a285f891d",
+    "artist": "Thylacine",
+    "date": "2027-01-27T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/27/thylacine",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6890014f3eadf6e9c1f1fe1780267ced0582f21b-1080x737.jpg"
+  },
+  {
     "id": "eb418da7f0c38b5e",
     "artist": "Jerron Paxton",
     "date": "2027-01-27T20:30:00",
@@ -11364,6 +11652,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69fb1c761c600196610016.jpg"
   },
   {
+    "id": "07d6718085ffccf7",
+    "artist": "Thylacine",
+    "date": "2027-01-28T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/28/thylacine",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6d53753c2a08362b7d8eff1d59d87f8a4343e40a-1080x737.jpg"
+  },
+  {
     "id": "99460cffc5d71be2",
     "artist": "Zed Yun Pavarotti",
     "date": "2027-01-28T20:00:00",
@@ -11436,6 +11736,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/05/Image-site-Trabendo-3.png"
   },
   {
+    "id": "49005443e3327a13",
+    "artist": "Electric Callboy",
+    "date": "2027-01-29T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/29/electric-callboy",
+    "source": "le-bikini",
+    "genre": "Metal",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/51af3ac80a9083e240dee821aeb6b168686b3148-2400x1364.jpg"
+  },
+  {
     "id": "3ab4cfa4c71b756f",
     "artist": "Gauvain Sers",
     "date": "2027-01-29T20:00:00",
@@ -11484,6 +11796,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3f06bc14343fcf3cee58a4daa86b39b4/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "b7420218787cce92",
+    "artist": "Kid Francescoli",
+    "date": "2027-01-29T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/29/kid-francescoli",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/d412bbcb5c0ed448e63a3d72f5e68f72851569c4-1320x900.png"
+  },
+  {
     "id": "700681258690f265",
     "artist": "Kolinga",
     "date": "2027-01-29T20:00:00",
@@ -11496,6 +11820,18 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/06/kolinga-26-atabal-concert-biarritz.jpg"
   },
   {
+    "id": "8439ffcb6b870d67",
+    "artist": "La Navette",
+    "date": "2027-01-29T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/29/la-navette-club-du-bikini",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": null
+  },
+  {
     "id": "dfa06140df83614c",
     "artist": "Laurent Voulzy",
     "date": "2027-01-29T20:00:00",
@@ -11506,6 +11842,18 @@
     "source": "grand-rex",
     "genre": "Chanson",
     "image_url": "http://www.legrandrex.com/images/evenements/REXAFFICHE.jpg"
+  },
+  {
+    "id": "baad398b705c69ca",
+    "artist": "Meet the Beat Vermont Z Cat Electric Universe Hu Bee Varanoi",
+    "date": "2027-01-29T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/29/meet-the-beat-vermont-z-cat-electric-universe-hu-bee-varanoi",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e6c90afc11a06b304f0c907e20832af40e41b451-6751x4604.jpg"
   },
   {
     "id": "9ba18719882574ab",
@@ -11652,6 +12000,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3971753cf9af6ea573cc725f00e2fbd7/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "5c357b4c1f4bd81c",
+    "artist": "2Much Presents DJ Schnake All Night Long",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/30/2much-presents-dj-schnake-all-night-long",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/9e6bbb05097df5f5e1c5e1913dacb76cc75867f1-1398x786.jpg"
+  },
+  {
     "id": "b91ece30cea7c4df",
     "artist": "Acid Arab",
     "date": "2027-01-30T20:00:00",
@@ -11662,6 +12022,18 @@
     "source": "zenith-paris",
     "genre": "Électro",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69ef3462339b6876777450.jpg"
+  },
+  {
+    "id": "7f37cc4d90b087bf",
+    "artist": "Adele Castillon",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/30/adele-castillon",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/0818112db36adc3d63eb8e57df2be84ebb6a867b-1920x1080.png"
   },
   {
     "id": "688f7cc62f822727",
@@ -11770,6 +12142,18 @@
     "source": "la-cabane-toulouse",
     "genre": null,
     "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/e8871abd529c5254d8a4da12bd32d9abc1f4eded.jpg"
+  },
+  {
+    "id": "b7808f574a8b756b",
+    "artist": "Le Filip",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/30/le-filip-la-cabane",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/71ebe5e11b35ba5f942ff0dae6af2acd09aec256-540x540.jpg"
   },
   {
     "id": "8eec1a7151a1b3a4",
@@ -12288,6 +12672,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4f18f0923511317aa165a785833e0895/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "f0878ebc2577a498",
+    "artist": "Feldup and the Showerheads",
+    "date": "2027-02-04T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/04/feldup-and-the-showerheads",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5d5cda22b7115d39b1721462e5b1f1f757f9cb39-1320x900.png"
+  },
+  {
     "id": "5f572c0f917a0a5e",
     "artist": "Kissed",
     "date": "2027-02-04T20:00:00",
@@ -12492,6 +12888,18 @@
     "image_url": "https://files.offi.fr/programmation/3308666/images/1000/f92d991a738bb8be5553af276ba5cfa4.jpg"
   },
   {
+    "id": "b37f9e58e31f9011",
+    "artist": "Pierre de Maere",
+    "date": "2027-02-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/05/pierre-de-maere",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/1280e58bbbd955ab6bdb791160d730fd82733d36-4000x2250.png"
+  },
+  {
     "id": "93e5a7c2e94c8a29",
     "artist": "Sinik",
     "date": "2027-02-05T20:00:00",
@@ -12514,6 +12922,18 @@
     "source": "le-trianon",
     "genre": "Rock",
     "image_url": "https://www.letrianon.fr/wp-content/uploads/the-last-internationnale-elysee-montmartre.jpg"
+  },
+  {
+    "id": "11344377c94e25c2",
+    "artist": "The Lost Island Evil Grimace vs Paul Seul Manu le Malin vs Rabbeat Drymk Urumi M a",
+    "date": "2027-02-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/05/the-lost-island-evil-grimace-vs-paul-seul-manu-le-malin-vs-rabbeat-drymk-urumi-m-a",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6d65bdbcac6ef689e632158573e101a8727bca57-1320x900.png"
   },
   {
     "id": "b4fc3e5cb7bc04f0",
@@ -13128,6 +13548,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/b5d14dd6d684e10dd7ef4a842c9ac58b/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "742304b86a80fc15",
+    "artist": "Jazzy Bazz",
+    "date": "2027-02-10T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/10/jazzy-bazz",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/1185a921a9336c31b09bae00dce9a89926f1063f-1320x900.png"
+  },
+  {
     "id": "79c5d4205aea756b",
     "artist": "Jeanjass",
     "date": "2027-02-10T20:00:00",
@@ -13282,6 +13714,18 @@
     "source": "philharmonie-1",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "7a4852fa5890f1b7",
+    "artist": "Ugly Kid Joe",
+    "date": "2027-02-11T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/11/ugly-kid-joe",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e19308bea6127c8bec9c793733eb432658329939-1320x900.png"
   },
   {
     "id": "db3d22efb4be0c10",
@@ -13464,6 +13908,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo-10.jpg"
   },
   {
+    "id": "69f7a32638b3d560",
+    "artist": "NTO",
+    "date": "2027-02-12T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/12/nto",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/a8f1185c416f0292a8b5d9cda65067d002cebb03-1919x1005.jpg"
+  },
+  {
     "id": "50ebd62bbcdf565b",
     "artist": "Shred Fest",
     "date": "2027-02-12T20:00:00",
@@ -13546,6 +14002,18 @@
     "source": "le-rex-toulouse",
     "genre": "Rock",
     "image_url": "https://www.alhambra-paris.com/files/125/2605041636010.jpg"
+  },
+  {
+    "id": "f996972caccf1a4a",
+    "artist": "Acid Arab",
+    "date": "2027-02-13T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/13/acid-arab",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7c5374decf308e30f5588bb72d78e9846b7b90fa-1320x900.png"
   },
   {
     "id": "7d28b0a1faf61302",
@@ -14016,6 +14484,18 @@
     "image_url": "https://files.offi.fr/programmation/3265714/images/1000/2f58745cb724968a46e2dfa605a132b9.jpg"
   },
   {
+    "id": "6ab40f5a75c85c1a",
+    "artist": "Ino Casablanca",
+    "date": "2027-02-17T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/17/ino-casablanca",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/bcab5dbdb35c185920a6bff56f4053a2d91603bb-1350x900.png"
+  },
+  {
     "id": "85159e8247592ed9",
     "artist": "Zed Yun Pavarotti",
     "date": "2027-02-17T20:00:00",
@@ -14098,6 +14578,18 @@
     "source": "le-trabendo",
     "genre": "Rock",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo-9.jpg"
+  },
+  {
+    "id": "83d4ed2447b5d21e",
+    "artist": "Ino Casablanca",
+    "date": "2027-02-18T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/18/ino-casablanca",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/bcab5dbdb35c185920a6bff56f4053a2d91603bb-1350x900.png"
   },
   {
     "id": "7d11a38f14611a46",
@@ -14280,6 +14772,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/85828e27e4072fd3947647d573c16ab6/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "9ab4dd3645788e6d",
+    "artist": "Kemmler",
+    "date": "2027-02-19T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/19/kemmler",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/3eb16a9f54b306a46322eefaca66ad48552725ae-572x572.png"
+  },
+  {
     "id": "263214d4058fad23",
     "artist": "Les Ramoneurs de Menhirs",
     "date": "2027-02-19T20:00:00",
@@ -14400,6 +14904,18 @@
     "image_url": "https://www.cri-art.fr/wp-content/uploads/2026/11/telling-lies-1920-800.webp"
   },
   {
+    "id": "dd5272cd1176c038",
+    "artist": "Worakls Presente Ouverture Ekaterina Shelehova Antonin Winter",
+    "date": "2027-02-19T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/19/worakls-presente-ouverture-ekaterina-shelehova-antonin-winter",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/a78eb5655d9cb649bea5e86519292000b901e096-1320x900.png"
+  },
+  {
     "id": "b60f2050baef14d0",
     "artist": "Atlantic",
     "date": "2027-02-20T15:00:00",
@@ -14422,6 +14938,18 @@
     "source": "la-maroquinerie",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4b0442076d1ad1d8b4b3dfdc303bb2a9/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "ee6a10b3a709b7c8",
+    "artist": "Aupinard",
+    "date": "2027-02-20T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/20/aupinard",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6adbc4afd3a5b6d32210f49703d341740a012fd9-1920x1080.png"
   },
   {
     "id": "eaeb1b341858545f",
@@ -14494,6 +15022,18 @@
     "source": "la-cigale",
     "genre": "Électro",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/1_1_klang_press-scaled.jpg"
+  },
+  {
+    "id": "584657f9e86d745b",
+    "artist": "Lb Aka Labat Curated Tour Olympe4000 B2b Thelma",
+    "date": "2027-02-20T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/20/lb-aka-labat-curated-tour-olympe4000-b2b-thelma",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/697e2cfa21985ae40e5720ad41eeafc01eb2fc93-1320x900.jpg"
   },
   {
     "id": "eb47cc3b181c6e36",
@@ -15000,6 +15540,18 @@
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-02-25-noepreszow.webp"
   },
   {
+    "id": "7a2012efe57aa7ec",
+    "artist": "Paolo",
+    "date": "2027-02-25T20:00:00",
+    "venue": "le rex",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/25/paolo-le-rex",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/299c0cbbfb554fac0703633a73ad0622951c85f0-1320x900.png"
+  },
+  {
     "id": "7f31de10740ae512",
     "artist": "Wishy",
     "date": "2027-02-25T20:00:00",
@@ -15096,6 +15648,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-8.jpg"
   },
   {
+    "id": "f6f2e40c1faefa53",
+    "artist": "Eihwar",
+    "date": "2027-02-26T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/26/eihwar",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/c04ee9fbe1cbb04733184dfade6453af8bac0794-1920x1080.png"
+  },
+  {
     "id": "e38ac125e7f9a648",
     "artist": "Elvett « Release-Party »",
     "date": "2027-02-26T20:00:00",
@@ -15166,6 +15730,30 @@
     "source": "accor-arena",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3399157/images/1000/e794c0d2dbe4934986fc314843524e8f.jpg"
+  },
+  {
+    "id": "29149a4bea508b00",
+    "artist": "Kid Wise",
+    "date": "2027-02-26T20:00:00",
+    "venue": "le metronum",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/26/kid-wise-le-metronum",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/06058654a3b3ec9af4a3fc328fe96f61f3214b42-532x538.png"
+  },
+  {
+    "id": "ba1a2252317e78e4",
+    "artist": "Koalition Acid Edition Amygalda Dica Gea Laton Raver Yes Didier Sinay",
+    "date": "2027-02-26T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/26/koalition-acid-edition-amygalda-dica-gea-laton-raver-yes-didier-sinay",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/62e71f9673c8a675f02789bcf28ca474b6c53432-1320x900.png"
   },
   {
     "id": "c7ae82b3dc168b85",
@@ -15298,6 +15886,18 @@
     "source": "rocksane-bergerac",
     "genre": "Pop",
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/5ed5a6944a6fa74b91381bdf1a165212fbc5d01e.jpg"
+  },
+  {
+    "id": "fa3a89039a392c0e",
+    "artist": "Cult of Luna Bruit Youth Code",
+    "date": "2027-02-27T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/27/cult-of-luna-bruit-youth-code",
+    "source": "le-bikini",
+    "genre": "Metal",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ad117b6fa50ad6ba9ec0d97a874fc23fbae36de3-1320x900.png"
   },
   {
     "id": "b6a71bdf06477293",
@@ -15526,6 +16126,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": null
+  },
+  {
+    "id": "a22fcbbe36974add",
+    "artist": "Tribute to Naaman",
+    "date": "2027-02-28T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/28/tribute-to-naaman",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/86dfa11e20c37ac889266e95299f7d3877de254d-1320x900.png"
   },
   {
     "id": "1c37a379e4d7eef0",
@@ -15768,6 +16380,18 @@
     "image_url": "https://files.offi.fr/programmation/3308668/images/1000/fc664a8a936e3bf20dfc4a31918247b4.jpg"
   },
   {
+    "id": "932f2c22d8e635b4",
+    "artist": "Mathilde",
+    "date": "2027-03-03T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/03/mathilde",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6c6672f3cfe29b0d28fd80627c64893a859040fa-2434x1660.png"
+  },
+  {
     "id": "539d59eb0e20eb72",
     "artist": "Pagans X Hart Brut",
     "date": "2027-03-03T20:00:00",
@@ -15924,6 +16548,18 @@
     "image_url": "https://files.offi.fr/programmation/3360149/images/1000/ac57e5e6423a2d1f3e227e508dc23c66.jpg"
   },
   {
+    "id": "26170c68d21b0485",
+    "artist": "Sam Sauvage",
+    "date": "2027-03-04T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/04/sam-sauvage",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ab8bf5502b83cd8be44a68fa0a2614a0b621a0ae-1320x900.png"
+  },
+  {
     "id": "8ef975e8546ea075",
     "artist": "Sourdure + 1ère Partie",
     "date": "2027-03-04T20:00:00",
@@ -15984,6 +16620,18 @@
     "image_url": null
   },
   {
+    "id": "85e2280800d915cf",
+    "artist": "Billx",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/05/billx",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/bb6e55735ac9dbed761900cda8a6c862423ba884-1080x1350.png"
+  },
+  {
     "id": "2ff395ba6237650c",
     "artist": "Chris Hopkins Meets the Young Lions",
     "date": "2027-03-05T20:00:00",
@@ -16020,6 +16668,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/09/Image-site-Trabendo-1.png"
   },
   {
+    "id": "7ff2fb0f1e504a30",
+    "artist": "Jahneration",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/05/jahneration",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/018c1f22bacd3a1f9cdc4595426bd7f70b858f8b-1320x900.png"
+  },
+  {
     "id": "3653df8518de8ef8",
     "artist": "Jeanjass",
     "date": "2027-03-05T20:00:00",
@@ -16030,6 +16690,18 @@
     "source": "la-cabane-toulouse",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/6181aec9cf79c492647e71d7f8cdc1cd20d68764.jpg"
+  },
+  {
+    "id": "427528c4b7f2c78c",
+    "artist": "Jeanjass",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/05/jeanjass-la-cabane",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/0cd39c912a81e8369b680bd6bd5b1d727ec17981-1079x1079.jpg"
   },
   {
     "id": "94793d63105d2760",
@@ -16284,6 +16956,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/01/loa@lacigale_650x650.jpeg"
   },
   {
+    "id": "c233bb2834be6925",
+    "artist": "Loic Nottet",
+    "date": "2027-03-06T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/06/loic-nottet",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/46ca9ad85286c62786491f5cca7278d373a12904-2421x1517.png"
+  },
+  {
     "id": "bd42ef55fc3edd92",
     "artist": "Paris Classique",
     "date": "2027-03-06T20:00:00",
@@ -16498,6 +17182,18 @@
     "source": "la-cigale",
     "genre": "Rock",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/11/manoeuvre-650x650-1.jpg"
+  },
+  {
+    "id": "42b72a86e6a57cf9",
+    "artist": "Royal Blood",
+    "date": "2027-03-07T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/07/royal-blood",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2da8c9cf6205a2f6d38989c2bd8535cc7a1fe28c-1320x900.png"
   },
   {
     "id": "211183b85b55f7fc",
@@ -16834,6 +17530,18 @@
     "source": "point-ephemere",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/63ed40ab8588b44fb77fcd72a6510b09/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "1470574f2e2bb411",
+    "artist": "Teddybear",
+    "date": "2027-03-10T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/10/teddybear",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ff0a21a029f131e00730473a510866cbbb6212cc-1320x900.png"
   },
   {
     "id": "b92a207290c94bb2",
@@ -17316,6 +18024,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6abe2d27abfc5887948058.jpg"
   },
   {
+    "id": "daa8d766aa0462ef",
+    "artist": "Deluxe",
+    "date": "2027-03-13T20:00:00",
+    "venue": "zenith de toulouse",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/13/deluxe-zenith-de-toulouse",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/68debcef5980ca4b731d9a234af95fda398138a6-1080x1350.jpg"
+  },
+  {
     "id": "411caf939456cd77",
     "artist": "Duo, Trio & Co",
     "date": "2027-03-13T20:00:00",
@@ -17446,6 +18166,18 @@
     "source": "le-trianon",
     "genre": "Folk / Monde",
     "image_url": "https://www.letrianon.fr/wp-content/uploads/au-fil-des-voix-trianon-2.jpg"
+  },
+  {
+    "id": "9e5c4e17172cb124",
+    "artist": "Madam",
+    "date": "2027-03-13T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/13/madam",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/90f194f608a90e1463ce876c9d7cebd264a984ec-3337x2399.jpg"
   },
   {
     "id": "ecb0f7ae7cf27864",
@@ -17844,6 +18576,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/1080x1080-neutre.jpg"
   },
   {
+    "id": "2ad8e6b8b878e790",
+    "artist": "Makala",
+    "date": "2027-03-17T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/17/makala",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f51e0798b5ba90380683b7d06786957c7031d7a4-1320x900.png"
+  },
+  {
     "id": "3d074fb653e9cc5c",
     "artist": "Marguerite",
     "date": "2027-03-17T20:00:00",
@@ -17986,6 +18730,30 @@
     "source": "alhambra-paris",
     "genre": "Rock",
     "image_url": "https://www.alhambra-paris.com/files/125/2607021556560.png"
+  },
+  {
+    "id": "253b9822e0fe3f32",
+    "artist": "La Nuit du Printemps",
+    "date": "2027-03-18T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/18/la-nuit-du-printemps",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/278aba9cddc33bfc397c5c28bb37112523214ea2-1320x900.jpg"
+  },
+  {
+    "id": "092598f1c11e70bd",
+    "artist": "Skip the Use",
+    "date": "2027-03-18T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/18/skip-the-use",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/76a56988c91a4adf2b6a5309007f6bdbff4fb396-1920x1080.png"
   },
   {
     "id": "3e4e5b3cf2a4b4be",
@@ -18264,6 +19032,18 @@
     "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/Raul-Midon-Head-ShotK.Midon_.jpeg"
   },
   {
+    "id": "87ec560219d894b2",
+    "artist": "Vacra",
+    "date": "2027-03-19T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/19/vacra",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/9e6a9b5ee8a0957d2c41b548e9980f4c89bbdc73-1320x900.png"
+  },
+  {
     "id": "fe850af82a6b4c96",
     "artist": "Elliott Murphy & Band",
     "date": "2027-03-19T20:30:00",
@@ -18324,6 +19104,18 @@
     "image_url": "https://files.offi.fr/programmation/3225758/images/1000/e1d0537df2cf5439860add75491d350b.jpg"
   },
   {
+    "id": "249326b30fddbbfd",
+    "artist": "Carbonne",
+    "date": "2027-03-20T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/20/carbonne-la-cabane",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e7e9d0b866bce47adb37788119c072f68253f06d-1320x900.png"
+  },
+  {
     "id": "d41f625d00f2cac2",
     "artist": "Chaton",
     "date": "2027-03-20T20:00:00",
@@ -18346,6 +19138,18 @@
     "source": "elysee-montmartre",
     "genre": "Pop",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/colours-in-the-street-elysee-montmartre.jpg"
+  },
+  {
+    "id": "3b7d75b5d68ff660",
+    "artist": "Current93",
+    "date": "2027-03-20T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/20/current93",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/d7ce09991bd046a71fdf36ae2c95c6069e45801f-1920x1080.png"
   },
   {
     "id": "00e568de1f102754",
@@ -18624,6 +19428,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/07/Image-site-Trabendo.jpg"
   },
   {
+    "id": "d704942adb9aa84d",
+    "artist": "Die Arzte",
+    "date": "2027-03-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/22/die-arzte",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/59b8b44bbb210824965437f7cffd78ce6d5fc291-1320x900.png"
+  },
+  {
     "id": "de9658129040d643",
     "artist": "Emei",
     "date": "2027-03-22T20:00:00",
@@ -18862,6 +19678,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "78ba51fa2031eb0e",
+    "artist": "Eva",
+    "date": "2027-03-25T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/25/eva",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/8772a8a5accb12e95d18b39216c0f7b149131716-1320x900.png"
   },
   {
     "id": "bd72f94181f71eb0",
@@ -19116,6 +19944,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Ibrahim_Maalouf_6c019eb75d.jpg"
   },
   {
+    "id": "1a89eb8b3280cd97",
+    "artist": "Isaac Delusion",
+    "date": "2027-03-26T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/26/isaac-delusion",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2d3f7a3aef387710cd37004ed179975fee895656-1320x900.png"
+  },
+  {
     "id": "2ade0eda35e3e00d",
     "artist": "Jeanne Added",
     "date": "2027-03-26T20:00:00",
@@ -19198,6 +20038,18 @@
     "source": "les-docks-cahors",
     "genre": "Pop",
     "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/10/visuel-a-prioriser-1000x600.jpg"
+  },
+  {
+    "id": "03de6ec8095f18ee",
+    "artist": "Wamen",
+    "date": "2027-03-26T20:00:00",
+    "venue": "le rex",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/26/wamen-le-rex",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/741e28ea99e6527f92ca6896be0934a751b182d5-1320x900.png"
   },
   {
     "id": "990a7e3be4bd0bf0",
@@ -19306,6 +20158,18 @@
     "source": "zenith-paris",
     "genre": "Électro",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69e22f480608d078360656.png"
+  },
+  {
+    "id": "c011f56b93f81f9f",
+    "artist": "Jeanne Added",
+    "date": "2027-03-27T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/27/jeanne-added",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/81cb8478cc6330e50965109df96cd10902b33f6e-8256x5504.jpg"
   },
   {
     "id": "10ed6afc63f41c8f",
@@ -19450,6 +20314,18 @@
     "source": "adidas-arena",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/55521ba0a55a85f8e838078044b2079e/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "37c784f7bb676e5a",
+    "artist": "Hooverphonic",
+    "date": "2027-03-29T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/29/hooverphonic",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/399c8d5956bd4a32a7325c13e7962a2a914ed647-1046x1046.png"
   },
   {
     "id": "9e261ab2a0a761cd",
@@ -19618,6 +20494,18 @@
     "source": "philharmonie-2",
     "genre": null,
     "image_url": null
+  },
+  {
+    "id": "bfb1ff1a9707fb2e",
+    "artist": "Rodrigo Y Gabriela",
+    "date": "2027-03-31T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/31/rodrigo-y-gabriela",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f6d0f0f150f7cf4165cd8e8941da3275041defb0-1320x900.png"
   },
   {
     "id": "be99efd38821a7a0",
@@ -19846,6 +20734,18 @@
     "source": "olympia",
     "genre": "Reggae / Dub",
     "image_url": "https://files.offi.fr/programmation/3308672/images/1000/c2596a8eb22970ed59a1337f839b4a28.jpg"
+  },
+  {
+    "id": "1db112efb699260b",
+    "artist": "Keziah Jones",
+    "date": "2027-04-02T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/02/keziah-jones",
+    "source": "le-bikini",
+    "genre": "Jazz / Soul",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/cd8e67b9de3dd1aa5f5507939fe9a8bf5ccc1cb4-1920x1080.png"
   },
   {
     "id": "eee619d717c363c5",
@@ -20278,6 +21178,18 @@
     "source": "bataclan",
     "genre": "Pop",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_paris_jackson_b235d800a6.jpg"
+  },
+  {
+    "id": "4081082f2ca54546",
+    "artist": "Peter Hook and the Light a Joy Division Celebration",
+    "date": "2027-04-07T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/07/peter-hook-and-the-light-a-joy-division-celebration",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f06462b10d7bac634060680e5e4eb09f0e378603-1320x900.png"
   },
   {
     "id": "7bdc390a32db92ad",
@@ -20892,6 +21804,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/venue-website-e1789057810396.jpg"
   },
   {
+    "id": "6859c32a3ee7bf9b",
+    "artist": "Lou Sonata 3 Concert Dessine",
+    "date": "2027-04-13T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/13/lou-sonata-3-concert-dessine",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/86c28a175ceac0798bc639c2b9c786c904a9086e-1080x1080.png"
+  },
+  {
     "id": "565e313dff4018a8",
     "artist": "Crous en Scène",
     "date": "2027-04-14T19:00:00",
@@ -21156,6 +22080,18 @@
     "image_url": "https://www.billetweb.fr/files/page/thumb/diabolo-fraiz-nouveau-casino.jpg?v=1793792406"
   },
   {
+    "id": "6fe30725d598bbf8",
+    "artist": "Assassin",
+    "date": "2027-04-17T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/17/assassin",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/999a28f93443a7d092b308b423259652e5f4f332-1320x900.jpg"
+  },
+  {
     "id": "4fce57bd7d36df65",
     "artist": "Dubioza Kolektiv",
     "date": "2027-04-17T20:00:00",
@@ -21408,6 +22344,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ada1f306a86a547440450.jpg"
   },
   {
+    "id": "8357598d452eb9bc",
+    "artist": "Jain",
+    "date": "2027-04-21T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/21/jain",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/360c35bcf650a4e4745514759ab4a6bcb6d69620-1320x900.png"
+  },
+  {
     "id": "d3b78d32d052b420",
     "artist": "Juste Shani",
     "date": "2027-04-21T20:00:00",
@@ -21516,6 +22464,18 @@
     "image_url": "https://www.labellevilloise.com/uploads/2026/09/insta-768x960.png"
   },
   {
+    "id": "26c488bda4733216",
+    "artist": "Hippocampe Fou",
+    "date": "2027-04-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/22/hippocampe-fou-la-cabane",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/16f62aa2a16f00e4dd35e00ae7488fd298dd67ff-1920x1080.png"
+  },
+  {
     "id": "08fb036b5d8aba4b",
     "artist": "Hot Water Music",
     "date": "2027-04-22T20:00:00",
@@ -21526,6 +22486,18 @@
     "source": "backstage-btm",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c44b4633588d775a68f72f22074c80da/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "4d1e9a3fe578c2b1",
+    "artist": "Jain",
+    "date": "2027-04-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/22/jain",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/360c35bcf650a4e4745514759ab4a6bcb6d69620-1320x900.png"
   },
   {
     "id": "aacdf0f3486b1731",
@@ -22032,6 +23004,18 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2611271522060.png"
   },
   {
+    "id": "68fd9d40c60bc090",
+    "artist": "Dominique a",
+    "date": "2027-04-27T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/27/dominique-a",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/15627414a3fdb5828d3a803548cc017d8b5fc949-1320x900.png"
+  },
+  {
     "id": "8b66150c7d8c27ba",
     "artist": "Mdns",
     "date": "2027-04-27T20:00:00",
@@ -22104,6 +23088,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_d273c660d4.jpg"
   },
   {
+    "id": "38ea099dc1b992e6",
+    "artist": "Patrice",
+    "date": "2027-04-28T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/28/patrice",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/60d0efce6dc8eedd8745cead62dc051296248acd-1320x900.png"
+  },
+  {
     "id": "34aea61899fd06a9",
     "artist": "Witch Club Satan",
     "date": "2027-04-28T20:00:00",
@@ -22150,6 +23146,30 @@
     "source": "le-trabendo",
     "genre": "Pop",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/11/Image-site-Trabendo-9.jpg"
+  },
+  {
+    "id": "b1f28c107e9b5c0b",
+    "artist": "La Yegros",
+    "date": "2027-04-29T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/29/la-yegros",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5147a431c9f5118067f4b03098a3cb82e7f2b5f7-1320x900.png"
+  },
+  {
+    "id": "c038659c01b5ecc4",
+    "artist": "Mosimann",
+    "date": "2027-04-29T20:00:00",
+    "venue": "zenith toulouse metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/29/mosimann-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7469ec5ae247a94350f4594fd72dd2c13415e922-1320x900.png"
   },
   {
     "id": "ae828dc78499997b",
@@ -22572,6 +23592,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/11/anouk-©ghalia-kriaa-1080x1350-1-e1793724305808.jpg"
   },
   {
+    "id": "e75593a3afbed00f",
+    "artist": "Clara Yse",
+    "date": "2027-05-12T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/12/clara-yse",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/16a45e5bf2e69bd71598be5f380a2e439d9d5135-1320x900.png"
+  },
+  {
     "id": "5e4268a645f08d78",
     "artist": "James Marriott",
     "date": "2027-05-12T20:00:00",
@@ -22606,6 +23638,18 @@
     "source": "arkea-arena",
     "genre": "Électro",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Meute_New_0eb0e4e048.jpg"
+  },
+  {
+    "id": "4d58dd67dcf82bb9",
+    "artist": "Vitalic",
+    "date": "2027-05-13T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/13/vitalic",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/eae582a8fac7c6057c1a55cf63342f44addfd732-1320x900.png"
   },
   {
     "id": "b322671a6d84463e",
@@ -22740,6 +23784,18 @@
     "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/11/TMO_IG_PAULSMITH_PARIS-1.jpg"
   },
   {
+    "id": "744bb53af6518cfa",
+    "artist": "Sergent Garcia",
+    "date": "2027-05-15T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/15/sergent-garcia",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ebdcbb2142bc7120c70cdd61345a547a02a68dd3-1320x900.png"
+  },
+  {
     "id": "75576b8d857526b0",
     "artist": "Stratovarius",
     "date": "2027-05-15T20:00:00",
@@ -22762,6 +23818,18 @@
     "source": "elysee-montmartre",
     "genre": "Metal",
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/nevermore-square.jpg"
+  },
+  {
+    "id": "7a66c19a1bc26e50",
+    "artist": "The Cat Empire",
+    "date": "2027-05-17T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/17/the-cat-empire",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ddeecde569d96274d3e2a836777df84237368c6f-8256x5504.jpg"
   },
   {
     "id": "bc19a39395fdfbd9",
@@ -23076,6 +24144,18 @@
     "image_url": "https://www.victoire2.com/wp-content/uploads/2026/11/LaDameBlanche2026-Mane-1-scaled.jpg"
   },
   {
+    "id": "c79d9fefdb249749",
+    "artist": "Paul Personne and Jeremy Filsonne",
+    "date": "2027-05-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/22/paul-personne-and-jeremy-filsonne",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b367f9ee388c684290de7e8b38f5707bc63c4196-1320x900.png"
+  },
+  {
     "id": "26d9a9b41aca6cb0",
     "artist": "Sombr",
     "date": "2027-05-22T20:00:00",
@@ -23160,6 +24240,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-brakence.jpg"
   },
   {
+    "id": "7a2c76fd10c10a79",
+    "artist": "Noga Erez",
+    "date": "2027-05-24T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/24/noga-erez",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/56ebe02d2a451ab6624ca764c72bfa0519f1ce1b-1320x900.png"
+  },
+  {
     "id": "0b744ae1e01724b8",
     "artist": "Ana Carla Maza",
     "date": "2027-05-25T20:00:00",
@@ -23230,6 +24322,18 @@
     "source": "la-cigale",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/07/1080-x-1440.jpg"
+  },
+  {
+    "id": "ec1d3b037d481cee",
+    "artist": "Suzane",
+    "date": "2027-05-26T20:00:00",
+    "venue": "zenith toulouse metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/26/suzane-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f31050745d53b90f894fee4894abfb90a431241e-2000x2000.jpg"
   },
   {
     "id": "73561f017a77046c",
@@ -23628,6 +24732,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/547-field_illustration_id-1795448782.jpg?h=9eb0d413&itok=RNOSmvSQ"
   },
   {
+    "id": "d89c650fde3e34e2",
+    "artist": "Clinton Fearon",
+    "date": "2027-06-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/06/05/clinton-fearon",
+    "source": "le-bikini",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/956cdd30b0c830f4758e78021332ecac8dd0a609-1320x900.png"
+  },
+  {
     "id": "ffe882bd137745b4",
     "artist": "Kansas",
     "date": "2027-06-05T20:00:00",
@@ -23698,6 +24814,18 @@
     "source": "secret-place",
     "genre": "Rock",
     "image_url": "https://static.wixstatic.com/media/150e7c_8b61eb3b04034e7a93758894d771ae07~mv2.jpg/v1/fill/w_2500,h_2445,al_c/150e7c_8b61eb3b04034e7a93758894d771ae07~mv2.jpg"
+  },
+  {
+    "id": "1289fd27cf6b6bec",
+    "artist": "King Gizzard and the Lizard Wizard",
+    "date": "2027-06-08T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/06/08/king-gizzard-and-the-lizard-wizard",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7324eb6a891a158a99d89d1010918705392e2c67-8577x5724.jpg"
   },
   {
     "id": "8b4e8b0c0f75adcc",
@@ -23976,6 +25104,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a6fe34fc11601c27f31d86182ddc6eb4/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "d17907efe22bfd8f",
+    "artist": "Angus and Julia Stone",
+    "date": "2027-06-22T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/06/22/angus-and-julia-stone",
+    "source": "le-bikini",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/57ca10b4cdc91cd846da6d109481c2e50a651c12-1320x900.png"
+  },
+  {
     "id": "4388cec8c679b2d1",
     "artist": "Fun Radio Ibiza Experience",
     "date": "2027-06-24T19:00:00",
@@ -24034,6 +25174,18 @@
     "source": "olympia",
     "genre": "Folk / Monde",
     "image_url": "https://files.offi.fr/programmation/3371756/images/1000/11440bf2c09e4e496714ff5562d3203b.jpg"
+  },
+  {
+    "id": "7cf1d5559e2ffb7d",
+    "artist": "Beartooth Novelists Fit for a King Currents Gideon",
+    "date": "2027-06-29T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/06/29/beartooth-novelists-fit-for-a-king-currents-gideon",
+    "source": "le-bikini",
+    "genre": "Metal",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/475a7f94012ca5f2582a9b194ea05bfeb9b5f29a-1920x1080.png"
   },
   {
     "id": "2845d040bf4ee093",
@@ -24240,6 +25392,18 @@
     "image_url": "https://www.laryrock-festival.fr/laryrock_website/static/src/img/entree-web.jpg"
   },
   {
+    "id": "742558460456d808",
+    "artist": "Skillet",
+    "date": "2027-08-10T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/08/10/skillet",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f56521e30ec6c8ce200c875a1bfaebc72dbcf2ee-2048x2048.jpg"
+  },
+  {
     "id": "84feb8b818cea793",
     "artist": "Festival 666",
     "date": "2027-08-13T20:00:00",
@@ -24346,6 +25510,30 @@
     "source": "olympia",
     "genre": "Électro",
     "image_url": "https://files.offi.fr/programmation/3361832/images/1000/328a14133c31675160d3a28494c60df1.jpg"
+  },
+  {
+    "id": "644c4b207790c80b",
+    "artist": "Archive",
+    "date": "2027-09-20T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/09/20/archive",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/030c9aa4b64572c0496e6d76a61b56ddb97d05de-1320x900.png"
+  },
+  {
+    "id": "99afe1cb9f439058",
+    "artist": "Archive",
+    "date": "2027-09-21T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/09/21/archive",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/030c9aa4b64572c0496e6d76a61b56ddb97d05de-1320x900.png"
   },
   {
     "id": "f7a2c643aa604a1d",
@@ -24478,6 +25666,18 @@
     "source": "zenith-paris",
     "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab63d7025a0e810711775.jpg"
+  },
+  {
+    "id": "1df7f93d5638c52d",
+    "artist": "Dimension Bonus Roland Cristal",
+    "date": "2027-10-02T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/10/02/dimension-bonus-roland-cristal",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2bdcbc769ae4048d4e699deb4a10c18c7866af57-1320x900.png"
   },
   {
     "id": "a98d6e79e5f7aab9",
@@ -24960,6 +26160,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a9969cd85e40acafa8ce82fded7e3b97/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "5ea48fc01a29f526",
+    "artist": "Jesse",
+    "date": "2027-10-30T20:00:00",
+    "venue": "la halle aux grains",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/10/30/jesse-la-halle-aux-grains",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5d401f5ae8ba22de02d33c2bd21a4e8730bb895e-1320x900.png"
+  },
+  {
     "id": "72522e8441648e9c",
     "artist": "Lounis Ait Menguellet",
     "date": "2027-10-30T20:00:00",
@@ -25248,6 +26460,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-4-1024x1024.png"
   },
   {
+    "id": "81c5c640826e1012",
+    "artist": "Gael Faye",
+    "date": "2027-11-18T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/11/18/gael-faye",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/c216cd477ed5aa657608f48953eaea7aea4fb104-1440x700.jpg"
+  },
+  {
     "id": "80fa29e4790fd7ae",
     "artist": "Hoshi",
     "date": "2027-11-18T20:00:00",
@@ -25356,6 +26580,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/512-field_illustration_id-1781773519.jpg?h=c6151371&itok=Z-sITqlB"
   },
   {
+    "id": "a34abe05dcd31121",
+    "artist": "Izia",
+    "date": "2027-11-25T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/11/25/izia",
+    "source": "le-bikini",
+    "genre": "Rock",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/77498665c2a31ef083d7ab86b506477cfa88c4fe-1320x900.png"
+  },
+  {
     "id": "01bd3e2ce3e3467b",
     "artist": "Laura Cox",
     "date": "2027-11-25T20:00:00",
@@ -25414,6 +26650,18 @@
     "source": "accor-arena",
     "genre": "Chanson",
     "image_url": "https://files.offi.fr/programmation/3399169/images/1000/cbdbf8ad37970cfc9b653b03bc65f37a.jpg"
+  },
+  {
+    "id": "7951600954e7b1ed",
+    "artist": "Linlin",
+    "date": "2027-11-27T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/11/27/linlin",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6c17a379338a674600fc03c9b85a84b262ead72c-1320x900.png"
   },
   {
     "id": "420e133c09104332",
@@ -25488,6 +26736,18 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/blowsom-elysee-montmartre.jpg"
   },
   {
+    "id": "b6a0990a64cec594",
+    "artist": "Charlotte Cardin",
+    "date": "2027-11-30T20:00:00",
+    "venue": "zenith toulouse metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/11/30/charlotte-cardin-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/d2fd74248e1c15908dca6829c4609bfb9ae58403-1200x628.jpg"
+  },
+  {
     "id": "b53c45e6634a02bd",
     "artist": "Kanonenfieber",
     "date": "2027-11-30T20:00:00",
@@ -25534,6 +26794,18 @@
     "source": "olympia",
     "genre": "Rock",
     "image_url": "https://files.offi.fr/programmation/3254661/images/1000/5f36e164928ed38266e8de701d15358b.jpg"
+  },
+  {
+    "id": "c823731f73b4d21b",
+    "artist": "Eddy de Pretto",
+    "date": "2027-12-02T20:00:00",
+    "venue": "zenith toulouse metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/12/02/eddy-de-pretto-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Chanson",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/060d82f344b0cda2657899aa0701c5b73fd24775-1320x900.png"
   },
   {
     "id": "8543b352bfbcd8a4",
@@ -25630,6 +26902,18 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Letojpg_b5ac1efcc8.jpg"
+  },
+  {
+    "id": "e8c04127be8dd16d",
+    "artist": "Bruce Dickinson",
+    "date": "2027-12-08T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/12/08/bruce-dickinson",
+    "source": "le-bikini",
+    "genre": "Metal",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/652d7d165bbf3457e92e5eefa51094e2996dd17b-1320x900.png"
   },
   {
     "id": "92374446ad43d594",
@@ -25786,6 +27070,18 @@
     "source": "zenith-paris",
     "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b05c580eb859427749354.jpg"
+  },
+  {
+    "id": "24dd130f18046f2b",
+    "artist": "Adele Castillon",
+    "date": "2028-04-14T20:00:00",
+    "venue": "zenith toulouse metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2028/04/14/adele-castillon-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/fe24dfee67ab5c5176f79a62955cafcf8d1133f3-1320x900.png"
   },
   {
     "id": "5caa2f5e66768929",

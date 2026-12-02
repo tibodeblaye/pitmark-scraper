@@ -85,12 +85,35 @@ SITEMAP_EVENT_PATH_HINTS = (
 )
 
 
+SITEMAP_DATED_PATH_RE = re.compile(r"/(20\d{2})/(\d{2})/(\d{2})/([^/?#]+)")
+
+
 def _extract_sitemap_content(xml_text: str, *, max_chars: int) -> str:
     """Convertit un sitemap.xml en liste compacte de titres lisibles + URLs pour Gemini."""
     locs = re.findall(r"<loc>\s*(https?://[^<\s]+)\s*</loc>", xml_text, flags=re.IGNORECASE)
     if not locs:
         return ""
 
+    today_str = datetime.now().strftime("%Y-%m-%d")
+
+    # Cas 1 : URLs datées /YYYY/MM/DD/slug (ex: Le Bikini) -> filtre futur & trie par date
+    dated_entries: list[tuple[str, str]] = []
+    for loc in locs:
+        m = SITEMAP_DATED_PATH_RE.search(loc)
+        if not m:
+            continue
+        iso_day = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+        if iso_day < today_str:
+            continue
+        readable = re.sub(r"[-_]+", " ", m.group(4)).strip()
+        dated_entries.append((iso_day, f"{iso_day} {readable} [URL: {loc}]"))
+
+    if dated_entries:
+        dated_entries.sort(key=lambda pair: pair[0])
+        text = "\n".join(line for _, line in dated_entries)
+        return text[:max_chars]
+
+    # Cas 2 : URLs d'événements classiques (/evenements/, /agenda/, etc.)
     event_locs = [
         loc for loc in locs if any(hint in loc.lower() for hint in SITEMAP_EVENT_PATH_HINTS)
     ]

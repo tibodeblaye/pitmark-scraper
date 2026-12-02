@@ -213,6 +213,16 @@ class TestCleaningAndJsonLd(unittest.TestCase):
         self.assertIn("https://www.arkeaarena.com/evenements/muse-the-wow-signal-europa-tour-12-janvier-au-13-janvier-billetterie-bordeaux", cleaned)
         self.assertNotIn("[URL: https://www.arkeaarena.com/]", cleaned)
 
+        dated_sitemap = """<?xml version="1.0" encoding="UTF-8"?>
+        <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+          <url><loc>https://lebikini.com/2020/01/10/old-show</loc></url>
+          <url><loc>https://lebikini.com/2029/12/08/bruce-dickinson</loc></url>
+        </urlset>
+        """
+        cleaned_dated = extract_clean_content(dated_sitemap, "https://lebikini.com/sitemap.xml")
+        self.assertIn("2029-12-08 bruce dickinson", cleaned_dated)
+        self.assertNotIn("old show", cleaned_dated)
+
     def test_find_next_page_url_formidable_views(self) -> None:
         from scrapers.pipeline import find_next_page_url
 
