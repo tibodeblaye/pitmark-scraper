@@ -1,87 +1,51 @@
 [
   {
-    "id": "4be625f09990af2f",
-    "artist": "DJ Titi",
-    "date": "2026-12-23T19:00:00",
-    "venue": "Moulin Du Rousseau",
-    "city": "Périgueux",
+    "id": "109d23cbb2a0f210",
+    "artist": "Dirtyphonics",
+    "date": "2026-12-24T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
     "price": null,
-    "url": "https://perigueux.fr/agenda/village-de-noel-dj-titi.html",
-    "source": "moulin-du-rousseau",
+    "url": "https://www.cabaretsauvage.com/work/dirtyphonics",
+    "source": "cabaret-sauvage",
     "genre": "Électro",
-    "image_url": null
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b250ef107f3b1eff82d630d_SITE.webp"
   },
   {
-    "id": "35ce3f048695e34b",
-    "artist": "Back to 1990S / Tributes & DJ Sets",
-    "date": "2026-12-23T20:00:00",
-    "venue": "Supersonic",
+    "id": "0cbe9858ba298e4e",
+    "artist": "El Perreo ¡Mega Fiesta de Reggaeton!",
+    "date": "2026-12-24T20:00:00",
+    "venue": "Cabaret Sauvage",
     "city": "Paris",
     "price": null,
-    "url": "https://supersonic-club.fr/evenement/back-to-1990s-tributes-dj-sets-23rd-dec-supersonic-paris-tickets/",
-    "source": "supersonic",
-    "genre": "Pop",
-    "image_url": null
-  },
-  {
-    "id": "20368f0bb4e55e7f",
-    "artist": "Casse Noisette",
-    "date": "2026-12-23T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/casse-noisette-ballet-classique-23-decembre-2026-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": "https://content.arkeaarena.com/uploads/medium_casse-noisette-spectacle-16-decembre-2023-billetterie-bordeaux_sunbqolv3rjpg"
-  },
-  {
-    "id": "24c0fd54a8315f1a",
-    "artist": "Christmas by Candlelight",
-    "date": "2026-12-23T20:00:00",
-    "venue": "Salle Pleyel",
-    "city": "Paris",
-    "price": "26 €",
-    "url": "https://www.sallepleyel.com/evenement/christmas-by-candlelight/",
-    "source": "salle-pleyel",
-    "genre": "Chanson",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/bf2378a821c7e934df3feff68ecfba73/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "b4d5c9b1cdafb90e",
-    "artist": "Clémence Lesauvage",
-    "date": "2026-12-23T20:00:00",
-    "venue": "La Bellevilloise",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-clemence-lesauvage/",
-    "source": "la-bellevilloise",
-    "genre": null,
-    "image_url": "http://www.labellevilloise.com/uploads/2026/11/dcd95dc1-739d-4587-8d2d-3bc1eb0a1a19.png"
-  },
-  {
-    "id": "f6ce35fdb3c70de0",
-    "artist": "Orelsan",
-    "date": "2026-12-23T20:00:00",
-    "venue": "Accor Arena",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/orelsan-3225756.html",
-    "source": "accor-arena",
+    "url": "https://www.cabaretsauvage.com/work/el-perreo-mega-fiesta-de-reggaeton-29",
+    "source": "cabaret-sauvage",
     "genre": "Rap / Hip-Hop",
-    "image_url": "https://files.offi.fr/programmation/3225756/images/1000/913447b13274d8caa2240130696ff489.jpg"
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b28fdd2d700251860db71ef_site%20webp.webp"
   },
   {
-    "id": "06a43d7a50b20941",
-    "artist": "Zaza Fournier",
-    "date": "2026-12-23T20:00:00",
-    "venue": "Le Bijou",
-    "city": "Toulouse",
+    "id": "13f2843388650281",
+    "artist": "Shrek Rave",
+    "date": "2026-12-24T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
     "price": null,
-    "url": "https://www.le-bijou.net/events/zaza-fournier-sortie-de-residence",
-    "source": "le-bijou-toulouse",
-    "genre": "Chanson",
-    "image_url": "https://static.wixstatic.com/media/b25c34_7c4c7d2c46b24e9b9cd7aee2c7a340a4~mv2.jpeg/v1/fill/w_1131,h_1600,al_c,q_85/b25c34_7c4c7d2c46b24e9b9cd7aee2c7a340a4~mv2.jpeg"
+    "url": "https://www.cabaretsauvage.com/work/shrek-rave",
+    "source": "cabaret-sauvage",
+    "genre": "Électro",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b2b9e20fe9d21e1faecb40a_site%20l%C3%A9ger.webp"
+  },
+  {
+    "id": "43881fbb5c50af2e",
+    "artist": "Sol-R : 7 Years Anniversary W/ Raresh & Oliver Romeo",
+    "date": "2026-12-24T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.cabaretsauvage.com/work/sol-r-7-years-anniversary-w-raresh-oliver-romeo",
+    "source": "cabaret-sauvage",
+    "genre": "Électro",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b23ccb32cb086d8d764f5c6_SITE.webp"
   },
   {
     "id": "5d725df5049ad066",
@@ -118,6 +82,18 @@
     "source": "la-bellevilloise",
     "genre": "Folk / Monde",
     "image_url": "https://labellevilloise.com/uploads/2026/11/boubacar-kafando-1080x1350-2.jpg"
+  },
+  {
+    "id": "b02850a64eb494d8",
+    "artist": "Club",
+    "date": "2026-12-26T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/club-2026-12-26",
+    "source": "ublo",
+    "genre": "Électro",
+    "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/12ef7a3d-6fff-48b4-be6a-5073956bb9c2.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
     "id": "a3377ca4647750a4",
@@ -264,18 +240,6 @@
     "image_url": "http://www.bienpublic-bordeaux.com/uploads/2026/10/ada.jpg"
   },
   {
-    "id": "62f2a5b9317b80b8",
-    "artist": "Dendana & Lilya",
-    "date": "2026-12-27T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/dendana-i-lilya-adad-27-12-26",
-    "source": "cabaret-sauvage",
-    "genre": null,
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b195e66b3ce07668a15ee68_SITE.webp"
-  },
-  {
     "id": "46b1f73a2f29d460",
     "artist": "Dialectics, Daauliac, Phase87",
     "date": "2026-12-27T20:00:00",
@@ -298,18 +262,6 @@
     "source": "la-bellevilloise",
     "genre": "Jazz / Soul",
     "image_url": "https://www.labellevilloise.com/uploads/2026/11/3a168419-9744-472d-aa8f-d918d73a1c1f-scaled.jpg"
-  },
-  {
-    "id": "b0be6412d35ac972",
-    "artist": "Les 4 Saisons",
-    "date": "2026-12-27T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/les-4-saisons-ballet-27-decembre-2026-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_0edc3408ab.jpg"
   },
   {
     "id": "58b537145d772747",
@@ -372,8 +324,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c519128784b7b30ece94cb9cfe6903f5/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "f9c825c605e2a152",
-    "artist": "Harry Potter et le Prince de Sang Mêlé",
+    "id": "bea772a9617831ac",
+    "artist": "Harry Potter et le Prince de Sang-Mêlé en Ciné-Concert",
     "date": "2026-12-29T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
@@ -394,6 +346,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/7672acc419aea54c544ca143e4bea3e9/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "e272159f0c4b3981",
+    "artist": "Henri des",
+    "date": "2026-12-30T16:00:00",
+    "venue": "Casino de Paris",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.casinodeparis.fr/fr/Henri-Des-50Eme-Anniversaire-De-La-Petite-Charlotte-29-Et-30-D%C3%A9cembre-2026-Billetterie-Paris",
+    "source": "casino-de-paris",
+    "genre": "Chanson",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/c519128784b7b30ece94cb9cfe6903f5/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "715b3deb1884479a",
@@ -444,8 +408,8 @@
     "image_url": "https://cdn.prod.website-files.com/68b8bb20b654d1bdd80e1a25/6b0966077e697456a8d5bb16_La%20Nuit%20Fauve%2031%2012%202026%20Herv%C3%A9%20Photograff.avif"
   },
   {
-    "id": "ac97ff26857d9c14",
-    "artist": "Bambounou",
+    "id": "eeae9d66ecfa7f98",
+    "artist": "Allo 2027 ★ Bambounou",
     "date": "2026-12-31T20:00:00",
     "venue": "UBLO",
     "city": "Bordeaux",
@@ -464,7 +428,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/diva-diva-new-years-eve-xxl-party/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/nye-dice-2.png"
   },
   {
@@ -492,8 +456,8 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/0e10ea382e6b76440a1f0b193edbe1bdbd2695a4-5500x3750.png"
   },
   {
-    "id": "54443d2586fab522",
-    "artist": "Lekip",
+    "id": "eed597990361c14f",
+    "artist": "Lekip + Nomadic Kolectiv + DJ Tagada",
     "date": "2026-12-31T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -728,7 +692,7 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/musicology-15/",
     "source": "la-bellevilloise",
-    "genre": "Rap / Hip-Hop",
+    "genre": null,
     "image_url": "https://www.labellevilloise.com/uploads/2026/12/8eeb1de1-fb84-49a3-8da4-7b0eb5375b78.jpg"
   },
   {
@@ -828,18 +792,6 @@
     "image_url": null
   },
   {
-    "id": "81bf37ab9f6bda19",
-    "artist": "Cardio Rave",
-    "date": "2027-01-04T20:00:00",
-    "venue": "La Bellevilloise",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.labellevilloise.com/evenement/cardio-rave-10/",
-    "source": "la-bellevilloise",
-    "genre": "Électro",
-    "image_url": "https://www.labellevilloise.com/uploads/2026/12/45-1536x1920.png"
-  },
-  {
     "id": "458c2ba9d8cca348",
     "artist": "Khali",
     "date": "2027-01-04T20:00:00",
@@ -900,8 +852,8 @@
     "image_url": null
   },
   {
-    "id": "c54525eeebb5734a",
-    "artist": "Misloque",
+    "id": "20a8fc16c1ea25f5",
+    "artist": "Misloque + Le Val + Maïm + Spiruline",
     "date": "2027-01-05T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -958,6 +910,18 @@
     "source": "la-maroquinerie",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c9b8446abc85538c344e2dd665bb1a50/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "e719e32eb221358d",
+    "artist": "Ana Godefroy",
+    "date": "2027-01-06T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/06/ana-godefroy-la-cabane",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b3780b1d5e6ae3ea02be82b5a9d0c767172e40a5-1080x1080.jpg"
   },
   {
     "id": "c715bb1da51ed70b",
@@ -1032,8 +996,8 @@
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-12/c286552f-e09c-4cca-b5da-f83837367dc8.jpg?rect=0%2C731%2C3636%2C2182&w=1300&h=630&auto=compress"
   },
   {
-    "id": "90002282af6ce4b2",
-    "artist": "Maman j’Ai Peur",
+    "id": "15a78ff337dba3d8",
+    "artist": "Maman j’Ai Peur + No Bitches + Monster Mash",
     "date": "2027-01-06T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -1086,7 +1050,7 @@
     "venue": "Péniche Antipode",
     "city": "Paris",
     "price": null,
-    "url": "https://www.penicheantipode.fr/peniche_concerts-events.html",
+    "url": "https://www.penicheantipode.fr/newsletter_concerts-events.html",
     "source": "peniche-antipode",
     "genre": "Rap / Hip-Hop",
     "image_url": null
@@ -1104,8 +1068,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c9b8446abc85538c344e2dd665bb1a50/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "fc21cdd53b7c4b02",
-    "artist": "A Void",
+    "id": "ad3ab3921aabf16b",
+    "artist": "A Void + Lisatyd + The Streamliner",
     "date": "2027-01-07T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -1122,7 +1086,7 @@
     "venue": "Le Metronum",
     "city": "Toulouse",
     "price": null,
-    "url": "https://lemetronum.fr/evenement/auditions-regionales-inouis-2027/",
+    "url": "https://billetterie.seetickets.fr/les-inouis-2027-du-printemps-de-bourges-credit-mutuel-concert-css5-lesinouisduprintempsdebourges-pg51-ei1145367.html",
     "source": "le-metronum",
     "genre": null,
     "image_url": "https://lemetronum.fr/wp-content/uploads/2026/12/Banniere-site-7.png"
@@ -1145,10 +1109,10 @@
     "date": "2027-01-07T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "49 €",
+    "price": "À partir de 49 €",
     "url": "https://www.sallepleyel.com/evenement/dunia-batma/",
     "source": "salle-pleyel",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": null
   },
   {
@@ -1160,7 +1124,7 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-evergreen/",
     "source": "la-bellevilloise",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://www.labellevilloise.com/uploads/2026/12/325d404f-71bb-449f-85e1-a4b3486981c5-1536x1920.jpg"
   },
   {
@@ -1184,7 +1148,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/gogzz-dj-set-bordeaux/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/3de35abe-85a8-4430-b169-5fe12434b44e.jpeg"
   },
   {
@@ -1321,11 +1285,11 @@
   },
   {
     "id": "2eb781466cf7a205",
-    "artist": "EllSide & Going Forward",
+    "artist": "EllSide, Going Forward",
     "date": "2027-01-08T20:00:00",
     "venue": "Péniche Antipode",
     "city": "Paris",
-    "price": "10 € - 12 €",
+    "price": "12 €",
     "url": "https://www.helloasso.com/associations/les-productions-du-loir/evenements/going-foward-ellside-release-party",
     "source": "peniche-antipode",
     "genre": "Rock",
@@ -1342,18 +1306,6 @@
     "source": "la-station",
     "genre": "Électro",
     "image_url": "https://lastation.paris/media/pages/stationgdm/parametres/b64acfbe89-1793813372/stationgdm-opengraph-1200-630.jpg"
-  },
-  {
-    "id": "a843eacd6dba4d49",
-    "artist": "Hexagone Mma",
-    "date": "2027-01-08T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Hexagone%20MMA-21854",
-    "source": "zenith-paris",
-    "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6994574002e57788107605.jpg"
   },
   {
     "id": "e5fb3642435fbb92",
@@ -1488,8 +1440,8 @@
     "image_url": "http://www.legrandrex.com/images/evenements/SoFloydGrandRex700x900px002.jpg"
   },
   {
-    "id": "fe26f2d3293af65b",
-    "artist": "Toulouse Massive",
+    "id": "df6986a358f50097",
+    "artist": "Toulouse Massive 2027",
     "date": "2027-01-08T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -1512,8 +1464,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/80e557773870e2189eea6aae6fae3af1/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "06821f098dfbdd74",
-    "artist": "Twat Union",
+    "id": "4e2277b0f4b9b348",
+    "artist": "Twat Union + Les Nanarchistes + Stab Station",
     "date": "2027-01-08T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -1728,6 +1680,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/eb62c26e982b81dc3f148f3e8252f191/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "57061eee4dfdd6a5",
+    "artist": "Bromaz - Tray Thousand",
+    "date": "2027-01-09T20:00:00",
+    "venue": "FGO-Barbara",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.offi.fr/concerts/centre-fleury-goutte-dor-3802/bromaz-tray-thousand-3417434.html",
+    "source": "fgo-barbara",
+    "genre": null,
+    "image_url": "https://files.offi.fr/lieu/3802/images/1000/66e236cc36fe17d617d87931d7f38aa9.png"
+  },
+  {
     "id": "e4585c85a8f11984",
     "artist": "Chick Tips X Yep4",
     "date": "2027-01-09T20:00:00",
@@ -1800,20 +1764,20 @@
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-16/42ab8df2-21c1-497b-9f20-b738c6d5887e.jpg?rect=0%2C600%2C3000%2C1800&w=1300&h=630&auto=compress"
   },
   {
-    "id": "c403097eb21c3a7a",
-    "artist": "Harissa Fest : Sabry Mosbah + Gultrah Sound System",
+    "id": "d11c5e0e678ac76f",
+    "artist": "Harissa Fest 2027 : Sabry Mosbah + Gultrah Sound System",
     "date": "2027-01-09T20:00:00",
     "venue": "Le Metronum",
     "city": "Toulouse",
     "price": null,
-    "url": "https://lemetronum.fr/evenement/harissa-fest-2027-sabry-mosbah-gultrah-sound-system/",
+    "url": "https://www.helloasso.com/associations/maison-de-la-culture-tunisienne-a-toulouse/evenements/gultrah-sound-system-et-sabry-mosbah",
     "source": "le-metronum",
     "genre": "Folk / Monde",
-    "image_url": "https://lemetronum.fr/wp-content/uploads/2026/12/Banniere-site-19.png"
+    "image_url": null
   },
   {
-    "id": "39fbef302e19ca90",
-    "artist": "Homecoming",
+    "id": "8c7f2b802b2e4d10",
+    "artist": "Homecoming + We Left in June + Long Lost",
     "date": "2027-01-09T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -1892,7 +1856,7 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/movimiento-09-01-27/",
     "source": "la-bellevilloise",
-    "genre": "Folk / Monde",
+    "genre": null,
     "image_url": "https://www.labellevilloise.com/uploads/2026/12/plan-de-travail-1-768x958.jpg"
   },
   {
@@ -1916,7 +1880,7 @@
     "price": null,
     "url": "https://lamarbrerie.fr/paname-ska-party-4/",
     "source": "la-marbrerie",
-    "genre": "Reggae / Dub",
+    "genre": "Rock",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/07/PSP4.png"
   },
   {
@@ -1928,12 +1892,12 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/pelles-melles-1-year-anniversary/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/1-yo-pm-x-bp-post-ig.png"
   },
   {
     "id": "a59bf9e1f162d14b",
-    "artist": "Return Davyboi Antonym Felinae Revex",
+    "artist": "Return: Davyboi, Antonym, Felinae, Revex",
     "date": "2027-01-09T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -2160,12 +2124,12 @@
     "image_url": "https://www.laccordeurlasalle.com/wp-content/uploads/2026/12/Image-2100_1400.png"
   },
   {
-    "id": "4825e15d17822a55",
-    "artist": "Sunday Flamenco",
+    "id": "dc4633d3878bff5c",
+    "artist": "Cie Manolo Punto Flamenco",
     "date": "2027-01-10T17:00:00",
     "venue": "Péniche Antipode",
     "city": "Paris",
-    "price": "20 € - 24 €",
+    "price": "20 à 24 €",
     "url": "https://www.sundayflamenco.com/",
     "source": "peniche-antipode",
     "genre": "Folk / Monde",
@@ -2182,18 +2146,6 @@
     "source": "la-bellevilloise",
     "genre": "Folk / Monde",
     "image_url": "https://www.labellevilloise.com/uploads/2026/12/0b48180e-defe-4c02-bd0a-f35f33a2aaaa.jpg"
-  },
-  {
-    "id": "ebc11ed0fcf195a1",
-    "artist": "Griot Prophétique",
-    "date": "2027-01-10T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Griot%20Proph%C3%A9tique-22783",
-    "source": "zenith-paris",
-    "genre": "Folk / Monde",
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6acfb96c62a0c867507007.jpg"
   },
   {
     "id": "9b6c70d1941251f0",
@@ -2276,7 +2228,7 @@
     "price": null,
     "url": "https://lamarbrerie.fr/brunch-en-musique-2/",
     "source": "la-marbrerie",
-    "genre": null,
+    "genre": "Jazz / Soul",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/12/3-1.png"
   },
   {
@@ -2305,11 +2257,11 @@
   },
   {
     "id": "bd3375df538962ef",
-    "artist": "Mpf & Kimsar",
+    "artist": "Mpf, Kimsar",
     "date": "2027-01-12T19:30:00",
     "venue": "Péniche Antipode",
     "city": "Paris",
-    "price": "6 € - 16 €",
+    "price": "6 à 16 €",
     "url": "https://www.helloasso.com/associations/le-chant-du-poulpe/evenements/mpf-a-l-antipode-mais-en-2027",
     "source": "peniche-antipode",
     "genre": "Pop",
@@ -2496,6 +2448,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6bc4c500e52d80c54a3639421e18f334/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "53f1ad41c842cf8f",
+    "artist": "Karaocake - Funky Pino",
+    "date": "2027-01-13T20:00:00",
+    "venue": "Le Hasard Ludique",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.offi.fr/concerts/le-hasard-ludique-6987/karaocake-funky-pino-3417432.html",
+    "source": "hasard-ludique",
+    "genre": "Pop",
+    "image_url": "https://files.offi.fr/lieu/6987/images/1000/ce3adaab6923b2238091432ea2bfc4bd.jpg"
+  },
+  {
     "id": "72c397ca914b0a1c",
     "artist": "Marta Domingo",
     "date": "2027-01-13T20:00:00",
@@ -2532,27 +2496,27 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ea62516c386b748eb61389f14e5c6447/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "9c0c6c3f4a0a7af4",
+    "id": "879125534eafa714",
     "artist": "Sovajon, Priilick et Ask0",
     "date": "2027-01-13T20:00:00",
-    "venue": "Music Box",
+    "venue": "Le Metronum",
     "city": "Toulouse",
     "price": "Gratuit",
-    "url": "https://lemetronum.fr/evenement/sovajon-priliick-et-ask0/",
+    "url": "https://shotgun.live/fr/events/la-vague-ask-0-sovajon-priilick?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaddZ5G0sZc-dCTvbyM5xxO1x53wk5B8RLtvSvYPE_HzyT-kW4N1B00TyAxZhQ_aem_GHG_POlPy7zuWGPO0AtsYg",
     "source": "le-metronum",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lemetronum.fr/wp-content/uploads/2026/10/Banniere-site.png"
   },
   {
     "id": "5583ab0055ed3344",
-    "artist": "Yautjaxx & DJ Stoney",
+    "artist": "Yautjaxx, DJ Stoney",
     "date": "2027-01-13T20:00:00",
     "venue": "Péniche Antipode",
     "city": "Paris",
     "price": "6 €",
     "url": "https://www.billetweb.fr/concert-yautjaxx-x-stoney",
     "source": "peniche-antipode",
-    "genre": "Metal",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://www.billetweb.fr/files/page/thumb/concert-yautjaxx-x-stoney.png?v=1795448517"
   },
   {
@@ -2676,12 +2640,12 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-27.jpg"
   },
   {
-    "id": "983c95d8c8707d61",
-    "artist": "La Commune",
+    "id": "40389c4123663a87",
+    "artist": "La Commune + Dawnchaser + Mangrove",
     "date": "2027-01-14T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
-    "price": null,
+    "price": "11/15 €",
     "url": "https://www.helloasso.com/associations/2-minutes-sans-soleil/evenements/la-commune-dawnchaser-mangrove-le-chinois-montreuil",
     "source": "le-chinois",
     "genre": "Rock",
@@ -2880,6 +2844,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/01/650x650.jpg"
   },
   {
+    "id": "b72e401305a04aa1",
+    "artist": "Dyketopia Invites Magic Dyke*",
+    "date": "2027-01-15T20:00:00",
+    "venue": "La Station – Gare des Mines",
+    "city": "Paris",
+    "price": null,
+    "url": "https://lastation.paris/stationgdm/rendez-vous/2015-01-20-2027-01-15-dyketopia-invite-magic-dyke",
+    "source": "la-station",
+    "genre": "Électro",
+    "image_url": "https://lastation.paris/media/pages/stationgdm/parametres/b64acfbe89-1793813372/stationgdm-opengraph-1200-630.jpg"
+  },
+  {
     "id": "4bf114a32ecf9028",
     "artist": "Embers + Sungrave + Maudits",
     "date": "2027-01-15T20:00:00",
@@ -2916,18 +2892,6 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_8e3d033786.jpg"
   },
   {
-    "id": "a645936091797732",
-    "artist": "Furax Barbarossa Alpha Steppa DJ Hype 10Vers Big Ass Cat Shahzen Ax",
-    "date": "2027-01-15T20:00:00",
-    "venue": "les thermes",
-    "city": "Ax-les-Thermes",
-    "price": null,
-    "url": "https://lebikini.com/2027/01/15/vertiges-2-pass-vendredi-furax-barbarossa-alpha-steppa-dj-hype-10vers-big-ass-cat-shahzen-ax-les-thermes",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b744110350827a3bee10f203e1ec9bd85a2f61cc-1320x900.jpg"
-  },
-  {
     "id": "b287c237adc2cb6d",
     "artist": "Gran'Ma Quintet",
     "date": "2027-01-15T20:00:00",
@@ -2948,7 +2912,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/G%C3%A9n%C3%A9ration%20C%C3%A9line-21574",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69416bab4d646753986200.jpg"
   },
   {
@@ -3024,8 +2988,8 @@
     "image_url": "https://www.bdxc.fr/media/events/la-rue-ketanou-c7f4116c.webp"
   },
   {
-    "id": "fc6750c08fab7a59",
-    "artist": "Les Atlantides",
+    "id": "b40f6f614e1bf8a2",
+    "artist": "Les Atlantides + The Falken’s Maze + The Fran-Tones",
     "date": "2027-01-15T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -3036,12 +3000,12 @@
     "image_url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1144440598118725"
   },
   {
-    "id": "84114b00f5ec0a89",
+    "id": "d27bcf09a6ce7872",
     "artist": "Lipsilk + Loïc Tran + Princess Og",
     "date": "2027-01-15T20:00:00",
-    "venue": "Music Box",
+    "venue": "Le Metronum",
     "city": "Toulouse",
-    "price": "Gratuit",
+    "price": null,
     "url": "https://lemetronum.fr/evenement/lipsilk-loic-tran-princess-og/",
     "source": "le-metronum",
     "genre": "Pop",
@@ -3144,15 +3108,27 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/svinkels-family-friends-atabal-concert-biarritz.jpg"
   },
   {
-    "id": "7e166aea71a8eb5b",
-    "artist": "Violent Sadie Mode • Pussy Miel • le Cøupe Gørge",
+    "id": "0dcde43354a4d54b",
+    "artist": "Vertiges 2: Furax, Barbarossa, Alpha Steppa, DJ Hype, 10Vers, Big Ass Cat, Shahzen, Ax les Thermes",
+    "date": "2027-01-15T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/15/vertiges-2-pass-vendredi-furax-barbarossa-alpha-steppa-dj-hype-10vers-big-ass-cat-shahzen-ax-les-thermes",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/b744110350827a3bee10f203e1ec9bd85a2f61cc-1320x900.jpg"
+  },
+  {
+    "id": "5c580e5dee5015b7",
+    "artist": "Violent Sadie Mode • Pussy Miel • DJ Set le Cøupe Gørge",
     "date": "2027-01-15T20:00:00",
     "venue": "Le Magneto",
     "city": "Bayonne",
     "price": null,
     "url": "https://loco-motive.fr/concert/violent-sadie-mode-pussy-miel-dj-set-le-coupe-gorge/",
     "source": "le-magneto",
-    "genre": "Metal",
+    "genre": "Rock",
     "image_url": "https://loco-motive.fr/wp-content/uploads/2026/11/Violent-Sadie-Mode.jpeg"
   },
   {
@@ -3245,8 +3221,8 @@
     "date": "2027-01-15T21:00:00",
     "venue": "Péniche Antipode",
     "city": "Paris",
-    "price": "Prix libre",
-    "url": "https://linktr.ee/sillagecollective",
+    "price": "Gratuit",
+    "url": "https://shotgun.live/fr/events/sillage-04-draft-club",
     "source": "peniche-antipode",
     "genre": "Électro",
     "image_url": "https://linktr.ee/og/image/sillagecollective.jpg"
@@ -3384,18 +3360,6 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/11/1800x1800-3-1024x1024.png"
   },
   {
-    "id": "8abea709054ef654",
-    "artist": "Cassie Raptor Durdenhauer B2b Eshka Mezigue B2b Mad Rey Rebequita Figue B2b DJ Vafanculo Tunnel Ax",
-    "date": "2027-01-16T20:00:00",
-    "venue": "les thermes",
-    "city": "Ax-les-Thermes",
-    "price": null,
-    "url": "https://lebikini.com/2027/01/16/vertiges-2-pass-samedi-cassie-raptor-durdenhauer-b2b-eshka-mezigue-b2b-mad-rey-rebequita-figue-b2b-dj-vafanculo-tunnel-ax-les-thermes",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/3b2ddaf46d84175851467cdb0a1abb6a9e8e0e7c-1320x900.jpg"
-  },
-  {
     "id": "8617483f213ed488",
     "artist": "Deeper Horizons",
     "date": "2027-01-16T20:00:00",
@@ -3432,18 +3396,6 @@
     "image_url": null
   },
   {
-    "id": "d552c4547a934f3b",
-    "artist": "François K & Dimitri from Paris",
-    "date": "2027-01-16T20:00:00",
-    "venue": "La Bellevilloise",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.labellevilloise.com/evenement/free-your-funk-francois-k-dimitri-from-paris-all-night-long/",
-    "source": "la-bellevilloise",
-    "genre": "Électro",
-    "image_url": "https://www.labellevilloise.com/uploads/2026/11/fyf-instagram.png"
-  },
-  {
     "id": "e97104af018087b8",
     "artist": "Fred Couderc & Jacques Ballue",
     "date": "2027-01-16T20:00:00",
@@ -3454,6 +3406,18 @@
     "source": "cafe-le-baryton",
     "genre": "Jazz / Soul",
     "image_url": "https://i0.wp.com/www.jacquesballue.com/wp-content/uploads/2015/10/cropped-Jacques-Ballue.jpg?fit=512%2C512&ssl=1"
+  },
+  {
+    "id": "89a442cf07ddc41b",
+    "artist": "Free Your Funk | François K & Dimitri from Paris",
+    "date": "2027-01-16T20:00:00",
+    "venue": "La Bellevilloise",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.labellevilloise.com/evenement/free-your-funk-francois-k-dimitri-from-paris-all-night-long/",
+    "source": "la-bellevilloise",
+    "genre": "Électro",
+    "image_url": "https://www.labellevilloise.com/uploads/2026/11/fyf-instagram.png"
   },
   {
     "id": "55c333556e35610b",
@@ -3564,15 +3528,15 @@
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-10/798fc3fa-c913-43dc-b569-ca82b7fc4c2b.jpg?rect=0%2C496%2C2479%2C1487&w=1300&h=630&auto=compress"
   },
   {
-    "id": "f759c6433169ce72",
-    "artist": "Manigance Club 13 Duno Lisa More Notinbed Recklessboise",
+    "id": "72e80eda4827c2ca",
+    "artist": "Manigance",
     "date": "2027-01-16T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/01/16/manigance-club-13-duno-lisa-more-notinbed-recklessboise",
     "source": "le-bikini",
-    "genre": "Rock",
+    "genre": "Metal",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2d5a497ef70516e9d9b02dda7e550f776086b078-1920x1080.jpg"
   },
   {
@@ -3582,7 +3546,7 @@
     "venue": "Le Metronum",
     "city": "Toulouse",
     "price": "Gratuit",
-    "url": "https://lemetronum.fr/evenement/melan-10vers-luigi-vino-abrazif/",
+    "url": "https://shotgun.live/fr/events/melan-10-vers-abrazif-luigi-vino",
     "source": "le-metronum",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lemetronum.fr/wp-content/uploads/2026/12/Affiche-metronum-horizontale.jpg"
@@ -3593,23 +3557,11 @@
     "date": "2027-01-16T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "59 €",
+    "price": "À partir de 59 €",
     "url": "https://www.sallepleyel.com/evenement/mon-laferte/",
     "source": "salle-pleyel",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/2e9ec51e69cca1c53b74db5f0727cc8b/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "9994b409853cf81e",
-    "artist": "Monte Cristo",
-    "date": "2027-01-16T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/monte-cristo-le-spectacle-musical-16-janvier-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Chanson",
-    "image_url": "https://content.arkeaarena.com/uploads/large_montecristo_3df11f1aac.jpg"
   },
   {
     "id": "908f6da601f46b91",
@@ -3660,15 +3612,15 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c4391b28ae91b76d5c3180b9697a6215/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "586b32ef7ce586f1",
-    "artist": "Red Cobra",
+    "id": "caae4c53d393c0ad",
+    "artist": "Red Cobra + Sweet Potat'r Serenaders + Canyon Blvd",
     "date": "2027-01-16T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/12 €",
     "url": "https://www.helloasso.com/associations/musique-de-vieux-pour-les-jeunes/evenements/red-cobra-release-party?fbclid=IwY2xjawVo9D1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf1QEOUr4nOQusKt0QV5GUaT3nvRU45ieDmcvIKHiBjWL8FeC7idHgQRK4YjU_aem_GkcgHUNT-cEMYW-dKbea7A",
     "source": "le-chinois",
-    "genre": "Folk / Monde",
+    "genre": "Rock",
     "image_url": null
   },
   {
@@ -3680,7 +3632,7 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-simon-chenet-funk-world/",
     "source": "la-bellevilloise",
-    "genre": "Jazz / Soul",
+    "genre": "Folk / Monde",
     "image_url": "https://www.labellevilloise.com/uploads/2026/12/1f021047-8641-46cc-928e-f0fd4547e973.jpg"
   },
   {
@@ -3706,6 +3658,18 @@
     "source": "rocher-de-palmer",
     "genre": "Jazz / Soul",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2024-12/01182025_action_jazz_tremplin_asura_9_groupe_geraldine.jpg?h=f46c9222&itok=3uCvDmon"
+  },
+  {
+    "id": "a1f66f1d4c2625d5",
+    "artist": "Vertiges 2: Cassie Raptor, Durdenhauer, Eshka, Mezigue, Mad Rey, Rebequita, Figue, DJ Vafanculo, Tunnel, Ax les Thermes",
+    "date": "2027-01-16T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/16/vertiges-2-pass-samedi-cassie-raptor-durdenhauer-b2b-eshka-mezigue-b2b-mad-rey-rebequita-figue-b2b-dj-vafanculo-tunnel-ax-les-thermes",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/3b2ddaf46d84175851467cdb0a1abb6a9e8e0e7c-1320x900.jpg"
   },
   {
     "id": "89d9c162b07cd4b8",
@@ -3997,11 +3961,11 @@
   },
   {
     "id": "536911670fe54f81",
-    "artist": "Kaaper & Perpetual Gravity",
+    "artist": "Kaaper, Perpetual Gravity",
     "date": "2027-01-17T19:30:00",
     "venue": "Péniche Antipode",
     "city": "Paris",
-    "price": "10 € - 12 €",
+    "price": "12 €",
     "url": "https://www.billetweb.fr/kaaper-perpetual-gravity-when-gods-walked-the-earth-tour-part-ii",
     "source": "peniche-antipode",
     "genre": "Metal",
@@ -4032,6 +3996,18 @@
     "image_url": "http://www.labellevilloise.com/uploads/2026/09/ana-et-pierre.jpeg"
   },
   {
+    "id": "33caead5529cd9fa",
+    "artist": "Bo9al",
+    "date": "2027-01-17T20:00:00",
+    "venue": "La Bellevilloise",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.labellevilloise.com/evenement/bo9al/",
+    "source": "la-bellevilloise",
+    "genre": null,
+    "image_url": "http://labellevilloise.com/uploads/2026/12/181095eb-36be-439d-a70d-172889f32fdf.png"
+  },
+  {
     "id": "632fd1b98e2fbec0",
     "artist": "Conservatoire de Bagnolet",
     "date": "2027-01-17T20:00:00",
@@ -4040,7 +4016,7 @@
     "price": null,
     "url": "https://lamarbrerie.fr/brunch-en-musique-avec-le-conservatoire-de-bagnolet-6/",
     "source": "la-marbrerie",
-    "genre": null,
+    "genre": "Folk / Monde",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/12/4.png"
   },
   {
@@ -4056,8 +4032,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c1d091a33b3a198dc56b57e70075a403/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "01c064bf2b33d9b9",
-    "artist": "La Gayguette Back to Basic",
+    "id": "6e469814b7d70115",
+    "artist": "La Gayguette",
     "date": "2027-01-17T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -4068,8 +4044,8 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/27f5cafad722f7dbba28a1ec24ce2d59e1d0e71d-1320x900.jpg"
   },
   {
-    "id": "5a76bb9b8a09ec7c",
-    "artist": "Sunday Tribute – Classic Hard Rock (Black Sabbath, Motorhead, Iron Maiden, Alice Cooper)",
+    "id": "6d23917dc592104d",
+    "artist": "Sunday Tribute – Classic Hard Rock",
     "date": "2027-01-17T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
@@ -4176,8 +4152,8 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/08/Image-site-Trabendo.png"
   },
   {
-    "id": "36e6ccbb4ffdc13b",
-    "artist": "De Michel à France",
+    "id": "2dbc77f67adf2364",
+    "artist": "De Michel Berger à France Gall",
     "date": "2027-01-19T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
@@ -4297,7 +4273,7 @@
   },
   {
     "id": "8659c2117e209b4a",
-    "artist": "The Black Noodle Project & Diving Flowers",
+    "artist": "The Black Noodle Project, Diving Flowers",
     "date": "2027-01-20T19:00:00",
     "venue": "Péniche Antipode",
     "city": "Paris",
@@ -4344,8 +4320,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/78718e286c73b0631627584c3c464964/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "8957b26f5cfefc92",
-    "artist": "Amour Courtois",
+    "id": "1bebb0f9878d122c",
+    "artist": "Amour Courtois + Julien Gasc + Ponette Sarde",
     "date": "2027-01-20T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -4426,18 +4402,6 @@
     "source": "le-trabendo",
     "genre": "Rock",
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/05/Image-site-Trabendo-6.png"
-  },
-  {
-    "id": "624de4b5d3aabdf3",
-    "artist": "Max & Les Maximonstres",
-    "date": "2027-01-20T20:00:00",
-    "venue": "Le Montat",
-    "city": "Le Montat",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/mer-20-01-27-max-les-maximonstres-au-montat-dans-le-cadre-des-bols-dair-2027/",
-    "source": "les-docks-cahors",
-    "genre": "Chanson",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/Max-et-les-Maximonstres-Affiche-officielle-1000x600.png"
   },
   {
     "id": "cc8ba2b50bdcf1ef",
@@ -4548,10 +4512,10 @@
     "image_url": "https://www.billetweb.fr/files/page/thumb/marthe-x-pilani-bubu-le-rex.jpg?v=1787844002"
   },
   {
-    "id": "f290674c88e55aaf",
+    "id": "f3c83b0847f266a9",
     "artist": "Bertrand Belin",
     "date": "2027-01-21T20:00:00",
-    "venue": "Au Pin Galant",
+    "venue": "Le Pin Galant",
     "city": "Bordeaux",
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1239/bertrand-belin-3",
@@ -4664,7 +4628,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Nono%20La%20Grinta-22413",
     "source": "zenith-paris",
-    "genre": "Rap / Hip-Hop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a2be08d46761798196728.jpg"
   },
   {
@@ -4692,13 +4656,13 @@
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-07/cafemusic_scene_rap_2.jpg?h=58c8a5e7&itok=OgZX63db"
   },
   {
-    "id": "e80400b3e36a1e6f",
+    "id": "8e785ebf4a2d87f8",
     "artist": "Tornade Spectrale + Just Love",
     "date": "2027-01-21T20:00:00",
-    "venue": "Music Box",
+    "venue": "Le Metronum",
     "city": "Toulouse",
     "price": null,
-    "url": "https://lemetronum.fr/evenement/tornade-spectrale-just-love/",
+    "url": "https://billetterie.lemetronum.fr/agenda/312-JAZZ-BOX-TORNADE-SPECTRALE-JUST-LOVE?session=312",
     "source": "le-metronum",
     "genre": "Jazz / Soul",
     "image_url": "https://billetterie.lemetronum.fr/sites/billetterie.lemetronum.fr/files/styles/ratio_1x1_1920/public/multiseances/312-field_illustration_id-1796728455.png?itok=vuB4hHIB"
@@ -4860,6 +4824,18 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7090cec5b2c4b6c740aa758cf9e4814ac9f100a8-800x500.webp"
   },
   {
+    "id": "922d12aa4d0f677c",
+    "artist": "Spreaders, Farsight",
+    "date": "2027-01-22T19:30:00",
+    "venue": "Péniche Antipode",
+    "city": "Paris",
+    "price": "12 €",
+    "url": "https://www.billetweb.fr/spreaders-farsight-pre-show",
+    "source": "peniche-antipode",
+    "genre": "Rock",
+    "image_url": "https://www.billetweb.fr/files/page/thumb/spreaders-farsight-pre-show.jpg?v=1796672368"
+  },
+  {
     "id": "c5ce80f263cae6f1",
     "artist": "2Much Presents : Afem Syko – All Night Long",
     "date": "2027-01-22T20:00:00",
@@ -4916,7 +4892,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/decasia-greyborn-starmonger-22nd-jan-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Metal",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/8de090e14ea839e760902280d22de6ea/500x500-000000-80-0-0.jpg"
   },
   {
@@ -4993,14 +4969,14 @@
   },
   {
     "id": "2ac05b90fe6c9b15",
-    "artist": "Karnage X Wolf City Hysta Akira Drokz Kronos Bianka Emberline",
+    "artist": "Karnage X Wolf City: Hysta, Akira, Drokz, Kronos, Bianka, Emberline",
     "date": "2027-01-22T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/01/22/karnage-x-wolf-city-hysta-akira-drokz-kronos-bianka-emberline",
     "source": "le-bikini",
-    "genre": "Électro",
+    "genre": "Metal",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/41e01fd2ef4d878ca677a0c2bfd7db13a44ea659-1320x900.jpg"
   },
   {
@@ -5026,6 +5002,18 @@
     "source": "le-bikini",
     "genre": "Électro",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/0e10ea382e6b76440a1f0b193edbe1bdbd2695a4-5500x3750.png"
+  },
+  {
+    "id": "9bf5becbc7eb160f",
+    "artist": "Montreuil Is Tropical #4",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": null,
+    "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
+    "source": "le-chinois",
+    "genre": "Folk / Monde",
+    "image_url": null
   },
   {
     "id": "528d39d6c06a3cbc",
@@ -5076,20 +5064,8 @@
     "image_url": "https://www.billetweb.fr/files/page/thumb/alema-x-soulation.jpg?v=1796308546"
   },
   {
-    "id": "ac21e01d00b12a8d",
-    "artist": "Spicy Box",
-    "date": "2027-01-22T20:00:00",
-    "venue": "le rex",
-    "city": "Ramonville-Saint-Agne",
-    "price": null,
-    "url": "https://lebikini.com/2027/01/22/spicy-box-le-rex",
-    "source": "le-bikini",
-    "genre": "Électro",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7090cec5b2c4b6c740aa758cf9e4814ac9f100a8-800x500.webp"
-  },
-  {
-    "id": "7500058a1307452a",
-    "artist": "The Foreign Resort",
+    "id": "9dd9b7423bbb26fd",
+    "artist": "The Foreign Resort + Cabaret Fantôme",
     "date": "2027-01-22T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -5132,7 +5108,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/vendredi-xxl-2/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/vxxl-1x1-janv2026-bdx.jpg"
   },
   {
@@ -5158,6 +5134,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": null
+  },
+  {
+    "id": "c67dd6d3c2e0b3ec",
+    "artist": "Ósserp + Bocc + Cryptic Grave",
+    "date": "2027-01-22T20:00:00",
+    "venue": "Le Salem",
+    "city": "Le Haillan",
+    "price": null,
+    "url": "https://www.bdxc.fr/evenements/le-haillan/2027-01-22/osserp-bocc-cryptic-grave/",
+    "source": "le-salem",
+    "genre": "Metal",
+    "image_url": "https://www.bdxc.fr/media/events/osserp-bocc-cryptic-grave-1e7f0127.webp"
   },
   {
     "id": "ff7e5c53777db17d",
@@ -5384,7 +5372,7 @@
     "price": null,
     "url": "https://www.tropisme.coop/agenda/bash-tropisme-10-mid-lc-alcid",
     "source": "halle-tropisme",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "http://www.tropisme.coop/i/agenda/6eaa084a880dff6238839ade02de44c9d22606f4699b2607101c47f8050e64cb6e5f4053a1e208b8f7c5b077199ec54e4af800b9f8d0f4d82aab03081247b8b0/270123_Publi_1080x1350_00.png"
   },
   {
@@ -5472,8 +5460,8 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_1_200e74eaca.jpg"
   },
   {
-    "id": "9a27e0ae35abf358",
-    "artist": "Cancervo",
+    "id": "eba59e09966a1374",
+    "artist": "Cancervo + Oda + Witchbox",
     "date": "2027-01-23T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -5504,7 +5492,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Claudio%20Capeo-20690",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6745f70d2eacf208047720.jpg"
   },
   {
@@ -5520,18 +5508,6 @@
     "image_url": null
   },
   {
-    "id": "404007b10199f056",
-    "artist": "Festival Rock Prog 46",
-    "date": "2027-01-23T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/festival-rock-prog-46-6-groupes-lotois-de-rock-progressif-avec-lassociation-pleiades/",
-    "source": "les-docks-cahors",
-    "genre": "Rock",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/FOND_AFFA3_FestivalRockProg_DOCKS-Janv2027-1000x600.jpg"
-  },
-  {
     "id": "b1628dc2ecfdfb1c",
     "artist": "Final Girl X Calindanger",
     "date": "2027-01-23T20:00:00",
@@ -5542,6 +5518,18 @@
     "source": "dame-de-canton",
     "genre": null,
     "image_url": "https://static.wixstatic.com/media/1b6d2e_9d8bc7d2b53641d0b6216d27e0abfe46~mv2.png/v1/fill/w_1080,h_1080,al_c/1b6d2e_9d8bc7d2b53641d0b6216d27e0abfe46~mv2.png"
+  },
+  {
+    "id": "6419e1095cbcb17b",
+    "artist": "Hyas + Iced Lattina + Skwig + Xea + Kaba",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "8,99/15 €",
+    "url": "https://shotgun.live/fr/events/bardouin-music-hyas-iced-lattina-skwig-xea-kaba",
+    "source": "le-chinois",
+    "genre": "Électro",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/69f191208ce25023cbda66c22404d909/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "38580d7740f3ba09",
@@ -5588,12 +5576,12 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/jetlag-gang-2/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/jetlag.jpeg"
   },
   {
-    "id": "60ac68d29242ba33",
-    "artist": "Kinka’irie",
+    "id": "8ea3ef41d8c547c6",
+    "artist": "Kinka'irie Vol.3",
     "date": "2027-01-23T20:00:00",
     "venue": "Le Magneto",
     "city": "Bayonne",
@@ -5604,8 +5592,8 @@
     "image_url": "https://loco-motive.fr/wp-content/uploads/2025/11/KINKA-HIFI.jpg"
   },
   {
-    "id": "44add88f1ee2ad48",
-    "artist": "La Mona",
+    "id": "3ff1d1336f586d63",
+    "artist": "La Mona | Horse Meat Disco, Sofia, Nick V",
     "date": "2027-01-23T20:00:00",
     "venue": "La Bellevilloise",
     "city": "Paris",
@@ -5613,7 +5601,7 @@
     "url": "https://www.labellevilloise.com/evenement/la-mona-horse-meat-disco-sofia-nick-v/",
     "source": "la-bellevilloise",
     "genre": "Électro",
-    "image_url": "http://www.labellevilloise.com/uploads/2026/12/2701-hmdlamonapreannonce-4-5.jpg"
+    "image_url": "https://www.labellevilloise.com/uploads/2026/12/2701-hmdlamonapreannonce-4-5.jpg"
   },
   {
     "id": "3eef69927a6d0554",
@@ -5660,8 +5648,20 @@
     "price": null,
     "url": "https://lebikini.com/2027/01/23/marguerite",
     "source": "le-bikini",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/abca9dd91361919cd7c5a2383c6784e323f4e3ad-1320x900.png"
+  },
+  {
+    "id": "822122aa89e87143",
+    "artist": "Marine Leonardi",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/23/marine-leonardi",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ae12a567172d918100a38f2abbd2158d34b414cc-1320x900.png"
   },
   {
     "id": "fc56519079ca3f78",
@@ -5712,8 +5712,8 @@
     "image_url": "https://www.lesonambule.fr/wp-content/uploads/2026/07/Pi-Ja-Ma-1-credit-Lola-Dubas.jpeg"
   },
   {
-    "id": "d352d2c8aaae0b57",
-    "artist": "Reevolt Aerea Live Shdw Equae",
+    "id": "70eda9239e0a84be",
+    "artist": "Reevolt, Aerea, Shdw, Equae",
     "date": "2027-01-23T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -5916,6 +5916,18 @@
     "image_url": "https://deslendemainsquichantent.org/wp-content/uploads/2026/12/Alex-Bex-x-Yazz-Ahmed-7-scaled.jpg"
   },
   {
+    "id": "1d5669dfe327d90c",
+    "artist": "François Staal",
+    "date": "2027-01-24T18:00:00",
+    "venue": "Péniche Antipode",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.penicheantipode.fr/peniche_concerts-events.html",
+    "source": "peniche-antipode",
+    "genre": "Rock",
+    "image_url": "https://www.letrianon.fr/wp-content/uploads/francois-staal-trianon-2.jpg"
+  },
+  {
     "id": "901a70c92689acaf",
     "artist": "Soul Sugar Meets Dub Shepherds",
     "date": "2027-01-24T19:30:00",
@@ -5986,18 +5998,6 @@
     "source": "interference-balma",
     "genre": "Metal",
     "image_url": "https://static.interference-toulouse.fr/event_covers/253_landscape_700x350.jpg"
-  },
-  {
-    "id": "870c364b726251c2",
-    "artist": "Park Slope Rock School Winter Rockfest",
-    "date": "2027-01-24T20:00:00",
-    "venue": "La Bellevilloise",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.labellevilloise.com/evenement/park-slope-rock-school-winter-rockfest/",
-    "source": "la-bellevilloise",
-    "genre": "Rock",
-    "image_url": null
   },
   {
     "id": "06125e159f92061b",
@@ -6108,8 +6108,8 @@
     "image_url": null
   },
   {
-    "id": "bb486ca0a1494ca5",
-    "artist": "Records Sha-La-Lee’s + The Unbelieverz",
+    "id": "6d33d57a1fdf31a8",
+    "artist": "Sha-La-Lee’s + The Unbelieverz",
     "date": "2027-01-25T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
@@ -6356,7 +6356,7 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/de-lamour-et-des-slows-3/",
     "source": "la-bellevilloise",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "http://labellevilloise.com/uploads/2026/09/visuel-carre-avec-texte-768x768.png"
   },
   {
@@ -6468,8 +6468,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/7cb3ffa1655aa6078c463e3a2210f027/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "884c9da2140f9dc8",
-    "artist": "Quentin Sauvé",
+    "id": "ac0ec45c6a131e0f",
+    "artist": "Quentin Sauvé + Lola Sauvageot + Vanessee Vulcane",
     "date": "2027-01-27T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -6600,8 +6600,8 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/10/1800x1800-3-1024x1024.png"
   },
   {
-    "id": "c483857e7445382c",
-    "artist": "Bibi Club",
+    "id": "096219a52d964e9b",
+    "artist": "Bibi Club + D.A. Milburn",
     "date": "2027-01-28T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -6668,7 +6668,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/hugo-b-bien-public-house-funk-disco/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/img-7642-960x1440.jpg"
   },
   {
@@ -6742,6 +6742,18 @@
     "source": "popup-paris",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/7cb3ffa1655aa6078c463e3a2210f027/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "0587997a5dff998d",
+    "artist": "Propulse – Tremplin Musical",
+    "date": "2027-01-28T20:00:00",
+    "venue": "Bien Public",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://bienpublic-bordeaux.com/evenement/propulse-tremplin-musical-bordeaux/",
+    "source": "bien-public",
+    "genre": "Rock",
+    "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/affiche-musicale-propulse.png"
   },
   {
     "id": "139e2bd511c4285b",
@@ -7153,7 +7165,7 @@
   },
   {
     "id": "baad398b705c69ca",
-    "artist": "Meet the Beat Vermont Z Cat Electric Universe Hu Bee Varanoi",
+    "artist": "Meet the Beat: Vermont, Z-Cat, Electric Universe, Hu Bee, Varanoi",
     "date": "2027-01-29T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -7296,8 +7308,8 @@
     "image_url": "https://static.wixstatic.com/media/89881d_ec1c695a4c124a03b8b45706dd2ec3ab~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/Venin%20Carmin%20-%20Sortie%2013.jpg"
   },
   {
-    "id": "bc51119a474401e8",
-    "artist": "Ver2Gris",
+    "id": "8f027a3f1b7fe0d6",
+    "artist": "Ver2Gris + Thelo + Philippine Poiraud + Tim Armania",
     "date": "2027-01-29T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -7500,8 +7512,8 @@
     "image_url": null
   },
   {
-    "id": "5c357b4c1f4bd81c",
-    "artist": "2Much Presents DJ Schnake All Night Long",
+    "id": "108d9b92bc35cd99",
+    "artist": "2Much Presents DJ Schnake",
     "date": "2027-01-30T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -7580,19 +7592,19 @@
     "price": "8/11 €",
     "url": "https://shotgun.live/fr/events/dancehall-rave-paris",
     "source": "le-chinois",
-    "genre": "Reggae / Dub",
+    "genre": "Rap / Hip-Hop",
     "image_url": null
   },
   {
-    "id": "5cfdde444ec1aed8",
-    "artist": "Dummy",
+    "id": "3645fa29ba7d25e6",
+    "artist": "Dummy + Magasin + Freshberry",
     "date": "2027-01-30T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/11/13 €",
     "url": "https://link.dice.fm/Yd857838aa2c",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-12/eea33312-e0d4-4a1d-be28-2e9193efd4c5.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -7678,6 +7690,18 @@
     "source": "bataclan",
     "genre": null,
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/kravboca_1920_0_fc8493ddb5.jpg"
+  },
+  {
+    "id": "b7808f574a8b756b",
+    "artist": "Le Filip",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/01/30/le-filip-la-cabane",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/71ebe5e11b35ba5f942ff0dae6af2acd09aec256-540x540.jpg"
   },
   {
     "id": "5ad2e28b0e3d8dba",
@@ -7844,7 +7868,7 @@
     "price": null,
     "url": "https://lamarbrerie.fr/winter-family-radio-hito/",
     "source": "la-marbrerie",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/12/La-Marbrerie-1080.png"
   },
   {
@@ -7992,6 +8016,18 @@
     "image_url": "https://files.offi.fr/programmation/3359959/images/1000/12f9a8d3b3bc0942563a42d31eaaf544.png"
   },
   {
+    "id": "4d45e68e353f3e62",
+    "artist": "Les Élèves du Conservatoire de Bagnolet",
+    "date": "2027-01-31T20:00:00",
+    "venue": "La Marbrerie",
+    "city": "Montreuil",
+    "price": null,
+    "url": "https://lamarbrerie.fr/brunch-en-musique-avec-les-eleves-du-conservatoire-de-bagnolet/",
+    "source": "la-marbrerie",
+    "genre": null,
+    "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/12/5.png"
+  },
+  {
     "id": "098255131b621876",
     "artist": "Porgy and Bess",
     "date": "2027-01-31T20:00:00",
@@ -8014,18 +8050,6 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": null
-  },
-  {
-    "id": "3f485e56bc077911",
-    "artist": "Élèves du Conservatoire de Bagnolet",
-    "date": "2027-01-31T20:00:00",
-    "venue": "La Marbrerie",
-    "city": "Montreuil",
-    "price": null,
-    "url": "https://lamarbrerie.fr/brunch-en-musique-avec-les-eleves-du-conservatoire-de-bagnolet/",
-    "source": "la-marbrerie",
-    "genre": null,
-    "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/12/5.png"
   },
   {
     "id": "b0474f28b834ea14",
@@ -8064,15 +8088,15 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/4fa04619fd743033a1cb3d6724e0ab18/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "f61fd65fba3fa7a0",
-    "artist": "Mynolia",
+    "id": "0b37bccf45d5b78b",
+    "artist": "Mynolia + Attention Please",
     "date": "2027-02-01T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
     "url": "https://link.dice.fm/Wa158faedeef",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-12/fca10f8e-40a1-4c1e-b4f3-a64f7a2820c7.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -8273,7 +8297,7 @@
     "date": "2027-02-02T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "40 €",
+    "price": "À partir de 40 €",
     "url": "https://www.sallepleyel.com/evenement/erik-truffaz-antonio-lizana/",
     "source": "salle-pleyel",
     "genre": "Jazz / Soul",
@@ -8432,7 +8456,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/christophe-mae-en-concert-03-fevrier-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Christophe_Mae_c9c7998342.jpg"
   },
   {
@@ -8465,7 +8489,7 @@
     "date": "2027-02-03T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "74 €",
+    "price": "À partir de 74 €",
     "url": "https://www.sallepleyel.com/evenement/pasion-de-buena-vista/",
     "source": "salle-pleyel",
     "genre": "Folk / Monde",
@@ -8784,18 +8808,6 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/09/echo-phonics-channel-one-atabal-concert-biarritz.jpg"
   },
   {
-    "id": "54eca98487fb7067",
-    "artist": "Danilo Plessow & Marcellus Pittman",
-    "date": "2027-02-05T20:00:00",
-    "venue": "La Bellevilloise",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.labellevilloise.com/evenement/free-your-funk-danilo-plessow-mcde-marcellus-pittman/",
-    "source": "la-bellevilloise",
-    "genre": "Électro",
-    "image_url": "https://www.labellevilloise.com/uploads/2026/12/fyf-mcde-2027-felix-ig-b01-768x960.jpg"
-  },
-  {
     "id": "ad827f5aebf634f0",
     "artist": "Dominique a + Savanah",
     "date": "2027-02-05T20:00:00",
@@ -8844,6 +8856,18 @@
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-02-05-feldup-tv_proc.webp"
   },
   {
+    "id": "41fc523ad789338e",
+    "artist": "Free Your Funk : Danilo Plessow (Mcde) & Marcellus Pittman",
+    "date": "2027-02-05T20:00:00",
+    "venue": "La Bellevilloise",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.labellevilloise.com/evenement/free-your-funk-danilo-plessow-mcde-marcellus-pittman/",
+    "source": "la-bellevilloise",
+    "genre": "Électro",
+    "image_url": "https://www.labellevilloise.com/uploads/2026/12/fyf-mcde-2027-felix-ig-b01-768x960.jpg"
+  },
+  {
     "id": "3abb80c93fe3cb6b",
     "artist": "HearThuG All Night Long",
     "date": "2027-02-05T20:00:00",
@@ -8876,7 +8900,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/le-bal-chaloupe-release-party-bordeaux/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Folk / Monde",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2024/07/og.jpg"
   },
   {
@@ -8928,8 +8952,8 @@
     "image_url": "https://files.offi.fr/programmation/3308666/images/1000/f92d991a738bb8be5553af276ba5cfa4.jpg"
   },
   {
-    "id": "e4c72373b7b4853d",
-    "artist": "Nyght + Lorsque les Volcans Dorment ft Allie Rozetta (Vj)",
+    "id": "78e6a1df544ef728",
+    "artist": "Nyght + Lorsque les Volcans Dorment ft Allie Rozetta",
     "date": "2027-02-05T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
@@ -8952,8 +8976,8 @@
     "image_url": null
   },
   {
-    "id": "1865383a98c29ff3",
-    "artist": "One Step Closer",
+    "id": "a2cf851d60f371a4",
+    "artist": "One Step Closer + Turn of Phrase + Supernova + UpXRights",
     "date": "2027-02-05T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -9001,7 +9025,7 @@
   },
   {
     "id": "11344377c94e25c2",
-    "artist": "The Lost Island Evil Grimace vs Paul Seul Manu le Malin vs Rabbeat Drymk Urumi M a",
+    "artist": "The Lost Island: Evil Grimace vs Paul Seul, Manu le Malin vs Rabbeat, Drymk, Urumi, M.a",
     "date": "2027-02-05T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -9192,6 +9216,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/12/Image-site-Trabendo-15.jpg"
   },
   {
+    "id": "af240fbe06f3818f",
+    "artist": "Bring Your Soul",
+    "date": "2027-02-06T20:00:00",
+    "venue": "La Bellevilloise",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.labellevilloise.com/evenement/bring-your-soul/",
+    "source": "la-bellevilloise",
+    "genre": "Jazz / Soul",
+    "image_url": "https://www.labellevilloise.com/uploads/2026/11/format-insta-belleviloise-1.png"
+  },
+  {
     "id": "79f8294ffe7a84fe",
     "artist": "Dafra One Man Band + Paul Val",
     "date": "2027-02-06T20:00:00",
@@ -9212,7 +9248,7 @@
     "price": "48/81 €",
     "url": "https://shotgun.live/fr/events/disorder-festival-a-dark-celebration",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Metal",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/A4-DISORDER-FESTIVAL-Full-Lineup-scaled.jpg"
   },
   {
@@ -9233,7 +9269,7 @@
     "date": "2027-02-06T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "40 €",
+    "price": null,
     "url": "https://www.sallepleyel.com/evenement/everybody-knows-leonard-cohen/",
     "source": "salle-pleyel",
     "genre": "Folk / Monde",
@@ -9320,7 +9356,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/leman/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/09/leman-780x560-1.jpg"
   },
   {
@@ -9384,8 +9420,8 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6931c4ab790e7100413544.jpg"
   },
   {
-    "id": "b062e4c7f9fef8ac",
-    "artist": "Toulouse Dub Club 48 Ondubground feat Twan Tee Roots Raid feat Tamilla and MC Dandan Kandee Swanga Odg DJ Set",
+    "id": "2185047e6f87e459",
+    "artist": "Toulouse Dub Club 48: Ondubground, Twan Tee, Roots Raid, Tamilla, MC Dandan, Kandee, Swanga, Odg",
     "date": "2027-02-06T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -9560,7 +9596,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/sunday-tribute-the-beatles-7th-feb-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": null
   },
   {
@@ -9600,8 +9636,8 @@
     "image_url": "https://files.offi.fr/programmation/3225757/images/1000/deda49ecd35f799ef2b3fb8c1447d1cc.jpg"
   },
   {
-    "id": "e0b219027ea25297",
-    "artist": "From Salem",
+    "id": "051b750a912452d2",
+    "artist": "From Salem + Namura + Pink's Wife",
     "date": "2027-02-08T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -9860,12 +9896,12 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/big-d/",
     "source": "la-bellevilloise",
-    "genre": "Reggae / Dub",
+    "genre": null,
     "image_url": "https://www.labellevilloise.com/uploads/2026/09/post-ig-768x960.png"
   },
   {
-    "id": "daf32b7e641845db",
-    "artist": "Cardiel",
+    "id": "ce5545fd02b911aa",
+    "artist": "Cardiel + Tigerleech + Mauvaise Foi",
     "date": "2027-02-10T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -9908,7 +9944,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/farveblind-10th-feb-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/d02bbbf944bd3c61c301d99a6832ed8f/500x500-000000-80-0-0.jpg"
   },
   {
@@ -10016,7 +10052,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/clair-obscur-expedition-33-a-painted-symphony-11-fevrier-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Clair_Obscur_57eefc43ff.png"
   },
   {
@@ -10088,7 +10124,7 @@
     "price": "18 €",
     "url": "https://dice.fm/event/l8m52r-mercy-girl-11th-feb-le-chinois-paris-tickets?lng=fr",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-09-16/75772903-2e01-499e-b20c-86b691d5be57.jpg?rect=0%2C2003%2C4867%2C2920&w=1300&h=630&auto=compress"
   },
   {
@@ -10268,7 +10304,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/55asky-bien-public/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/09/photo-annonce-768x768.png"
   },
   {
@@ -10392,18 +10428,6 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2605041140270.png"
   },
   {
-    "id": "e4bc9e04e9f3b3a2",
-    "artist": "La Maison Tellier + Marty",
-    "date": "2027-02-12T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/v-12-02-27-la-maison-tellier-marty/",
-    "source": "les-docks-cahors",
-    "genre": "Pop",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/958-illustration_id-1771336211-1000x600.webp"
-  },
-  {
     "id": "711189b8de36370d",
     "artist": "Mahler : Titan",
     "date": "2027-02-12T20:00:00",
@@ -10440,15 +10464,15 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/81f3d08624348f99034a3a5332c87d6e97ba4f0e-6800x9066.jpg"
   },
   {
-    "id": "48ea966de8256e24",
-    "artist": "Pales",
+    "id": "65b4f3a86c3f7a3b",
+    "artist": "Pales + Prairie Meuh Meuh + Grenade",
     "date": "2027-02-12T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
     "url": "https://link.dice.fm/Ndfcb41aebfd",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-01/bd48b28f-6c2d-4018-8056-0da617f8a7c8.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -10668,18 +10692,6 @@
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/10/1920x1080Bina_Paris27.jpg"
   },
   {
-    "id": "ed5d32d5652db5ae",
-    "artist": "Celtic Legends",
-    "date": "2027-02-13T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/celtic-legends-25th-anniversary-tour-13-fevrier-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Celtic_Legends_48d8fe2401.jpg"
-  },
-  {
     "id": "c8cdeb86f7bd8eb2",
     "artist": "Chair de Poule",
     "date": "2027-02-13T20:00:00",
@@ -10688,7 +10700,7 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/chair-de-poule/",
     "source": "la-bellevilloise",
-    "genre": "Électro",
+    "genre": null,
     "image_url": "https://www.labellevilloise.com/uploads/2026/12/ab7418f2-c66f-4e82-accd-348af3fd08d2.jpg"
   },
   {
@@ -10800,6 +10812,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/30423d199de6f360e23859aa52100119/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "58830c3a5689b0f9",
+    "artist": "Return: Zwilling, Eskha, Zadix, Fioraella",
+    "date": "2027-02-13T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/02/13/return-zwilling-eskha-zadix-fioraella",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/c5739a624916af1df2cacf110786c147a94fb51c-1320x900.png"
+  },
+  {
     "id": "9bd9845e709cd7c2",
     "artist": "Revolution Above Disorder",
     "date": "2027-02-13T20:00:00",
@@ -10824,8 +10848,8 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/sim-elysee-montmartre-1.jpg"
   },
   {
-    "id": "5d709c2c179f9ed1",
-    "artist": "The Gentle Spring",
+    "id": "386cbd3e7762a2b6",
+    "artist": "The Gentle Spring + The Proctors + Maybe Margate",
     "date": "2027-02-13T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -10906,6 +10930,18 @@
     "source": "le-triton",
     "genre": "Rock",
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M22QNY2W50P6YD26EEP3C1AQ.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261219%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261219T044505Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0df890a15528bb5308871f82c870d7bf52325453a6723b24a488ed7b80505a6f"
+  },
+  {
+    "id": "d2311d879ba6621c",
+    "artist": "Ocarina of Time",
+    "date": "2027-02-14T15:00:00",
+    "venue": "Casino de Paris",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.casinodeparis.fr/fr/Ocarina-Of-Time-Un-Conte-Symphonique-13-F%C3%A9vrier-2027-Billetterie-Paris",
+    "source": "casino-de-paris",
+    "genre": null,
+    "image_url": null
   },
   {
     "id": "08edaed38bf0cd7c",
@@ -10990,18 +11026,6 @@
     "source": "bataclan",
     "genre": null,
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_sans_texte_0_cbe26a0729.jpg"
-  },
-  {
-    "id": "87e0db19602a45fa",
-    "artist": "Flashdance",
-    "date": "2027-02-14T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/flashdance-the-musical-14-fevrier-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Pop",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Flashdance_217152fc9f.png"
   },
   {
     "id": "6b4a01558bb76b3c",
@@ -11112,8 +11136,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c3151c7e9999f5fbdb786d42a949f42b/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "322891a67f9c92a9",
-    "artist": "Buzz Kull",
+    "id": "7fb2c3862bfe4aac",
+    "artist": "Buzz Kull + Otto Diva",
     "date": "2027-02-15T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -11148,12 +11172,12 @@
     "image_url": "https://www.labellevilloise.com/uploads/2026/11/neth-priere-cain-paris-4x5-1-768x960.jpg"
   },
   {
-    "id": "ee61c1e21ebd46ab",
-    "artist": "One Vision of Queen feat. Marc Martel",
+    "id": "6d83dcfabcbcc11f",
+    "artist": "One Vision of Queen",
     "date": "2027-02-15T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "61 €",
+    "price": "À partir de 61 €",
     "url": "https://www.sallepleyel.com/evenement/one-vision-of-queen-2027/",
     "source": "salle-pleyel",
     "genre": "Rock",
@@ -11345,7 +11369,7 @@
     "date": "2027-02-17T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "59 €",
+    "price": "À partir de 59 €",
     "url": "https://www.sallepleyel.com/evenement/dominguinho/",
     "source": "salle-pleyel",
     "genre": "Folk / Monde",
@@ -11468,7 +11492,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/andre-rieu-en-concert-18-fevrier-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Folk / Monde",
+    "genre": null,
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Andre_Rieujpg_0fd022e008.jpg"
   },
   {
@@ -11528,7 +11552,7 @@
     "price": null,
     "url": "https://www.rockschool-barbey.com/agenda/1291/le-talu",
     "source": "rock-school-barbey",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/8de58666c6d50d0bc356e7ec57fe077564f4a506.jpg"
   },
   {
@@ -11880,8 +11904,8 @@
     "image_url": "https://www.ampli.asso.fr/wp-content/uploads/2026/12/469955604_122161686122270099_2731199603343331304_n-e1796226869923.jpg"
   },
   {
-    "id": "7de3d2b042ade762",
-    "artist": "Worakls",
+    "id": "308cd7acca336af7",
+    "artist": "Worakls: Ouverture, Ekaterina Shelehova, Antonin Winter",
     "date": "2027-02-19T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -11948,7 +11972,7 @@
     "price": null,
     "url": "https://lebikini.com/2027/02/20/aupinard",
     "source": "le-bikini",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6adbc4afd3a5b6d32210f49703d341740a012fd9-1920x1080.png"
   },
   {
@@ -11960,7 +11984,7 @@
     "price": "17 €",
     "url": "https://dice.fm/event/bvlmok-aurat-20th-feb-le-chinois-paris-tickets",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Électro",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-11/a57f4790-3d20-49a2-ba35-72453c5dc9c8.jpg?rect=64%2C0%2C1920%2C1152&w=1300&h=630&auto=compress"
   },
   {
@@ -12024,8 +12048,8 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/1_1_klang_press-scaled.jpg"
   },
   {
-    "id": "1cd293034d0e3c85",
-    "artist": "Lb Aka Labat",
+    "id": "929ba19b958cc7a9",
+    "artist": "Lb Aka Labat, Olympe4000, Thelma",
     "date": "2027-02-20T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -12044,7 +12068,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/maison-blanche-dj-set-bordeaux/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/maison-blanche-raphael-chene-7-960x1440.jpg"
   },
   {
@@ -12221,7 +12245,7 @@
     "date": "2027-02-21T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "54 €",
+    "price": "À partir de 54 €",
     "url": "https://www.sallepleyel.com/evenement/masego/",
     "source": "salle-pleyel",
     "genre": "Rap / Hip-Hop",
@@ -12252,8 +12276,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/6851b5774cf9b8b8f5667b249b33528e/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "b81e762cfaf31fa6",
-    "artist": "Sunday Tribute – Anniversaire du Supersonic (Best of Rock)",
+    "id": "66c3db145dad5ae4",
+    "artist": "Sunday Tribute – Anniversaire du Supersonic",
     "date": "2027-02-21T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
@@ -12269,7 +12293,7 @@
     "date": "2027-02-22T20:00:00",
     "venue": "Salle Pleyel",
     "city": "Paris",
-    "price": "44 €",
+    "price": "À partir de 44 €",
     "url": "https://www.sallepleyel.com/evenement/emeli-sande/",
     "source": "salle-pleyel",
     "genre": "Jazz / Soul",
@@ -12324,15 +12348,15 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/sheryfa-luna-trianon-1.jpg"
   },
   {
-    "id": "7429743be633af7c",
-    "artist": "Toomanystrikers",
+    "id": "94709268e5ed0c9e",
+    "artist": "Toomanystrikers World Tour",
     "date": "2027-02-22T20:00:00",
     "venue": "La Bellevilloise",
     "city": "Paris",
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/toomanystrikers-world-tour/",
     "source": "la-bellevilloise",
-    "genre": null,
+    "genre": "Folk / Monde",
     "image_url": "https://www.labellevilloise.com/uploads/2026/10/paris2-2.png"
   },
   {
@@ -12440,7 +12464,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/master-peace-23rd-feb-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/3b1c5b6ca3ea80425468f870ae9387c9/500x500-000000-80-0-0.jpg"
   },
   {
@@ -12490,18 +12514,6 @@
     "source": "salle-nougaro",
     "genre": "Chanson",
     "image_url": "https://sallenougaro.com/wp-content/uploads/2026/06/Yves-Jamait.png"
-  },
-  {
-    "id": "766b97be50ec3c95",
-    "artist": "La Bobine",
-    "date": "2027-02-24T14:30:00",
-    "venue": "LA PRADE",
-    "city": "Pradines",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/mer-24-02-27-14h30-la-bobine-cine-concert-a-la-prade-pradines/",
-    "source": "les-docks-cahors",
-    "genre": null,
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/LA-BOBINE-CreditPhoto@JulienPoulain-1000x600.jpg"
   },
   {
     "id": "31f60de727dc57b1",
@@ -12660,10 +12672,10 @@
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/09/2027-02-25-noepreszow.webp"
   },
   {
-    "id": "7a2012efe57aa7ec",
+    "id": "266021ee68369e35",
     "artist": "Paolo",
     "date": "2027-02-25T20:00:00",
-    "venue": "le rex",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/02/25/paolo-le-rex",
@@ -12951,7 +12963,7 @@
     "id": "29149a4bea508b00",
     "artist": "Kid Wise",
     "date": "2027-02-26T20:00:00",
-    "venue": "le metronum",
+    "venue": "Le Metronum",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/02/26/kid-wise-le-metronum",
@@ -12961,7 +12973,7 @@
   },
   {
     "id": "ba1a2252317e78e4",
-    "artist": "Koalition Acid Edition Amygalda Dica Gea Laton Raver Yes Didier Sinay",
+    "artist": "Koalition Acid Edition: Amygalda, Dica, Gea, Laton, Raver, Yes, Didier Sinay",
     "date": "2027-02-26T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -12982,18 +12994,6 @@
     "source": "point-ephemere",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-02/890c297e-14a4-44ab-87e7-459857aed45a.jpg?rect=0%2C600%2C3000%2C1800&w=1300&h=630&auto=compress"
-  },
-  {
-    "id": "157f82ee5fc277f8",
-    "artist": "Les Sheriff + Wat",
-    "date": "2027-02-26T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/v-26-02-27-les-sheriff-wat/",
-    "source": "les-docks-cahors",
-    "genre": "Rock",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/1080x1350-les-sheriff-1.jpg1_-1000x600.webp"
   },
   {
     "id": "8c7d880f55fe7c6d",
@@ -13040,7 +13040,7 @@
     "price": null,
     "url": "https://www.labellevilloise.com/evenement/sueco/",
     "source": "la-bellevilloise",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://www.labellevilloise.com/uploads/2026/12/sueco-4x5-1.png"
   },
   {
@@ -13224,8 +13224,8 @@
     "image_url": "https://www.rockschool-barbey.com/media/cache/cover/images/5ed5a6944a6fa74b91381bdf1a165212fbc5d01e.jpg"
   },
   {
-    "id": "45b856af0e2103ed",
-    "artist": "Brighter Death Now",
+    "id": "658f18a6587bf81e",
+    "artist": "Brighter Death Now + Trepaneringsritualen + Arcana + Kariti",
     "date": "2027-02-27T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -13249,7 +13249,7 @@
   },
   {
     "id": "fa3a89039a392c0e",
-    "artist": "Cult of Luna Bruit Youth Code",
+    "artist": "Cult of Luna, Bruit, Youth Code",
     "date": "2027-02-27T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -13356,27 +13356,15 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a3cee4e6c2a9928ae7482ed35c836077/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "9edc506f5ecbb5ca",
-    "artist": "Le Lac des Cygnes",
-    "date": "2027-02-27T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/le-lac-des-cygnes-ballet-et-orchestre-27-fevrier-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": null
-  },
-  {
-    "id": "8282e4b00e97d3a5",
-    "artist": "Records Loveshy",
+    "id": "ad0410b47fd42ec6",
+    "artist": "Loveshy",
     "date": "2027-02-27T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
     "price": null,
     "url": "https://supersonic-club.fr/evenement/loveshy/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/11/Loveshy_Paris27_1x1.jpg"
   },
   {
@@ -13452,8 +13440,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/0609eafac9a07385b78c78ec7a49e575/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "afc737eb8ec8e061",
-    "artist": "Baphy",
+    "id": "f921c88080578630",
+    "artist": "Baphy + Midsummer Blaze + In Der Welt",
     "date": "2027-02-28T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -13474,18 +13462,6 @@
     "source": "zenith-paris",
     "genre": "Électro",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aad59b8f1a33457215398.jpg"
-  },
-  {
-    "id": "c6899fc6adf100fd",
-    "artist": "Magic System",
-    "date": "2027-02-28T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/magic-system-la-tournee-des-30-ans-28-fevrier-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Pop",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Magic_System_a8cd86a7cf.jpg"
   },
   {
     "id": "dd3dcc97fbb9d6e3",
@@ -13620,8 +13596,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f19b9d1ca810d87af1247048240aa823/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "0a634dcd84e05ccd",
-    "artist": "Dead Butterflies",
+    "id": "14ac754e60f80d3a",
+    "artist": "Dead Butterflies + Sun Sign",
     "date": "2027-03-02T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -14012,7 +13988,7 @@
     "price": null,
     "url": "https://lebikini.com/2027/03/04/sam-sauvage",
     "source": "le-bikini",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ab8bf5502b83cd8be44a68fa0a2614a0b621a0ae-1320x900.png"
   },
   {
@@ -14098,18 +14074,6 @@
     "source": "la-maroquinerie",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/30d83221e15597299f1f1cf36804d409/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "0b0bc972d08d8e2b",
-    "artist": "Astérotypie + David Bleu & Walter",
-    "date": "2027-03-05T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/v-05-03-27-asterotypie/",
-    "source": "les-docks-cahors",
-    "genre": "Rock",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/04/Astereotypie-lotobus-1000x600.jpg"
   },
   {
     "id": "5a9d426d0169436b",
@@ -14208,6 +14172,18 @@
     "image_url": "https://lecafemusic.com/sites/cafemusic/files/styles/16x9_1920/public/2026-10/chris-hopkins-galerie-image-1536x725.webp?h=38c26aa1&itok=uVmeZ2QI"
   },
   {
+    "id": "56a5f976942c2d90",
+    "artist": "Grade 2",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/grade-2/",
+    "source": "supersonic",
+    "genre": "Rock",
+    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/12/Grade2_Paris27_1x1.jpg"
+  },
+  {
     "id": "03606009e4d2abfb",
     "artist": "High Fade",
     "date": "2027-03-05T20:00:00",
@@ -14232,6 +14208,18 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/018c1f22bacd3a1f9cdc4595426bd7f70b858f8b-1320x900.png"
   },
   {
+    "id": "427528c4b7f2c78c",
+    "artist": "JeanJass",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Le Bikini",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/05/jeanjass-la-cabane",
+    "source": "le-bikini",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/0cd39c912a81e8369b680bd6bd5b1d727ec17981-1079x1079.jpg"
+  },
+  {
     "id": "3653df8518de8ef8",
     "artist": "Jeanjass",
     "date": "2027-03-05T20:00:00",
@@ -14252,7 +14240,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/keshavara-5th-mar-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f76664a1e32e6de6decc6f253ee7fc53/500x500-000000-80-0-0.jpg"
   },
   {
@@ -14338,18 +14326,6 @@
     "source": "olympia",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3360149/images/1000/ac57e5e6423a2d1f3e227e508dc23c66.jpg"
-  },
-  {
-    "id": "6d3c8a67bd3bda55",
-    "artist": "Records Grade 2",
-    "date": "2027-03-05T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/grade-2/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/12/Grade2_Paris27_1x1.jpg"
   },
   {
     "id": "924c99df019a341b",
@@ -14509,7 +14485,7 @@
   },
   {
     "id": "dc1e2a9271c5b9af",
-    "artist": "Dirty Is 20 Mefjus Subsonic Simula Napes Raido",
+    "artist": "Dirty Is 20: Mefjus, Subsonic, Simula, Napes, Raido",
     "date": "2027-03-06T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -14532,15 +14508,27 @@
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/03/draconian-paris-header.png"
   },
   {
-    "id": "5806656ce08ea6e8",
-    "artist": "John Williams et Hans Zimmer",
+    "id": "6d053b8e32489a90",
+    "artist": "Guillaume Meurice",
+    "date": "2027-03-06T20:00:00",
+    "venue": "Salle Horizon Pyrenees",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/06/guillaume-meurice-salle-horizon-pyrenees",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/83ae5f8787b5b1a8c8ee769f037546e5b9430f58-854x1280.jpg"
+  },
+  {
+    "id": "b01a2e09c7f1f7e1",
+    "artist": "Les Musiques de John Williams et Hans Zimmer",
     "date": "2027-03-06T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/les-musiques-de-john-williams-et-hans-zimmer-en-concert-symphonique-06-mars-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_John_Williams_et_Hans_Zimmer_name_5a1dd9371e.jpg"
   },
   {
@@ -14804,7 +14792,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/high-fade-7-mars-bien-public/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Jazz / Soul",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/alt-main-860x1440.jpg"
   },
   {
@@ -14840,7 +14828,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Marine-22096",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69cea11c46eb1776439123.jpg"
   },
   {
@@ -14928,8 +14916,8 @@
     "image_url": null
   },
   {
-    "id": "9e05a9e7077d0539",
-    "artist": "The Vibeke Saugestad Band",
+    "id": "12d4c0942717062e",
+    "artist": "The Vibeke Saugestad Band + Primitive Chaos",
     "date": "2027-03-07T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -15180,8 +15168,8 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/04/650x650_cigale.png"
   },
   {
-    "id": "cc4e90f9207244e6",
-    "artist": "Theocracy",
+    "id": "869fa9a450f207f6",
+    "artist": "Theocracy + Sunburst + Signum Regis",
     "date": "2027-03-09T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -15492,8 +15480,8 @@
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-03-11dslz.webp"
   },
   {
-    "id": "448dd1dcb9c2867c",
-    "artist": "Estelle Mortelle",
+    "id": "d22dbd1a50253015",
+    "artist": "Estelle Mortelle + Tessina",
     "date": "2027-03-11T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -15800,7 +15788,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Flora%20Fishbach-21637",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/68b8799504588604608512.png"
   },
   {
@@ -15836,7 +15824,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/hoshi-bonjour-docteur-tour-12-mars-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Hoshi_22fd2c2968.jpg"
   },
   {
@@ -15912,18 +15900,6 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/aa1b573062f715d3f1ce502498712582/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "48fc765ca04ad2bd",
-    "artist": "Records Steinza",
-    "date": "2027-03-12T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/steinza/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/10/Steinza_Paris27_1x1.jpg"
-  },
-  {
     "id": "37dfbbfab7ef2546",
     "artist": "Sean",
     "date": "2027-03-12T20:00:00",
@@ -15946,6 +15922,18 @@
     "source": "paloma-nimes",
     "genre": "Rock",
     "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/05/-copyright-nicko-guihal-2-scaled.jpg"
+  },
+  {
+    "id": "ece29ad58a763a3b",
+    "artist": "Steinza",
+    "date": "2027-03-12T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/steinza/",
+    "source": "supersonic",
+    "genre": "Pop",
+    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/10/Steinza_Paris27_1x1.jpg"
   },
   {
     "id": "07153fa0c1129ebf",
@@ -16052,7 +16040,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/bombargo-13th-mar-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a9bfc6b78b6875037cbb7e0722026617/500x500-000000-80-0-0.jpg"
   },
   {
@@ -16071,7 +16059,7 @@
     "id": "daa8d766aa0462ef",
     "artist": "Deluxe",
     "date": "2027-03-13T20:00:00",
-    "venue": "zenith de toulouse",
+    "venue": "Zenith de Toulouse",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/03/13/deluxe-zenith-de-toulouse",
@@ -16104,18 +16092,6 @@
     "image_url": "http://www.legrandrex.com/images/evenements/Sanstitre_0.png"
   },
   {
-    "id": "39b04d94c3e50699",
-    "artist": "Elisa Do Brasil + Delaurentis",
-    "date": "2027-03-13T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/s-13-03-27-elisa-do-brasil-delaurentis/",
-    "source": "les-docks-cahors",
-    "genre": "Électro",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/IMG_12271-1000x600.webp"
-  },
-  {
     "id": "45c90e00f2c48224",
     "artist": "Family Values",
     "date": "2027-03-13T20:00:00",
@@ -16140,8 +16116,20 @@
     "image_url": "https://centresculturels.limoges.fr/sites/centres_culturels/files/stratis_openagenda/images/65f85559ff7e48789044037b47776449.full.image.jpg"
   },
   {
+    "id": "56de8f3331d02ea1",
+    "artist": "Finn Forster",
+    "date": "2027-03-13T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/finn-forster/",
+    "source": "supersonic",
+    "genre": "Pop",
+    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/10/Finn-Forster_Paris27_1080x1080.jpg"
+  },
+  {
     "id": "87c3fed1d626c4cf",
-    "artist": "Fury Dual Damage Cassie Raptor Unexist Marlen Blaze",
+    "artist": "Fury: Dual Damage, Cassie Raptor, Unexist, Marlen Blaze",
     "date": "2027-03-13T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -16296,16 +16284,16 @@
     "image_url": "https://paloma-nimes.fr/wp-content/uploads/2026/09/a-prioriser_mpl_4435_def-scaled.jpg"
   },
   {
-    "id": "be33c35e5bd9833b",
-    "artist": "Records Finn Forster",
+    "id": "3855611d0ef47644",
+    "artist": "Rob",
     "date": "2027-03-13T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
+    "venue": "UBLO",
+    "city": "Bordeaux",
     "price": null,
-    "url": "https://supersonic-club.fr/evenement/finn-forster/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/10/Finn-Forster_Paris27_1080x1080.jpg"
+    "url": "https://www.ublo-bordeaux.fr/agenda/rob-2027-03-13-2",
+    "source": "ublo",
+    "genre": null,
+    "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/f6b4d33a-bc6d-41c7-a6aa-aa506cb738a5.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
     "id": "fcbf342d232b10c6",
@@ -16464,8 +16452,8 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/jorge-vercillo-trianon.jpg"
   },
   {
-    "id": "d18d56bc257fb37d",
-    "artist": "Sanfara",
+    "id": "adabcd3288431a15",
+    "artist": "Sanfara Rap Night",
     "date": "2027-03-14T20:00:00",
     "venue": "La Bellevilloise",
     "city": "Paris",
@@ -16928,7 +16916,7 @@
     "price": "17 €",
     "url": "https://shotgun.live/fr/events/ajj",
     "source": "le-chinois",
-    "genre": "Folk / Monde",
+    "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/75dd00ced6b5d473bf362b79039881cb/500x500-000000-80-0-0.jpg"
   },
   {
@@ -17288,7 +17276,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/johan-papaconstantino/",
     "source": "bien-public",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/snapinstato-941530593-18129868681914790-2732820406706205309-n-scaled.jpg"
   },
   {
@@ -17314,6 +17302,18 @@
     "source": "la-cigale",
     "genre": "Rock",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/09/madam-credit-boby-1-scaled.jpg"
+  },
+  {
+    "id": "605b3cc6bdc80406",
+    "artist": "Manon Bril",
+    "date": "2027-03-19T20:00:00",
+    "venue": "Zenith Toulouse Metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/03/19/manon-bril-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/66fec4c9675e1eded8cff046355f28da5d1a7aa2-1200x630.jpg"
   },
   {
     "id": "a1441ac9a8b833f2",
@@ -17496,18 +17496,6 @@
     "image_url": "https://files.offi.fr/programmation/3225758/images/1000/e1d0537df2cf5439860add75491d350b.jpg"
   },
   {
-    "id": "ddfa3118c996536d",
-    "artist": "Ballet du Nord",
-    "date": "2027-03-20T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/s-20-03-27-bal-choregraphique-avec-ballet-du-nord/",
-    "source": "les-docks-cahors",
-    "genre": null,
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/20181214_ccnrbx-bal-gymnase_0100-1920x626-1-1000x600.jpg"
-  },
-  {
     "id": "bebafb3a3780e177",
     "artist": "Blueberry + Moonshine",
     "date": "2027-03-20T20:00:00",
@@ -17532,15 +17520,15 @@
     "image_url": null
   },
   {
-    "id": "27d6a995048e8c67",
+    "id": "249326b30fddbbfd",
     "artist": "Carbonne",
     "date": "2027-03-20T20:00:00",
-    "venue": "la cabane",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/03/20/carbonne-la-cabane",
     "source": "le-bikini",
-    "genre": null,
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/e7e9d0b866bce47adb37788119c072f68253f06d-1320x900.png"
   },
   {
@@ -17708,7 +17696,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/the-wldlfe-20th-mar-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/1a1b142f4e34069e7a42bb930af0f834/500x500-000000-80-0-0.jpg"
   },
   {
@@ -17844,20 +17832,8 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a6ccef89ef53273925181.jpg"
   },
   {
-    "id": "b4ceba816d1466d7",
-    "artist": "Records Will Linley + Isaac Levi",
-    "date": "2027-03-21T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/will-linley/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": null
-  },
-  {
-    "id": "5a8729b36965fa38",
-    "artist": "Sunday Tribute Disco \"Sunday Night Fever\" Abba, Bee Gees…",
+    "id": "f1937797c25fceaf",
+    "artist": "Sunday Tribute Disco \"Sunday Night Fever\"",
     "date": "2027-03-21T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
@@ -17866,6 +17842,18 @@
     "source": "supersonic",
     "genre": "Pop",
     "image_url": null
+  },
+  {
+    "id": "314343688c15fc7a",
+    "artist": "Will Linley + Isaac Levi",
+    "date": "2027-03-21T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/will-linley/",
+    "source": "supersonic",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/6cc981dd838d047c82e7d0998c5d65bb/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "535e73fa83747471",
@@ -17916,10 +17904,10 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/59b8b44bbb210824965437f7cffd78ce6d5fc291-1320x900.png"
   },
   {
-    "id": "6c0a517d8729ee55",
-    "artist": "Eliott Doyle C Est Quoi la Suite",
+    "id": "764862e2605182ac",
+    "artist": "Eliott Doyle",
     "date": "2027-03-22T20:00:00",
-    "venue": "la cabane",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/03/22/eliott-doyle-c-est-quoi-la-suite-la-cabane",
@@ -17964,8 +17952,8 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2610301059160.png"
   },
   {
-    "id": "1f44a733cd23e652",
-    "artist": "George !",
+    "id": "0391b0c7419c5943",
+    "artist": "George ! + Judy Bloom",
     "date": "2027-03-23T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -18636,22 +18624,10 @@
     "image_url": "https://files.offi.fr/programmation/3169724/images/1000/334027c5c6b7378239963c11e5ef7d45.png"
   },
   {
-    "id": "0b0fe3ea3b77ea1b",
-    "artist": "Trois Cafés Gourmands + Stéphanie Della Rocca",
-    "date": "2027-03-26T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/v-26-03-27-trois-cafes-gourmands-font-une-pause-aux-docks/",
-    "source": "les-docks-cahors",
-    "genre": "Chanson",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/visuel-a-prioriser1-1000x600.webp"
-  },
-  {
-    "id": "03de6ec8095f18ee",
+    "id": "7ffacaff9b747d7f",
     "artist": "Wamen",
     "date": "2027-03-26T20:00:00",
-    "venue": "le rex",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/03/26/wamen-le-rex",
@@ -19009,14 +18985,14 @@
   },
   {
     "id": "96e5198e737a571d",
-    "artist": "Sunsept Piazza Raphael Palmeer Essun Giammo Clovis Yayo Ponso",
+    "artist": "Sunsept: Piazza, Raphael, Palmeer, Essun, Giammo, Clovis, Yayo, Ponso",
     "date": "2027-03-28T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/03/28/sunsept-piazza-raphael-palmeer-essun-giammo-clovis-yayo-ponso",
     "source": "le-bikini",
-    "genre": "Rap / Hip-Hop",
+    "genre": "Électro",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/6a4024642c2136e436d00a2d7887d9be72b6a479-8000x5455.jpg"
   },
   {
@@ -19352,7 +19328,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/christophe-mae-en-concert-01-avril-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Christophe_Mae_aa27138f4d.jpg"
   },
   {
@@ -19536,18 +19512,6 @@
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/629ad712-2e19-42d2-94f3-36d25af59af4.jpg?width=1200&height=630&quality=85&resize=cover"
   },
   {
-    "id": "07733e52430b1b12",
-    "artist": "Aldebert",
-    "date": "2027-04-02T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/aldebert-enfantillages-jamais-adulte-02-avril-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Chanson",
-    "image_url": "https://content.arkeaarena.com/uploads/large_AA_Site_Aldebert_9856e574f4.jpg"
-  },
-  {
     "id": "1305b251fb40b183",
     "artist": "Aupinard",
     "date": "2027-04-02T20:00:00",
@@ -19620,6 +19584,18 @@
     "image_url": "https://www.bdxc.fr/media/events/morgan-heritage-86e3e1e6.webp"
   },
   {
+    "id": "aa1960a8ee9257d5",
+    "artist": "Mr Giscard",
+    "date": "2027-04-02T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/mr-giscard-2027-04-02",
+    "source": "ublo",
+    "genre": "Pop",
+    "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/4e41ab15-a5f5-4743-b483-b9540fe28e35.png?width=1200&height=630&quality=85&resize=cover"
+  },
+  {
     "id": "1255da505375153b",
     "artist": "Oria",
     "date": "2027-04-02T20:00:00",
@@ -19668,8 +19644,8 @@
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2027/04/SOFIE-BIRCH-CARRE-768x768.png"
   },
   {
-    "id": "11647188688fcbf3",
-    "artist": "Swansea Sound",
+    "id": "799bbecd11c82f2a",
+    "artist": "Swansea Sound + The Flatmates + Summer Camp Girlfriend",
     "date": "2027-04-02T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -19808,7 +19784,7 @@
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Daan-Junior-En-Concert-Live-03-Avril-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Folk / Monde",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/56353bf17c7785a198693c6c9e09a744/500x500-000000-80-0-0.jpg"
   },
   {
@@ -19824,8 +19800,8 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/enola-cox-trianon.jpg"
   },
   {
-    "id": "79d886a62d5fbaf6",
-    "artist": "Feel",
+    "id": "4363e381feac5c50",
+    "artist": "Feel + Radhika + Red Sleeping Beauty",
     "date": "2027-04-03T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -20052,18 +20028,6 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5509-carre-962.jpg"
   },
   {
-    "id": "d69a54c7aad291e7",
-    "artist": "La Belle au Bois Dormant",
-    "date": "2027-04-04T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/la-belle-au-bois-dormant-l-international-festival-ballet-04-avril-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_La_Belle_Au_Bois_Dormant_053b051e70.jpg"
-  },
-  {
     "id": "8c9e81732eb508c6",
     "artist": "Secret Chiefs 3",
     "date": "2027-04-05T20:00:00",
@@ -20220,8 +20184,8 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_paris_jackson_b235d800a6.jpg"
   },
   {
-    "id": "4081082f2ca54546",
-    "artist": "Peter Hook and the Light a Joy Division Celebration",
+    "id": "92df48e8ace50a3e",
+    "artist": "Peter Hook and the Light",
     "date": "2027-04-07T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -20256,10 +20220,10 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2609081109520.png"
   },
   {
-    "id": "ee5ad64d73fda744",
+    "id": "a2e1ebb334759951",
     "artist": "The Odds",
     "date": "2027-04-07T20:00:00",
-    "venue": "le rex",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/04/07/the-odds-le-rex",
@@ -20664,18 +20628,6 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5488-carre-957.jpg"
   },
   {
-    "id": "cbefac8ce64ae53b",
-    "artist": "Le Roi Soleil",
-    "date": "2027-04-10T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/le-roi-soleil-le-spectacle-10-avril-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Chanson",
-    "image_url": "https://content.arkeaarena.com/uploads/large_le_roi_soleil_82cf55c56a.jpg"
-  },
-  {
     "id": "aa0d1eb93a2e9693",
     "artist": "Les Yeux d'La Tête",
     "date": "2027-04-10T20:00:00",
@@ -20720,20 +20672,8 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/simple-minds-3342550.html",
     "source": "accor-arena",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3342550/images/1000/80e67021e56ffa1f4b26d295568ef8df.jpg"
-  },
-  {
-    "id": "f29a104d265cce7d",
-    "artist": "Super Parquet + La Cigüe",
-    "date": "2027-04-10T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/s-10-04-27-super-parquet-la-cigue/",
-    "source": "les-docks-cahors",
-    "genre": "Folk / Monde",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/08-PHOTO-Press-1-©-Ben-Pi-1000x600.webp"
   },
   {
     "id": "e7464da52bb610f3",
@@ -21240,8 +21180,8 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/474-illustration_id-1772726613.jpeg?h=ac120b43&itok=F-s3rrL-"
   },
   {
-    "id": "bb4826736b6748e8",
-    "artist": "35 Ans D Act Up Sud Ouest Agression Soror E Desertgirlz Claude Emmanuelle B2b Ttristana Vicky Trix Petasse du Ravin",
+    "id": "0a561cbec10482da",
+    "artist": "35 Ans d'Act Up Sud Ouest: Agression, Soror-E, Desertgirlz, Claude Emmanuelle, Ttristana, Vicky Trix, Petasse du Ravin",
     "date": "2027-04-16T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -21334,18 +21274,6 @@
     "source": "badaboum",
     "genre": "Rock",
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/11/JokerOut_Paris27_16x9.jpg"
-  },
-  {
-    "id": "89bacb47d5116cec",
-    "artist": "Marcus Gad & Tribe + Youthie",
-    "date": "2027-04-16T20:00:00",
-    "venue": "Les Docks",
-    "city": "Cahors",
-    "price": null,
-    "url": "https://lesdocks-cahors.fr/v-16-04-27-marcus-gad-tribe-youthie/",
-    "source": "les-docks-cahors",
-    "genre": "Reggae / Dub",
-    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/PHOTO-MARCUS-FALL261-1000x600.webp"
   },
   {
     "id": "c53f5c30f35052a4",
@@ -21517,7 +21445,7 @@
   },
   {
     "id": "8545047396b794f1",
-    "artist": "Noisia Samurai Breaks Eluun Smg Broma",
+    "artist": "Noisia, Samurai Breaks, Eluun, Smg, Broma",
     "date": "2027-04-17T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -21534,7 +21462,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "19 €",
-    "url": "https://dice.fm/event/nvrgr5-rue-oberkampf-17th-apr-le-chinois-paris-tickets?dice_id=wd0e3bdcaf00&fbclid=IwY2xjawU68VZleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ5MXFZRW52THllMjAySU5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEex8xClIspPz7KiDDMUfSevtd0V6GQLmzQho9QQs2RXTB29btrsg2z0fgqpXE_aem_Ro6tuN9bNzcu4sdwsT8uZQ&_branch_match_id=978738993366403553&utm_source=dice.fm&utm_campaign=event_share&utm_medium=event_share&_branch_referrer=H4sIAAAAAAAAA03IzU6DMAAA4LfZcSM4EEwWU7axoXZaBmNyIUALFMqPLVjowWc33vyOXzWOg3jabBjtmjWmOVkX7UZijTxkOE8LTXv%2By4Ti3f9cFVnOKN558lOf61SGpnWLGTn7E9BdliFvhsCR8cluQfSypBHyYYAMeHdjPzL04MwYrMFyDQ2Vd37ttK7MXXuIHbDA2pNQNfNFlVtYA%2Fl%2BaBYAjmS25j3zxPChHl%2Fp4QDD4kq%2BR6zdzBN6axWqehshofv3wNHtbOSi1JVWlF%2FD%2FZikpE383hyni51dVD5tBZYisKYYrX44KQjntCuTjPdSEL7bV7xvyS8tjdc4GAEAAA%253D%253D&lng=fr",
+    "url": "https://dice.fm/event/nvrgr5-rue-oberkampf-17th-apr-le-chinois-paris-tickets?dice_id=wd0e3bdcaf00&fbclid=IwY2xjawU68VZleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ5MXFZRW52THllMjAySU5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEex8xClIspPz7KiDDMUfSevtd0V6GQLmzQho9QQs2RXTB29btrsg2z0fgqpXE_aem_Ro6tuN9bNzcu4sdwsT8uZQ&_branch_match_id=978738993366403553&utm_source=dice.fm&utm_campaign=event_share&utm_medium=event_share&_branch_referrer=H4sIAAAAAAAAA03IzU6DMAAA4LfZcSM4EEwWU7axoXZaBmNyIUALFMqPLVjowWc33vyOXzWOg3jabBjtmjWmOVkX7UZijTxkOE8LTXv%2By4Ti3f9cFVnOKN558lOf61SGpnWLGTn7E9BdliFvhsCR8cluQfSypBHyYYAMeHdjPzL04MwYrMFyDQ2Vd37ttK7MXXuIHbDA2pNQNfNFlVtYA%2Fl%2BaBYAjmS25j3zxPChHl%2Fp4QDD4kq%2BR6zdzBN6axWqehshofv3wNHtbOSi1JVWlF%2F%2FZikpE383hyni51dVD5tBZYisKYYrX44KQjntCuTjPdSEL7bV7xvyS8tjdc4GAEAAA%3D%3D&lng=fr",
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-06/470015ec-47de-45d8-b74a-a65c51a5feda.jpg?rect=0%2C234%2C7008%2C4205&w=1300&h=630&auto=compress"
@@ -21548,7 +21476,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/sofiane-pamart-3143676.html",
     "source": "stade-de-france",
-    "genre": "Jazz / Soul",
+    "genre": null,
     "image_url": "https://files.offi.fr/programmation/3143676/images/1000/0828fc8c209156398b306fe9c44d2889.png"
   },
   {
@@ -21876,10 +21804,10 @@
     "image_url": "https://www.labellevilloise.com/uploads/2026/09/insta-768x960.png"
   },
   {
-    "id": "c60e3d12a62e4049",
+    "id": "26c488bda4733216",
     "artist": "Hippocampe Fou",
     "date": "2027-04-22T20:00:00",
-    "venue": "la cabane",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/04/22/hippocampe-fou-la-cabane",
@@ -22045,7 +21973,7 @@
   },
   {
     "id": "6d7160b563499894",
-    "artist": "Karnage X 20Contre1 Von Bikrav Marc Acardipane Mad Dog Vilain Modieval",
+    "artist": "Karnage X 20Contre1: Von Bikrav, Marc Acardipane, Mad Dog, Vilain, Modieval",
     "date": "2027-04-23T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -22068,10 +21996,10 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2023/03/1080x1080_sansecri.jpg"
   },
   {
-    "id": "bdb2bce39319132e",
+    "id": "c05c02d31fdaea66",
     "artist": "Lemofil",
     "date": "2027-04-23T20:00:00",
-    "venue": "le rex",
+    "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/04/23/lemofil-le-rex",
@@ -22236,6 +22164,18 @@
     "image_url": "https://i0.wp.com/www.atabal-biarritz.fr/wp-content/uploads/2026/12/bulego-27-atabal-concert-biarritz.jpg?fit=500%2C500&ssl=1"
   },
   {
+    "id": "99ee0e64d27082d6",
+    "artist": "Cucamaras",
+    "date": "2027-04-24T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/cucamaras/",
+    "source": "supersonic",
+    "genre": "Rock",
+    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/12/TMO_INSTA_CUCAMARAS_PARIS-e1796235869968.jpg"
+  },
+  {
     "id": "ef4fdcbc67fe225a",
     "artist": "Isaac Delusion",
     "date": "2027-04-24T20:00:00",
@@ -22246,6 +22186,18 @@
     "source": "zenith-paris",
     "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c27b85dbb95314330178.jpg"
+  },
+  {
+    "id": "eab843c0935c9a73",
+    "artist": "Lémofil",
+    "date": "2027-04-24T20:00:00",
+    "venue": "UBLO",
+    "city": "Bordeaux",
+    "price": null,
+    "url": "https://www.ublo-bordeaux.fr/agenda/lemofil-2027-04-24",
+    "source": "ublo",
+    "genre": "Chanson",
+    "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/ce8ae194-eaed-46dc-9086-c24201ea4f79.png?width=1200&height=630&quality=85&resize=cover"
   },
   {
     "id": "5d9e0f73712bc1e2",
@@ -22270,18 +22222,6 @@
     "source": "alhambra-paris",
     "genre": "Jazz / Soul",
     "image_url": "https://www.alhambra-paris.com/files/125/2610071143450.png"
-  },
-  {
-    "id": "b8e4d1718964f866",
-    "artist": "Records Cucamaras",
-    "date": "2027-04-24T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/cucamaras/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/12/TMO_INSTA_CUCAMARAS_PARIS-e1796235869968.jpg"
   },
   {
     "id": "ec870e38e92b168b",
@@ -22424,7 +22364,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/hubert-felix-thiefaine-des-adieux-25-avril-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Rock",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_2a56645d4e.jpg"
   },
   {
@@ -22532,7 +22472,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/thirty-seconds-to-mars-3225760.html",
     "source": "accor-arena",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3225760/images/1000/354fa6e752a9113329981aca243c7511.jpg"
   },
   {
@@ -22776,8 +22716,8 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/chancetherapper-elysee-montmartre.jpg"
   },
   {
-    "id": "38b76e525343dd12",
-    "artist": "Genital Shame",
+    "id": "b2c5f593703ce0d4",
+    "artist": "Genital Shame + Nature Morte",
     "date": "2027-04-29T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -22810,6 +22750,18 @@
     "source": "le-bikini",
     "genre": "Folk / Monde",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/5147a431c9f5118067f4b03098a3cb82e7f2b5f7-1320x900.png"
+  },
+  {
+    "id": "c038659c01b5ecc4",
+    "artist": "Mosimann",
+    "date": "2027-04-29T20:00:00",
+    "venue": "Zenith Toulouse Metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/04/29/mosimann-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Électro",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7469ec5ae247a94350f4594fd72dd2c13415e922-1320x900.png"
   },
   {
     "id": "ae828dc78499997b",
@@ -22992,6 +22944,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f28b26595e57565ee48c83788eac8d80/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "799a4480265d8a19",
+    "artist": "Booshle G. + Neon Dreams",
+    "date": "2027-05-02T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/booshle-g-neon-dreams/",
+    "source": "supersonic",
+    "genre": "Pop",
+    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/10/square.png"
+  },
+  {
     "id": "952707d29292d48b",
     "artist": "Electro Symphony Orchestra",
     "date": "2027-05-02T20:00:00",
@@ -23014,18 +22978,6 @@
     "source": "olympia",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3308675/images/1000/d79484dcb1d74b43ee3f107301fc1578.jpeg"
-  },
-  {
-    "id": "d64316cada18fd99",
-    "artist": "Records Booshle G. + Neon Dreams",
-    "date": "2027-05-02T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/booshle-g-neon-dreams/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/10/square.png"
   },
   {
     "id": "bd2c4dc8f49d020a",
@@ -23072,7 +23024,7 @@
     "price": null,
     "url": "https://supersonic-club.fr/evenement/ise-4th-may-supersonic-paris-tickets/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/68af255db2132e5877918df9fa97ef15/500x500-000000-80-0-0.jpg"
   },
   {
@@ -23096,7 +23048,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23108,7 +23060,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Omah%20Lay-22353",
     "source": "zenith-paris",
-    "genre": "Rap / Hip-Hop",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aede030ddae7192150067.jpg"
   },
   {
@@ -23136,18 +23088,6 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8785.jpg"
   },
   {
-    "id": "31b4a78862540510",
-    "artist": "Jour 1 Supersonic's Block Party",
-    "date": "2027-05-06T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/jour-1-supersonics-block-party-6th-may-supersonic-paris-tickets/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": null
-  },
-  {
     "id": "3be11e512c101aee",
     "artist": "Kalash Criminel",
     "date": "2027-05-06T20:00:00",
@@ -23158,18 +23098,6 @@
     "source": "rockstore",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-05-06-kalashcriminel.webp"
-  },
-  {
-    "id": "f251946c0e556e77",
-    "artist": "Pass 3 Jours Supersonic's Block Party Festival",
-    "date": "2027-05-06T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/pass-3-jours-supersonics-block-party-festival-6th-may-supersonic-paris-tickets/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": null
   },
   {
     "id": "dd03cbad4d85f45a",
@@ -23184,13 +23112,25 @@
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/12/badaboum-billetterie-1500x786px.png"
   },
   {
-    "id": "8a973f335f357dad",
-    "artist": "Jour 2 Supersonic's Block Party",
-    "date": "2027-05-07T20:00:00",
+    "id": "9f9b7003a4c53a7a",
+    "artist": "Supersonic's Block Party",
+    "date": "2027-05-06T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
     "price": null,
-    "url": "https://supersonic-club.fr/evenement/jour-2-supersonics-block-party-7th-may-supersonic-paris-tickets/",
+    "url": "https://supersonic-club.fr/evenement/jour-1-supersonics-block-party-6th-may-supersonic-paris-tickets/",
+    "source": "supersonic",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
+    "id": "9cb9e2d35d3306de",
+    "artist": "Supersonic's Block Party Festival",
+    "date": "2027-05-06T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/pass-3-jours-supersonics-block-party-festival-6th-may-supersonic-paris-tickets/",
     "source": "supersonic",
     "genre": "Rock",
     "image_url": null
@@ -23220,6 +23160,18 @@
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/12/badaboum-billetterie-1500x786px-1.png"
   },
   {
+    "id": "029c197a9342e373",
+    "artist": "Supersonic's Block Party",
+    "date": "2027-05-07T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/jour-2-supersonics-block-party-7th-may-supersonic-paris-tickets/",
+    "source": "supersonic",
+    "genre": "Rock",
+    "image_url": null
+  },
+  {
     "id": "d2492ce320bcabc6",
     "artist": "Sortilège + High Power + Wildfire",
     "date": "2027-05-08T19:30:00",
@@ -23240,7 +23192,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23256,18 +23208,6 @@
     "image_url": "https://www.plenitudearena.com/app/uploads/2026/09/photo-concert-plenitude-arena-foule.jpg"
   },
   {
-    "id": "2c06b9880ce8e0e0",
-    "artist": "Jour 3 Supersonic's Block Party",
-    "date": "2027-05-08T20:00:00",
-    "venue": "Supersonic",
-    "city": "Paris",
-    "price": null,
-    "url": "https://supersonic-club.fr/evenement/jour-3-supersonics-block-party-8th-may-supersonic-paris-tickets/",
-    "source": "supersonic",
-    "genre": "Rock",
-    "image_url": null
-  },
-  {
     "id": "be591b9810389fb4",
     "artist": "Michel Bakenda",
     "date": "2027-05-08T20:00:00",
@@ -23276,7 +23216,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Michel%20Bakenda-23031",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Folk / Monde",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1c3ade4667a331240411.jpg"
   },
   {
@@ -23290,6 +23230,18 @@
     "source": "badaboum",
     "genre": "Rock",
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/12/badaboum-billetterie-1500x786px-2.png"
+  },
+  {
+    "id": "6d0bdac393ab2740",
+    "artist": "Supersonic's Block Party",
+    "date": "2027-05-08T20:00:00",
+    "venue": "Supersonic",
+    "city": "Paris",
+    "price": null,
+    "url": "https://supersonic-club.fr/evenement/jour-3-supersonics-block-party-8th-may-supersonic-paris-tickets/",
+    "source": "supersonic",
+    "genre": "Rock",
+    "image_url": null
   },
   {
     "id": "ac97a4085139aaa5",
@@ -23312,7 +23264,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23528,7 +23480,7 @@
     "price": "25 €",
     "url": "https://dice.fm/event/l89yex-fischer-z-guest-14th-may-le-chinois-paris-tickets?lng=fr",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-02-09/93a55670-e3b7-4b64-a600-40f2ba679510.jpg?rect=0%2C351%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -23676,8 +23628,8 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6abe641e97f4e951149270.jpg"
   },
   {
-    "id": "558ce21ebb3534a3",
-    "artist": "Records Paul Smith (Maxïmo Park)",
+    "id": "1934be6669320caa",
+    "artist": "Paul Smith (Maxïmo Park)",
     "date": "2027-05-15T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
@@ -23760,15 +23712,15 @@
     "image_url": "https://www.alhambra-paris.com/files/125/2612031705080.png"
   },
   {
-    "id": "7d9456d6cb8a9ad0",
-    "artist": "Records Siiga",
+    "id": "ded54ece7e230a34",
+    "artist": "Siiga",
     "date": "2027-05-17T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
     "price": null,
     "url": "https://supersonic-club.fr/evenement/siiga/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Folk / Monde",
     "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/12/TMO_INSTA_SIIGA_PARIS-e1796831441276.jpg"
   },
   {
@@ -24236,7 +24188,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/vianney-22-mai-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Vianney_2cb5c424c0.jpg"
   },
   {
@@ -24312,18 +24264,6 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-brakence.jpg"
   },
   {
-    "id": "7a87208ef13d5526",
-    "artist": "Le Lac des Cygnes",
-    "date": "2027-05-23T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/le-lac-des-cygnes-ballet-et-orchestre-23-mai-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": null
-  },
-  {
     "id": "7a2c76fd10c10a79",
     "artist": "Noga Erez",
     "date": "2027-05-24T20:00:00",
@@ -24380,7 +24320,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/suzane-en-concert-25-mai-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Suzane_cb669a1416.jpg"
   },
   {
@@ -24396,18 +24336,6 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a734844bb269923177038.jpg"
   },
   {
-    "id": "52f3fa0af9cc9c63",
-    "artist": "Black Legends",
-    "date": "2027-05-26T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/black-legends-le-musical-26-mai-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Jazz / Soul",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_Black_Legends_2027_3ddb2e7bc4.jpg"
-  },
-  {
     "id": "17d8a1f0c40e6e33",
     "artist": "Stanislas",
     "date": "2027-05-26T20:00:00",
@@ -24418,6 +24346,18 @@
     "source": "la-cigale",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/07/1080-x-1440.jpg"
+  },
+  {
+    "id": "ec1d3b037d481cee",
+    "artist": "Suzane",
+    "date": "2027-05-26T20:00:00",
+    "venue": "Zenith Toulouse Metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/05/26/suzane-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/f31050745d53b90f894fee4894abfb90a431241e-2000x2000.jpg"
   },
   {
     "id": "73561f017a77046c",
@@ -24608,7 +24548,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Marguerite-21923",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69e7afec6b26d846887355.jpg"
   },
   {
@@ -24752,7 +24692,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/suzane-3169199.html",
     "source": "accor-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3169199/images/1000/35204ada97118407251c0cded533f138.jpg"
   },
   {
@@ -24816,8 +24756,8 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/maquina-freenze-atabal-biarritz-concert.jpg"
   },
   {
-    "id": "69dcbd5a1778abf8",
-    "artist": "Oakwood",
+    "id": "deb3a5bd3ec7b7d2",
+    "artist": "Oakwood + Kerosene Heights",
     "date": "2027-05-30T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -24828,15 +24768,15 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/66e9aaa64ba194f436ea84277f1098a7/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "9d89ba6a531cdb45",
-    "artist": "Records Re6ce",
+    "id": "a66a77b34cb55d85",
+    "artist": "Re6ce",
     "date": "2027-05-30T20:00:00",
     "venue": "Supersonic",
     "city": "Paris",
     "price": null,
     "url": "https://supersonic-club.fr/evenement/re6ce/",
     "source": "supersonic",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/11/re6ce-PARIS-SUPERSONICRECORDS-1600x2000.jpg"
   },
   {
@@ -25272,6 +25212,18 @@
     "image_url": "http://www.legrandrex.com/images/evenements/700x900.jpg"
   },
   {
+    "id": "3e5240be1ae5a36f",
+    "artist": "Blue",
+    "date": "2027-06-11T20:00:00",
+    "venue": "Casino de Paris",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.casinodeparis.fr/fr/Blue-25Th-Anniversary-Tour-20-Novembre-2026-Billetterie-Paris",
+    "source": "casino-de-paris",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/c967ee593d7ccfcf360d6fae85b20ec1/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "11f6c18af12bf6be",
     "artist": "Monster Hunter Orchestra Concert",
     "date": "2027-06-11T20:00:00",
@@ -25347,7 +25299,7 @@
     "id": "a1c723f7a643edb5",
     "artist": "Sara Landry",
     "date": "2027-06-12T20:00:00",
-    "venue": "poney club",
+    "venue": "Poney Club",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/06/12/sara-landry-pink-paradize-2027-poney-club",
@@ -25496,7 +25448,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Hayley%20Williams-22614",
     "source": "zenith-paris",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a9580464b386467624459.jpg"
   },
   {
@@ -25515,7 +25467,7 @@
     "id": "1f5b0b3e63ec79a4",
     "artist": "Trinix",
     "date": "2027-06-16T20:00:00",
-    "venue": "poney club",
+    "venue": "Poney Club",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/06/16/trinix-pink-paradize-2027-poney-club",
@@ -25688,7 +25640,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/don-omar-3358228.html",
     "source": "accor-arena",
-    "genre": "Reggae / Dub",
+    "genre": "Folk / Monde",
     "image_url": "https://files.offi.fr/programmation/3358228/images/1000/a4be75ce31a1f5f573e383a57a7d67dd.png"
   },
   {
@@ -25719,7 +25671,7 @@
     "id": "b09e91091e671972",
     "artist": "Nina Kraviz",
     "date": "2027-06-26T20:00:00",
-    "venue": "poney club",
+    "venue": "Poney Club",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/06/26/nina-kraviz-pink-paradize-2027-poney-club",
@@ -25765,7 +25717,7 @@
   },
   {
     "id": "7cf1d5559e2ffb7d",
-    "artist": "Beartooth Novelists Fit for a King Currents Gideon",
+    "artist": "Beartooth, Novelists, Fit for a King, Currents, Gideon",
     "date": "2027-06-29T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -25791,7 +25743,7 @@
     "id": "6f2f0bab65d90a4b",
     "artist": "Dropkick Murphys",
     "date": "2027-06-29T20:00:00",
-    "venue": "poney club",
+    "venue": "Poney Club",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/06/29/dropkick-murphys-pink-paradize-2027-poney-club",
@@ -25851,7 +25803,7 @@
     "id": "94ab526630ac14bf",
     "artist": "Kool and the Gang",
     "date": "2027-07-01T20:00:00",
-    "venue": "poney club",
+    "venue": "Poney Club",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/07/01/kool-and-the-gang-pink-paradize-2027-poney-club",
@@ -25952,32 +25904,20 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/toto-3399163.html",
     "source": "accor-arena",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3399163/images/1000/1b12ba4902d8e85611ea2a2ee90f82b3.jpg"
   },
   {
     "id": "85fe1f9abaee2f3b",
     "artist": "Sofiane Pamart",
     "date": "2027-07-08T20:00:00",
-    "venue": "poney club",
+    "venue": "Poney Club",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/07/08/sofiane-pamart-pink-paradize-2027-poney-club",
     "source": "le-bikini",
-    "genre": "Jazz / Soul",
-    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/91fe31c2a7ad6bcf1cd8bced60d60596008d9405-1320x900.png"
-  },
-  {
-    "id": "5e69371090ccda76",
-    "artist": "Frieren - Beyond Journey's End",
-    "date": "2027-07-09T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Frieren-23003",
-    "source": "zenith-paris",
     "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1bce6871e4c930213794.jpg"
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/91fe31c2a7ad6bcf1cd8bced60d60596008d9405-1320x900.png"
   },
   {
     "id": "0438de470d63ef88",
@@ -26048,7 +25988,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/scorpions-3399164.html",
     "source": "accor-arena",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3399164/images/1000/5651766c143ba6621ea0b6c146a2b358.jpg"
   },
   {
@@ -26091,7 +26031,7 @@
     "id": "1078ceeb58fe371d",
     "artist": "Two Door Cinema Club",
     "date": "2027-07-20T20:00:00",
-    "venue": "poney club",
+    "venue": "Poney Club",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/07/20/two-door-cinema-club-poney-club",
@@ -26228,7 +26168,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/generation-celine-4-voix-pour-une-legende-18-septembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Generation_Celine_68049e1000.jpg"
   },
   {
@@ -26384,20 +26324,8 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Zazie-22372",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab63d7025a0e810711775.jpg"
-  },
-  {
-    "id": "7f77e538a2a12a1e",
-    "artist": "Hexagone Mma",
-    "date": "2027-10-01T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Hexagone%20MMA-22213",
-    "source": "zenith-paris",
-    "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b241de11741b792834421.jpg"
   },
   {
     "id": "a3a96632fe0ae2e2",
@@ -26413,7 +26341,7 @@
   },
   {
     "id": "1df7f93d5638c52d",
-    "artist": "Dimension Bonus Roland Cristal",
+    "artist": "Dimension Bonus, Roland Cristal",
     "date": "2027-10-02T20:00:00",
     "venue": "Le Bikini",
     "city": "Ramonville-Saint-Agne",
@@ -26448,18 +26376,6 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/93922b03f1fd6955091b3a2fc10b5fba/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "512a893b8ef252fb",
-    "artist": "Le Lac des Cygnes",
-    "date": "2027-10-03T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/le-lac-des-cygnes-ballet-et-orchestre-03-octobre-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": null
-  },
-  {
     "id": "25a1b45056fbaad4",
     "artist": "Valery Meladze",
     "date": "2027-10-03T20:00:00",
@@ -26468,7 +26384,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Valery%20Meladze-22657",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b00886035682597442029.jpg"
   },
   {
@@ -26521,9 +26437,9 @@
   },
   {
     "id": "669798338f10db25",
-    "artist": "Ultra Vomit Sidilarsen Didier Super Metal Machine Show",
+    "artist": "Ultra Vomit, Sidilarsen, Didier Super, Metal Machine Show",
     "date": "2027-10-07T20:00:00",
-    "venue": "la halle de la machine",
+    "venue": "La Halle de la Machine",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/10/07/ultra-vomit-sidilarsen-didier-super-metal-machine-show-mecanik-paradize-2027-la-halle-de-la-machine",
@@ -26628,18 +26544,6 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6adb2f8b1ff9d755186467.jpg"
   },
   {
-    "id": "02c4844a7f679fa9",
-    "artist": "I Gotta Feeling",
-    "date": "2027-10-09T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/i-gotta-feeling-saison-3-09-octobre-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Pop",
-    "image_url": "https://content.arkeaarena.com/uploads/large_Site_i_gotta_feeling_bb0d11ba52.jpg"
-  },
-  {
     "id": "58458b7ed89df6cc",
     "artist": "Julien Clerc",
     "date": "2027-10-09T20:00:00",
@@ -26724,8 +26628,8 @@
     "image_url": "https://www.adidasarena.com/seo.jpg"
   },
   {
-    "id": "3c3158491f7ed090",
-    "artist": "Mania",
+    "id": "59f24c9120fd3fc1",
+    "artist": "Mania the Abba Tribute",
     "date": "2027-10-13T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
@@ -26864,7 +26768,7 @@
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Cem-Adrian-En-Concert-17-Ocotobre-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Folk / Monde",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/eb3231ea3ca901fbd90cf6e4f17a18f3/500x500-000000-80-0-0.jpg"
   },
   {
@@ -26888,7 +26792,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/zazie-volatil-tour-17-octobre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_f20a2d861e.jpg"
   },
   {
@@ -26988,15 +26892,15 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/11/Image-site-Trabendo-10.jpg"
   },
   {
-    "id": "cbf179dbbdf49266",
-    "artist": "Dans le Chœur de Céline",
+    "id": "b3a640c8078b1c1c",
+    "artist": "Dans le Cœur de Céline",
     "date": "2027-10-24T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/dans-le-choeur-de-celine-en-concert-24-octobre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Choeur_de_Celine_7e2257e2ab.jpg"
   },
   {
@@ -27008,7 +26912,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/theodora-sexy-tour-4-life-25-octobre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Rap / Hip-Hop",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Theodora_aff6631125.jpg"
   },
   {
@@ -27075,7 +26979,7 @@
     "id": "5ea48fc01a29f526",
     "artist": "Jesse",
     "date": "2027-10-30T20:00:00",
-    "venue": "la halle aux grains",
+    "venue": "La Halle aux Grains",
     "city": "Ramonville-Saint-Agne",
     "price": null,
     "url": "https://lebikini.com/2027/10/30/jesse-la-halle-aux-grains",
@@ -27104,7 +27008,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/eddy-de-pretto-3399166.html",
     "source": "accor-arena",
-    "genre": "Chanson",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3399166/images/1000/26eee75d792636245006af96a79be743.jpg"
   },
   {
@@ -27128,7 +27032,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/christophe-willem-en-concert-04-novembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Christophe_Willem_9bf8d39e89.jpg"
   },
   {
@@ -27264,6 +27168,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Forever_90_877d67391e.jpg"
   },
   {
+    "id": "d94577eedd203990",
+    "artist": "Paul de Saint Sernin",
+    "date": "2027-11-06T20:00:00",
+    "venue": "La Halle aux Grains",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/11/06/paul-de-saint-sernin-la-halle-aux-grains",
+    "source": "le-bikini",
+    "genre": null,
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/ae76a34e189ac35be1f7c5b726d63d01d89223b8-1320x900.png"
+  },
+  {
     "id": "b76cdfb31ba71b3f",
     "artist": "Texas",
     "date": "2027-11-06T20:00:00",
@@ -27360,15 +27276,15 @@
     "image_url": "http://www.legrandrex.com/images/evenements/a84b5d15a13205cbdb6f111928576ff4.jpg"
   },
   {
-    "id": "e9794f2be31d351b",
-    "artist": "Interstellar",
+    "id": "745c830e7ab5f860",
+    "artist": "Interstellar Live",
     "date": "2027-11-13T20:00:00",
     "venue": "Arkéa Arena",
     "city": "Floirac",
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/interstellar-live-en-cine-concert-13-novembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Interstellar_4dcd942700.jpg"
   },
   {
@@ -27392,7 +27308,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/palais-omnisports-de-paris-bercy-2913/laura-pausini-3078741.html",
     "source": "accor-arena",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://files.offi.fr/programmation/3078741/images/1000/952a5e636f612332c8f18b3f0b3446b7.jpg"
   },
   {
@@ -27816,6 +27732,18 @@
     "image_url": "https://www.elyseemontmartre.com/wp-content/uploads/sites/2/blowsom-elysee-montmartre.jpg"
   },
   {
+    "id": "b6a0990a64cec594",
+    "artist": "Charlotte Cardin",
+    "date": "2027-11-30T20:00:00",
+    "venue": "Zenith Toulouse Metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/11/30/charlotte-cardin-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/d2fd74248e1c15908dca6829c4609bfb9ae58403-1200x628.jpg"
+  },
+  {
     "id": "b53c45e6634a02bd",
     "artist": "Kanonenfieber",
     "date": "2027-11-30T20:00:00",
@@ -27864,6 +27792,18 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a4ccbbd1d148429403466.jpg"
   },
   {
+    "id": "c823731f73b4d21b",
+    "artist": "Eddy de Pretto",
+    "date": "2027-12-02T20:00:00",
+    "venue": "Zenith Toulouse Metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2027/12/02/eddy-de-pretto-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/060d82f344b0cda2657899aa0701c5b73fd24775-1320x900.png"
+  },
+  {
     "id": "8543b352bfbcd8a4",
     "artist": "Within Temptation",
     "date": "2027-12-03T19:00:00",
@@ -27876,6 +27816,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/b4414a3f81b800fa33d8ae6048c49938/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "9447d7f97be09597",
+    "artist": "Alex Vizorek",
+    "date": "2027-12-03T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Alex%20Vizorek-22025",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aa960a3be6e5301575814.jpg"
+  },
+  {
     "id": "a40c0b7236fe2593",
     "artist": "Eddy de Pretto",
     "date": "2027-12-03T20:00:00",
@@ -27884,7 +27836,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/eddy-de-pretto-les-solitudes-extremes-tour-03-decembre-2027-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Eddy_de_Pretto_e1d593fd76.jpg"
   },
   {
@@ -28136,7 +28088,7 @@
     "price": null,
     "url": "https://lebikini.com/2027/12/14/ronisia",
     "source": "le-bikini",
-    "genre": "Pop",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/8e80fcb01f0aeb6c52ea8bb6368448847755dadf-1320x900.png"
   },
   {
@@ -28184,7 +28136,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Joan%20Daus%C3%A0-22630",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b05663518f33692147473.png"
   },
   {
@@ -28198,18 +28150,6 @@
     "source": "la-cigale",
     "genre": "Pop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-15-1024x1024.png"
-  },
-  {
-    "id": "1fe1ea982e4a1b40",
-    "artist": "Casse Noisette",
-    "date": "2027-12-19T20:00:00",
-    "venue": "Arkéa Arena",
-    "city": "Floirac",
-    "price": null,
-    "url": "https://www.arkeaarena.com/evenements/casse-noisette-ballet-et-orchestre-19-decembre-2027-billetterie-bordeaux",
-    "source": "arkea-arena",
-    "genre": "Folk / Monde",
-    "image_url": "https://content.arkeaarena.com/uploads/medium_casse-noisette-ballet-et-orchestre-20-fevrier-2024-billetterie-bordeaux_gu3kxy5hlcpng"
   },
   {
     "id": "3b5fd2be19174e89",
@@ -28280,7 +28220,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/ennio-morricone-et-nino-rota-il-etait-une-fois-01-fevrier-2028-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://content.arkeaarena.com/uploads/large_ennio_morricone_3dca65bd59.jpg"
   },
   {
@@ -28364,7 +28304,7 @@
     "price": null,
     "url": "https://www.arkeaarena.com/evenements/titanic-le-cine-concert-05-mars-2028-billetterie-bordeaux",
     "source": "arkea-arena",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Titanic_5d91d8e45f.jpg"
   },
   {
@@ -28426,6 +28366,18 @@
     "source": "zenith-paris",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1c3782ab625285650936.jpg"
+  },
+  {
+    "id": "24dd130f18046f2b",
+    "artist": "Adele Castillon",
+    "date": "2028-04-14T20:00:00",
+    "venue": "Zenith Toulouse Metropole",
+    "city": "Ramonville-Saint-Agne",
+    "price": null,
+    "url": "https://lebikini.com/2028/04/14/adele-castillon-zenith-toulouse-metropole",
+    "source": "le-bikini",
+    "genre": "Pop",
+    "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/fe24dfee67ab5c5176f79a62955cafcf8d1133f3-1320x900.png"
   },
   {
     "id": "2d8a89804cd4e684",
