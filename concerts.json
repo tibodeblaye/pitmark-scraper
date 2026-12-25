@@ -1,53 +1,5 @@
 [
   {
-    "id": "109d23cbb2a0f210",
-    "artist": "Dirtyphonics",
-    "date": "2026-12-24T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/dirtyphonics",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b250ef107f3b1eff82d630d_SITE.webp"
-  },
-  {
-    "id": "0cbe9858ba298e4e",
-    "artist": "El Perreo ¡Mega Fiesta de Reggaeton!",
-    "date": "2026-12-24T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/el-perreo-mega-fiesta-de-reggaeton-29",
-    "source": "cabaret-sauvage",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b28fdd2d700251860db71ef_site%20webp.webp"
-  },
-  {
-    "id": "13f2843388650281",
-    "artist": "Shrek Rave",
-    "date": "2026-12-24T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/shrek-rave",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b2b9e20fe9d21e1faecb40a_site%20l%C3%A9ger.webp"
-  },
-  {
-    "id": "43881fbb5c50af2e",
-    "artist": "Sol-R : 7 Years Anniversary W/ Raresh & Oliver Romeo",
-    "date": "2026-12-24T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/sol-r-7-years-anniversary-w-raresh-oliver-romeo",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b23ccb32cb086d8d764f5c6_SITE.webp"
-  },
-  {
     "id": "5d725df5049ad066",
     "artist": "Mini Club",
     "date": "2026-12-25T23:55:00",
@@ -130,18 +82,6 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/b6740be15040e21ea9da9225ea23a5d4/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "552b6464234baf70",
-    "artist": "Mustapha El Atrassi",
-    "date": "2026-12-26T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Mustapha%20El%20Atrassi-22295",
-    "source": "zenith-paris",
-    "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a7f496554e76593524460.PNG"
   },
   {
     "id": "e401f460eda8b818",
@@ -372,18 +312,6 @@
     "image_url": null
   },
   {
-    "id": "070c6b197d80c4e1",
-    "artist": "Otrotempo : Aurevoirgaba",
-    "date": "2026-12-30T20:00:00",
-    "venue": "Bien Public",
-    "city": "Bordeaux",
-    "price": null,
-    "url": "https://bienpublic-bordeaux.com/evenement/otrotempo/",
-    "source": "bien-public",
-    "genre": null,
-    "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/snapinstato-966320171-18075666137608720-6072161950330326872-n-scaled.jpg"
-  },
-  {
     "id": "af5ae641b39c157f",
     "artist": "Trio Rebetiko",
     "date": "2026-12-30T20:00:00",
@@ -418,18 +346,6 @@
     "source": "ublo",
     "genre": "Électro",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/d0b3c5d6-7617-4c5f-96ad-c79f1bb7bda3.jpg?width=1200&height=630&quality=85&resize=cover"
-  },
-  {
-    "id": "b7e1cd97139815b7",
-    "artist": "Diva Diva New Year’s Eve Xxl Party",
-    "date": "2026-12-31T20:00:00",
-    "venue": "Bien Public",
-    "city": "Bordeaux",
-    "price": null,
-    "url": "https://bienpublic-bordeaux.com/evenement/diva-diva-new-years-eve-xxl-party/",
-    "source": "bien-public",
-    "genre": "Électro",
-    "image_url": "https://bienpublic-bordeaux.com/uploads/2026/11/nye-dice-2.png"
   },
   {
     "id": "df9559ce01a52529",
@@ -516,8 +432,8 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/9b2da14d8de7ac19fa1f6c280bab356829db6c36-1320x900.jpg"
   },
   {
-    "id": "8e6d03fc7298af9d",
-    "artist": "Urte Berri on – Rfx",
+    "id": "9028b5fc98a410b0",
+    "artist": "Urte Berri on – Rfx 7",
     "date": "2026-12-31T20:00:00",
     "venue": "Le Magneto",
     "city": "Bayonne",
@@ -741,7 +657,7 @@
     "url": "https://www.lerextoulouse.com/fr/programmation/techno-bunker-techno-all-night-gratuit-aux-100-premiers/",
     "source": "le-rex-toulouse",
     "genre": "Électro",
-    "image_url": null
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/1d22823ad7573f37027756072a447d80/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "261e6ba3caf8eee1",
@@ -1688,7 +1604,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/centre-fleury-goutte-dor-3802/bromaz-tray-thousand-3417434.html",
     "source": "fgo-barbara",
-    "genre": null,
+    "genre": "Rock",
     "image_url": "https://files.offi.fr/lieu/3802/images/1000/66e236cc36fe17d617d87931d7f38aa9.png"
   },
   {
@@ -1770,10 +1686,10 @@
     "venue": "Le Metronum",
     "city": "Toulouse",
     "price": null,
-    "url": "https://www.helloasso.com/associations/maison-de-la-culture-tunisienne-a-toulouse/evenements/gultrah-sound-system-et-sabry-mosbah",
+    "url": "https://lemetronum.fr/evenement/harissa-fest-2027-sabry-mosbah-gultrah-sound-system/",
     "source": "le-metronum",
     "genre": "Folk / Monde",
-    "image_url": null
+    "image_url": "https://lemetronum.fr/wp-content/uploads/2026/12/Banniere-site-19.png"
   },
   {
     "id": "8c7f2b802b2e4d10",
@@ -2502,7 +2418,7 @@
     "venue": "Le Metronum",
     "city": "Toulouse",
     "price": "Gratuit",
-    "url": "https://shotgun.live/fr/events/la-vague-ask-0-sovajon-priilick?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaddZ5G0sZc-dCTvbyM5xxO1x53wk5B8RLtvSvYPE_HzyT-kW4N1B00TyAxZhQ_aem_GHG_POlPy7zuWGPO0AtsYg",
+    "url": "https://lemetronum.fr/evenement/sovajon-priliick-et-ask0/",
     "source": "le-metronum",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lemetronum.fr/wp-content/uploads/2026/10/Banniere-site.png"
@@ -2912,7 +2828,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/G%C3%A9n%C3%A9ration%20C%C3%A9line-21574",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69416bab4d646753986200.jpg"
   },
   {
@@ -3005,7 +2921,7 @@
     "date": "2027-01-15T20:00:00",
     "venue": "Le Metronum",
     "city": "Toulouse",
-    "price": null,
+    "price": "Gratuit",
     "url": "https://lemetronum.fr/evenement/lipsilk-loic-tran-princess-og/",
     "source": "le-metronum",
     "genre": "Pop",
@@ -3546,7 +3462,7 @@
     "venue": "Le Metronum",
     "city": "Toulouse",
     "price": "Gratuit",
-    "url": "https://shotgun.live/fr/events/melan-10-vers-abrazif-luigi-vino",
+    "url": "https://lemetronum.fr/evenement/melan-10vers-luigi-vino-abrazif/",
     "source": "le-metronum",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lemetronum.fr/wp-content/uploads/2026/12/Affiche-metronum-horizontale.jpg"
@@ -3620,7 +3536,7 @@
     "price": "6/12 €",
     "url": "https://www.helloasso.com/associations/musique-de-vieux-pour-les-jeunes/evenements/red-cobra-release-party?fbclid=IwY2xjawVo9D1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf1QEOUr4nOQusKt0QV5GUaT3nvRU45ieDmcvIKHiBjWL8FeC7idHgQRK4YjU_aem_GkcgHUNT-cEMYW-dKbea7A",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Folk / Monde",
     "image_url": null
   },
   {
@@ -4404,6 +4320,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/05/Image-site-Trabendo-6.png"
   },
   {
+    "id": "624de4b5d3aabdf3",
+    "artist": "Max & Les Maximonstres",
+    "date": "2027-01-20T20:00:00",
+    "venue": "Le Montat",
+    "city": "Le Montat",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/mer-20-01-27-max-les-maximonstres-au-montat-dans-le-cadre-des-bols-dair-2027/",
+    "source": "les-docks-cahors",
+    "genre": "Chanson",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/Max-et-les-Maximonstres-Affiche-officielle-1000x600.png"
+  },
+  {
     "id": "cc8ba2b50bdcf1ef",
     "artist": "Mico",
     "date": "2027-01-20T20:00:00",
@@ -4956,18 +4884,6 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/77498665c2a31ef083d7ab86b506477cfa88c4fe-1320x900.png"
   },
   {
-    "id": "d9d45bab0de802d6",
-    "artist": "Karaoké",
-    "date": "2027-01-22T20:00:00",
-    "venue": "Halle Tropisme",
-    "city": "Montpellier",
-    "price": null,
-    "url": "https://www.tropisme.coop/agenda/karaoke-27",
-    "source": "halle-tropisme",
-    "genre": "Pop",
-    "image_url": "http://www.tropisme.coop/i/agenda/d8db028b32722183b9583eb959666d0564fb0fe2b03af565177d031c47f2e4d68541ea5de8ddf70ff037e79016788bba315b73bef1af2b7e28cf6c69321bc024/karaoke_.jpg"
-  },
-  {
     "id": "2ac05b90fe6c9b15",
     "artist": "Karnage X Wolf City: Hysta, Akira, Drokz, Kronos, Bianka, Emberline",
     "date": "2027-01-22T20:00:00",
@@ -5004,8 +4920,8 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/0e10ea382e6b76440a1f0b193edbe1bdbd2695a4-5500x3750.png"
   },
   {
-    "id": "9bf5becbc7eb160f",
-    "artist": "Montreuil Is Tropical #4",
+    "id": "80743ad7f50e781f",
+    "artist": "Montreuil Is Tropical",
     "date": "2027-01-22T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -5492,7 +5408,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Claudio%20Capeo-20690",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6745f70d2eacf208047720.jpg"
   },
   {
@@ -5506,6 +5422,18 @@
     "source": "supersonic",
     "genre": "Pop",
     "image_url": null
+  },
+  {
+    "id": "404007b10199f056",
+    "artist": "Festival Rock Prog 46",
+    "date": "2027-01-23T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/festival-rock-prog-46-6-groupes-lotois-de-rock-progressif-avec-lassociation-pleiades/",
+    "source": "les-docks-cahors",
+    "genre": "Rock",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/FOND_AFFA3_FestivalRockProg_DOCKS-Janv2027-1000x600.jpg"
   },
   {
     "id": "b1628dc2ecfdfb1c",
@@ -5581,7 +5509,7 @@
   },
   {
     "id": "8ea3ef41d8c547c6",
-    "artist": "Kinka'irie Vol.3",
+    "artist": "Kinka’irie Vol.3",
     "date": "2027-01-23T20:00:00",
     "venue": "Le Magneto",
     "city": "Bayonne",
@@ -6608,7 +6536,7 @@
     "price": "6/10/12 €",
     "url": "https://link.dice.fm/z3be3d0c3f82",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-26/e3c83396-9f4f-4626-8508-394e862356c1.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -6742,18 +6670,6 @@
     "source": "popup-paris",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/7cb3ffa1655aa6078c463e3a2210f027/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "0587997a5dff998d",
-    "artist": "Propulse – Tremplin Musical",
-    "date": "2027-01-28T20:00:00",
-    "venue": "Bien Public",
-    "city": "Bordeaux",
-    "price": null,
-    "url": "https://bienpublic-bordeaux.com/evenement/propulse-tremplin-musical-bordeaux/",
-    "source": "bien-public",
-    "genre": "Rock",
-    "image_url": "https://bienpublic-bordeaux.com/uploads/2026/12/affiche-musicale-propulse.png"
   },
   {
     "id": "139e2bd511c4285b",
@@ -7356,6 +7272,18 @@
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2026-07/nilspettermolkvaer_visuel_paysage.png?h=f5adaa40&itok=D6K5uA2a"
   },
   {
+    "id": "dff696eca0fdf509",
+    "artist": "Quarte Blanche",
+    "date": "2027-01-29T20:30:00",
+    "venue": "Le Triton",
+    "city": "Les Lilas",
+    "price": null,
+    "url": "https://letriton.com/concert/trio-shooze-2027-01-29",
+    "source": "le-triton",
+    "genre": null,
+    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M785F1M3MC3DN879GRB3CPNC.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261225%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261225T050904Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1129ad77c39d287eb5c71198839447feaaf3206a3e9d65664b50eb5c340ca97"
+  },
+  {
     "id": "3226408e488c050d",
     "artist": "Thylacine + Cécile Lacharme",
     "date": "2027-01-29T20:30:00",
@@ -7378,18 +7306,6 @@
     "source": "new-morning",
     "genre": "Rock",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8763.jpg"
-  },
-  {
-    "id": "f3dbdf1d9cdd0c31",
-    "artist": "Trio Shooze",
-    "date": "2027-01-29T20:30:00",
-    "venue": "Le Triton",
-    "city": "Les Lilas",
-    "price": null,
-    "url": "https://letriton.com/concert/trio-shooze-2027-01-29",
-    "source": "le-triton",
-    "genre": null,
-    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M785F1M3MC3DN879GRB3CPNC.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261206%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261206T110008Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=5fa3ef5e65c5ad1d74d5d1aa98c8606ab038e19202c8e42b68fbccd53157032a"
   },
   {
     "id": "9b29d144cfac3697",
@@ -7592,7 +7508,7 @@
     "price": "8/11 €",
     "url": "https://shotgun.live/fr/events/dancehall-rave-paris",
     "source": "le-chinois",
-    "genre": "Rap / Hip-Hop",
+    "genre": "Reggae / Dub",
     "image_url": null
   },
   {
@@ -8348,7 +8264,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Na%C3%AFka-22514",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6abcddc7e46ab709632707.jpg"
   },
   {
@@ -8712,8 +8628,8 @@
     "image_url": "https://files.offi.fr/programmation/3254648/images/1000/4a38e5ed1b3ed6353fe9ac17506919d2.jpg"
   },
   {
-    "id": "1f8fd3cf4b8d5fa9",
-    "artist": "Kaori Ito & Lou Renaud-Bailly",
+    "id": "0a4ed58d8fd51dc9",
+    "artist": "Dodécadanse",
     "date": "2027-02-04T20:30:00",
     "venue": "Le Triton",
     "city": "Les Lilas",
@@ -8721,7 +8637,7 @@
     "url": "https://letriton.com/concert/kaori-ito-lou-renaud-bailly-2027-02-04",
     "source": "le-triton",
     "genre": null,
-    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M8S1P29KR8KJBS6081CKCGXK.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261206%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261206T091209Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9b0d5d29ef2e4f2fad85c5d96a0d931fdd94e697239e21dd7a79b1f137110a80"
+    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M8S1P29KR8KJBS6081CKCGXK.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261225%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261225T092404Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d51eadff2eae2bfea0487dcaba1777f1415d8af971ac2cceaaf80452790fa27"
   },
   {
     "id": "b22fd2dbc78413e5",
@@ -9248,7 +9164,7 @@
     "price": "48/81 €",
     "url": "https://shotgun.live/fr/events/disorder-festival-a-dark-celebration",
     "source": "le-chinois",
-    "genre": "Metal",
+    "genre": "Rock",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/A4-DISORDER-FESTIVAL-Full-Lineup-scaled.jpg"
   },
   {
@@ -9408,18 +9324,6 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-19.jpg"
   },
   {
-    "id": "c0f8be805251db8c",
-    "artist": "The Music of Square Enix",
-    "date": "2027-02-06T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Cin%C3%A9-concert%20Square%20Enix-21328",
-    "source": "zenith-paris",
-    "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6931c4ab790e7100413544.jpg"
-  },
-  {
     "id": "2185047e6f87e459",
     "artist": "Toulouse Dub Club 48: Ondubground, Twan Tee, Roots Raid, Tamilla, MC Dandan, Kandee, Swanga, Odg",
     "date": "2027-02-06T20:00:00",
@@ -9550,6 +9454,18 @@
     "source": "zenith-paris",
     "genre": "Metal",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab3d434ddc9b697370132.jpg"
+  },
+  {
+    "id": "4e7e07c168fce51b",
+    "artist": "Disorder Festival",
+    "date": "2027-02-07T20:00:00",
+    "venue": "Le Chinois",
+    "city": "Montreuil",
+    "price": "48/81 €",
+    "url": "https://shotgun.live/fr/events/disorder-festival-a-dark-celebration",
+    "source": "le-chinois",
+    "genre": "Rock",
+    "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/A4-DISORDER-FESTIVAL-Full-Lineup-scaled.jpg"
   },
   {
     "id": "f72cfeecf3bcc6b6",
@@ -10304,7 +10220,7 @@
     "price": null,
     "url": "https://bienpublic-bordeaux.com/evenement/55asky-bien-public/",
     "source": "bien-public",
-    "genre": "Rap / Hip-Hop",
+    "genre": "Électro",
     "image_url": "https://bienpublic-bordeaux.com/uploads/2026/09/photo-annonce-768x768.png"
   },
   {
@@ -10426,6 +10342,18 @@
     "source": "alhambra-paris",
     "genre": "Pop",
     "image_url": "https://www.alhambra-paris.com/files/125/2605041140270.png"
+  },
+  {
+    "id": "e4bc9e04e9f3b3a2",
+    "artist": "La Maison Tellier + Marty",
+    "date": "2027-02-12T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-12-02-27-la-maison-tellier-marty/",
+    "source": "les-docks-cahors",
+    "genre": "Pop",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/958-illustration_id-1771336211-1000x600.webp"
   },
   {
     "id": "711189b8de36370d",
@@ -11496,18 +11424,6 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Andre_Rieujpg_0fd022e008.jpg"
   },
   {
-    "id": "1ebde4db64fb2202",
-    "artist": "Baionan Bar Fest",
-    "date": "2027-02-18T20:00:00",
-    "venue": "Le Magneto",
-    "city": "Bayonne",
-    "price": "Gratuit",
-    "url": "https://loco-motive.fr/concert/baionan-bar-fest-16/",
-    "source": "le-magneto",
-    "genre": "Rock",
-    "image_url": "https://loco-motive.fr/wp-content/uploads/2025/11/BBF2027-V1-WP-751x1024.jpg"
-  },
-  {
     "id": "2677ad1d95cfc786",
     "artist": "Bon Temps Père et Fils",
     "date": "2027-02-18T20:00:00",
@@ -11984,7 +11900,7 @@
     "price": "17 €",
     "url": "https://dice.fm/event/bvlmok-aurat-20th-feb-le-chinois-paris-tickets",
     "source": "le-chinois",
-    "genre": "Électro",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-11/a57f4790-3d20-49a2-ba35-72453c5dc9c8.jpg?rect=64%2C0%2C1920%2C1152&w=1300&h=630&auto=compress"
   },
   {
@@ -12332,7 +12248,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Malcolm%20Todd-22688",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aa410d0e3d58232668053.png"
   },
   {
@@ -12514,6 +12430,18 @@
     "source": "salle-nougaro",
     "genre": "Chanson",
     "image_url": "https://sallenougaro.com/wp-content/uploads/2026/06/Yves-Jamait.png"
+  },
+  {
+    "id": "766b97be50ec3c95",
+    "artist": "La Bobine",
+    "date": "2027-02-24T14:30:00",
+    "venue": "La Prade",
+    "city": "Pradines",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/mer-24-02-27-14h30-la-bobine-cine-concert-a-la-prade-pradines/",
+    "source": "les-docks-cahors",
+    "genre": null,
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/LA-BOBINE-CreditPhoto@JulienPoulain-1000x600.jpg"
   },
   {
     "id": "31f60de727dc57b1",
@@ -12994,6 +12922,18 @@
     "source": "point-ephemere",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-02/890c297e-14a4-44ab-87e7-459857aed45a.jpg?rect=0%2C600%2C3000%2C1800&w=1300&h=630&auto=compress"
+  },
+  {
+    "id": "157f82ee5fc277f8",
+    "artist": "Les Sheriff + Wat",
+    "date": "2027-02-26T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-26-02-27-les-sheriff-wat/",
+    "source": "les-docks-cahors",
+    "genre": "Rock",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/1080x1350-les-sheriff-1.jpg1_-1000x600.webp"
   },
   {
     "id": "8c7d880f55fe7c6d",
@@ -14076,6 +14016,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/30d83221e15597299f1f1cf36804d409/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "80fe1fc6496b27f0",
+    "artist": "Astéréotypie + David Bleu & Walter",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-05-03-27-asterotypie/",
+    "source": "les-docks-cahors",
+    "genre": "Rock",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/04/Astereotypie-lotobus-1000x600.jpg"
+  },
+  {
     "id": "5a9d426d0169436b",
     "artist": "Bach au Cinéma",
     "date": "2027-03-05T20:00:00",
@@ -14984,7 +14936,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Flo-21930",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ac37f257e073923575252.jpg"
   },
   {
@@ -15481,7 +15433,7 @@
   },
   {
     "id": "d22dbd1a50253015",
-    "artist": "Estelle Mortelle + Tessina",
+    "artist": "Estelle Mortelle & Tessina",
     "date": "2027-03-11T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -16044,8 +15996,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a9bfc6b78b6875037cbb7e0722026617/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "fbcf6688df1b0787",
-    "artist": "Clairie",
+    "id": "cd7ea9450d826685",
+    "artist": "Ce Soir on Chante… avec Clairie",
     "date": "2027-03-13T20:00:00",
     "venue": "L'Alhambra",
     "city": "Paris",
@@ -16090,6 +16042,18 @@
     "source": "grand-rex",
     "genre": "Folk / Monde",
     "image_url": "http://www.legrandrex.com/images/evenements/Sanstitre_0.png"
+  },
+  {
+    "id": "39b04d94c3e50699",
+    "artist": "Elisa Do Brasil + Delaurentis",
+    "date": "2027-03-13T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/s-13-03-27-elisa-do-brasil-delaurentis/",
+    "source": "les-docks-cahors",
+    "genre": "Électro",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/IMG_12271-1000x600.webp"
   },
   {
     "id": "45c90e00f2c48224",
@@ -16892,7 +16856,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Waxx-22354",
     "source": "zenith-paris",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a3beac429e3c547374628.jpg"
   },
   {
@@ -17953,7 +17917,7 @@
   },
   {
     "id": "0391b0c7419c5943",
-    "artist": "George ! + Judy Bloom",
+    "artist": "George ! & Judy Bloom",
     "date": "2027-03-23T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -18622,6 +18586,18 @@
     "source": "olympia",
     "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3169724/images/1000/334027c5c6b7378239963c11e5ef7d45.png"
+  },
+  {
+    "id": "0b0fe3ea3b77ea1b",
+    "artist": "Trois Cafés Gourmands + Stéphanie Della Rocca",
+    "date": "2027-03-26T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-26-03-27-trois-cafes-gourmands-font-une-pause-aux-docks/",
+    "source": "les-docks-cahors",
+    "genre": "Pop",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/visuel-a-prioriser1-1000x600.webp"
   },
   {
     "id": "7ffacaff9b747d7f",
@@ -19520,7 +19496,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Aupinard-22333",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a1ee6f216d65672903743.jpg"
   },
   {
@@ -20676,6 +20652,18 @@
     "image_url": "https://files.offi.fr/programmation/3342550/images/1000/80e67021e56ffa1f4b26d295568ef8df.jpg"
   },
   {
+    "id": "f29a104d265cce7d",
+    "artist": "Super Parquet + La Cigüe",
+    "date": "2027-04-10T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/s-10-04-27-super-parquet-la-cigue/",
+    "source": "les-docks-cahors",
+    "genre": "Folk / Monde",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/08-PHOTO-Press-1-©-Ben-Pi-1000x600.webp"
+  },
+  {
     "id": "e7464da52bb610f3",
     "artist": "The Lilacs",
     "date": "2027-04-10T20:00:00",
@@ -20768,7 +20756,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Alain%20Cave-22811",
     "source": "zenith-paris",
-    "genre": "Folk / Monde",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b0025e9db67e753790555.png"
   },
   {
@@ -21276,6 +21264,18 @@
     "image_url": "https://badaboum.paris/wp-content/uploads/2026/11/JokerOut_Paris27_16x9.jpg"
   },
   {
+    "id": "89bacb47d5116cec",
+    "artist": "Marcus Gad & Tribe + Youthie",
+    "date": "2027-04-16T20:00:00",
+    "venue": "Les Docks",
+    "city": "Cahors",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/v-16-04-27-marcus-gad-tribe-youthie/",
+    "source": "les-docks-cahors",
+    "genre": "Reggae / Dub",
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/PHOTO-MARCUS-FALL261-1000x600.webp"
+  },
+  {
     "id": "c53f5c30f35052a4",
     "artist": "Ntaba 2 London",
     "date": "2027-04-16T20:00:00",
@@ -21462,7 +21462,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "19 €",
-    "url": "https://dice.fm/event/nvrgr5-rue-oberkampf-17th-apr-le-chinois-paris-tickets?dice_id=wd0e3bdcaf00&fbclid=IwY2xjawU68VZleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ5MXFZRW52THllMjAySU5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEex8xClIspPz7KiDDMUfSevtd0V6GQLmzQho9QQs2RXTB29btrsg2z0fgqpXE_aem_Ro6tuN9bNzcu4sdwsT8uZQ&_branch_match_id=978738993366403553&utm_source=dice.fm&utm_campaign=event_share&utm_medium=event_share&_branch_referrer=H4sIAAAAAAAAA03IzU6DMAAA4LfZcSM4EEwWU7axoXZaBmNyIUALFMqPLVjowWc33vyOXzWOg3jabBjtmjWmOVkX7UZijTxkOE8LTXv%2By4Ti3f9cFVnOKN558lOf61SGpnWLGTn7E9BdliFvhsCR8cluQfSypBHyYYAMeHdjPzL04MwYrMFyDQ2Vd37ttK7MXXuIHbDA2pNQNfNFlVtYA%2Fl%2BaBYAjmS25j3zxPChHl%2Fp4QDD4kq%2BR6zdzBN6axWqehshofv3wNHtbOSi1JVWlF%2F%2FZikpE383hyni51dVD5tBZYisKYYrX44KQjntCuTjPdSEL7bV7xvyS8tjdc4GAEAAA%3D%3D&lng=fr",
+    "url": "https://dice.fm/event/nvrgr5-rue-oberkampf-17th-apr-le-chinois-paris-tickets?dice_id=wd0e3bdcaf00&fbclid=IwY2xjawU68VZleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ5MXFZRW52THllMjAySU5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEex8xClIspPz7KiDDMUfSevtd0V6GQLmzQho9QQs2RXTB29btrsg2z0fgqpXE_aem_Ro6tuN9bNzcu4sdwsT8uZQ&_branch_match_id=978738993366403553&utm_source=dice.fm&utm_campaign=event_share&utm_medium=event_share&_branch_referrer=H4sIAAAAAAAAA03IzU6DMAAA4LfZcSM4EEwWU7axoXZaBmNyIUALFMqPLVjowWc33vyOXzWOg3jabBjtmjWmOVkX7UZijTxkOE8LTXv%2By4Ti3f9cFVnOKN558lOf61SGpnWLGTn7E9BdliFvhsCR8cluQfSypBHyYYAMeHdjPzL04MwYrMFyDQ2Vd37ttK7MXXuIHbDA2pNQNfNFlVtYA%2Fl%2BaBYAjmS25j3zxPChHl%2Fp4QDD4kq%2BR6zdzBN6axWqehshofv3wNHtbOSi1JVWlF%2FD%2FZikpE383hyni51dVD5tBZYisKYYrX44KQjntCuTjPdSEL7bV7xvyS8tjdc4GAEAAA%3D%3D&lng=fr",
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-06/470015ec-47de-45d8-b74a-a65c51a5feda.jpg?rect=0%2C234%2C7008%2C4205&w=1300&h=630&auto=compress"
@@ -21476,7 +21476,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/sofiane-pamart-3143676.html",
     "source": "stade-de-france",
-    "genre": null,
+    "genre": "Jazz / Soul",
     "image_url": "https://files.offi.fr/programmation/3143676/images/1000/0828fc8c209156398b306fe9c44d2889.png"
   },
   {
@@ -21668,7 +21668,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/2hollis-22706",
     "source": "zenith-paris",
-    "genre": "Rap / Hip-Hop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ada1f306a86a547440450.jpg"
   },
   {
@@ -21968,7 +21968,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Johnny%20Jane-22197",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c579613486b215425361.png"
   },
   {
@@ -22884,18 +22884,6 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/patrice-27-atabal-concert-biarritz.jpg"
   },
   {
-    "id": "c46af30773390e71",
-    "artist": "Rocky in Concert",
-    "date": "2027-04-30T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Rocky%20in%20Concert-22730",
-    "source": "zenith-paris",
-    "genre": "Rock",
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab2840aea69b715224690.jpg"
-  },
-  {
     "id": "7c32f5f6dc2479d3",
     "artist": "Lizz Wright",
     "date": "2027-04-30T20:30:00",
@@ -23048,7 +23036,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23192,7 +23180,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23216,7 +23204,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Michel%20Bakenda-23031",
     "source": "zenith-paris",
-    "genre": "Folk / Monde",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1c3ade4667a331240411.jpg"
   },
   {
@@ -23264,7 +23252,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -24008,7 +23996,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Hubert%20Felix%20Thiefaine-22041",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Rock",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c6cca8ba209607994512.jpg"
   },
   {
@@ -24094,6 +24082,18 @@
     "source": "olympia",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/fd21757371e52bb02ac2ec102c2bbe08/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "826a5efe159499a5",
+    "artist": "Flynt",
+    "date": "2027-05-22T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/flynt-lo4733.html",
+    "source": "alhambra-paris",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.alhambra-paris.com/files/125/2610271658190.png"
   },
   {
     "id": "9a9c7e99f974bafa",
@@ -24468,6 +24468,18 @@
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8781.jpg"
   },
   {
+    "id": "7994f1a27aceca60",
+    "artist": "Allie Sherlock",
+    "date": "2027-05-28T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/allie-sherlock-lo4765.html",
+    "source": "alhambra-paris",
+    "genre": "Pop",
+    "image_url": "https://www.alhambra-paris.com/files/125/2611171213570.png"
+  },
+  {
     "id": "65c6be4fca6ada43",
     "artist": "Bernard Lavilliers",
     "date": "2027-05-28T20:00:00",
@@ -24502,18 +24514,6 @@
     "source": "la-marbrerie",
     "genre": "Rock",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/10/CODEINE-JESSICA93-819x1024.png"
-  },
-  {
-    "id": "f27a4356fa9ae084",
-    "artist": "Flynt",
-    "date": "2027-05-28T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/flynt-lo4733.html",
-    "source": "alhambra-paris",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://www.alhambra-paris.com/files/125/2610271658190.png"
   },
   {
     "id": "690c09599da21bf7",
@@ -24852,18 +24852,6 @@
     "image_url": "https://files.offi.fr/programmation/3265720/images/1000/cd1284f91ee80958e849fab0b1ca1617.jpg"
   },
   {
-    "id": "ca03595ec7382543",
-    "artist": "Allie Sherlock",
-    "date": "2027-06-02T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/allie-sherlock-lo4765.html",
-    "source": "alhambra-paris",
-    "genre": "Pop",
-    "image_url": "https://www.alhambra-paris.com/files/125/2611171213570.png"
-  },
-  {
     "id": "2e862671d645c9f3",
     "artist": "Birdpen",
     "date": "2027-06-02T20:00:00",
@@ -24886,6 +24874,18 @@
     "source": "supersonic",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a461ee9a48eff0a741b89e30a08f0231/500x500-000000-80-0-0.jpg"
+  },
+  {
+    "id": "496a4a40e13822a1",
+    "artist": "La Caravane Passe",
+    "date": "2027-06-02T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/la-caravane-passe-lo4720.html",
+    "source": "alhambra-paris",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.alhambra-paris.com/files/125/2610131109330.png"
   },
   {
     "id": "b10cdca91076f3b6",
@@ -24924,16 +24924,16 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/e83cc8426d74d8778406b663c2fbbce4/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "851370ba642f8148",
-    "artist": "La Caravane Passe",
+    "id": "c6c5b7a6c02472e4",
+    "artist": "Madeleine",
     "date": "2027-06-03T20:00:00",
     "venue": "L'Alhambra",
     "city": "Paris",
     "price": null,
-    "url": "https://www.alhambra-paris.com/la-caravane-passe-lo4720.html",
+    "url": "https://www.alhambra-paris.com/madeleine-lo4771.html",
     "source": "alhambra-paris",
-    "genre": "Folk / Monde",
-    "image_url": "https://www.alhambra-paris.com/files/125/2610131109330.png"
+    "genre": "Pop",
+    "image_url": "https://www.alhambra-paris.com/files/125/2611181718280.png"
   },
   {
     "id": "0e921c111ddb62a4",
@@ -24948,16 +24948,16 @@
     "image_url": "https://files.offi.fr/programmation/3265721/images/1000/cd1284f91ee80958e849fab0b1ca1617.jpg"
   },
   {
-    "id": "73f6163a5d779f94",
-    "artist": "Madeleine",
+    "id": "ffb2017ff86cf478",
+    "artist": "Marc Scibilia",
     "date": "2027-06-04T20:00:00",
     "venue": "L'Alhambra",
     "city": "Paris",
     "price": null,
-    "url": "https://www.alhambra-paris.com/madeleine-lo4771.html",
+    "url": "https://www.alhambra-paris.com/marc-scibilia-lo4795.html",
     "source": "alhambra-paris",
     "genre": "Pop",
-    "image_url": "https://www.alhambra-paris.com/files/125/2611181718280.png"
+    "image_url": "https://www.alhambra-paris.com/files/125/2612091222030.png"
   },
   {
     "id": "5c5ee8770c1ba7b3",
@@ -25104,16 +25104,16 @@
     "image_url": "http://www.legrandrex.com/images/evenements/a5f32b116817fc4a45e2bf289b7e5e32.png"
   },
   {
-    "id": "c69357006563304f",
-    "artist": "Marc Scibilia",
+    "id": "8cc78782fc799c68",
+    "artist": "Tony & The Kiki",
     "date": "2027-06-07T20:00:00",
     "venue": "L'Alhambra",
     "city": "Paris",
     "price": null,
-    "url": "https://www.alhambra-paris.com/marc-scibilia-lo4795.html",
+    "url": "https://www.alhambra-paris.com/tony-the-kiki-lo4758.html",
     "source": "alhambra-paris",
-    "genre": "Pop",
-    "image_url": "https://www.alhambra-paris.com/files/125/2612091222030.png"
+    "genre": "Rock",
+    "image_url": "https://www.alhambra-paris.com/files/125/2611091551050.png"
   },
   {
     "id": "1289fd27cf6b6bec",
@@ -25236,18 +25236,6 @@
     "image_url": "http://www.legrandrex.com/images/evenements/b0c9001ea671ab43c9db41711f7f3043.jpg"
   },
   {
-    "id": "383b7d8ba1dc8a8e",
-    "artist": "Tony & The Kiki",
-    "date": "2027-06-11T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/tony-the-kiki-lo4758.html",
-    "source": "alhambra-paris",
-    "genre": "Rock",
-    "image_url": "https://www.alhambra-paris.com/files/125/2611091551050.png"
-  },
-  {
     "id": "4ed8b1386ad0a92a",
     "artist": "Pi Ja Ma",
     "date": "2027-06-11T20:30:00",
@@ -25294,6 +25282,18 @@
     "source": "la-cigale",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-13-1024x1024.png"
+  },
+  {
+    "id": "0e4232223ca1c2b0",
+    "artist": "Richie Kotzen",
+    "date": "2027-06-12T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/richie-kotzen-lo4816.html",
+    "source": "alhambra-paris",
+    "genre": "Rock",
+    "image_url": "https://www.alhambra-paris.com/files/125/2612211819440.png"
   },
   {
     "id": "a1c723f7a643edb5",
@@ -25644,6 +25644,18 @@
     "image_url": "https://files.offi.fr/programmation/3358228/images/1000/a4be75ce31a1f5f573e383a57a7d67dd.png"
   },
   {
+    "id": "9596f3085a6cba01",
+    "artist": "Midnight Generation",
+    "date": "2027-06-25T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/midnight-generation-lo4754.html",
+    "source": "alhambra-paris",
+    "genre": "Électro",
+    "image_url": "https://www.alhambra-paris.com/files/125/2611061620540.png"
+  },
+  {
     "id": "249b56e0809cfd28",
     "artist": "Milo J",
     "date": "2027-06-25T20:00:00",
@@ -25654,18 +25666,6 @@
     "source": "bataclan",
     "genre": null,
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_15_e2da2410eb.jpg"
-  },
-  {
-    "id": "936ad40ec87abc63",
-    "artist": "Richie Kotzen",
-    "date": "2027-06-25T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/richie-kotzen-lo4816.html",
-    "source": "alhambra-paris",
-    "genre": "Rock",
-    "image_url": "https://www.alhambra-paris.com/files/125/2612211819440.png"
   },
   {
     "id": "b09e91091e671972",
@@ -25844,7 +25844,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Paris%20Carib%20Day-22839",
     "source": "zenith-paris",
-    "genre": "Folk / Monde",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b226fc9c62ea977261568.jpg"
   },
   {
@@ -26100,18 +26100,6 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ee622eb8af3748a4e56c53c20f99a651/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "7c918a43e00d8fc9",
-    "artist": "Midnight Generation",
-    "date": "2027-09-03T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/midnight-generation-lo4754.html",
-    "source": "alhambra-paris",
-    "genre": "Électro",
-    "image_url": "https://www.alhambra-paris.com/files/125/2611061620540.png"
-  },
-  {
     "id": "764172a7ef94a4a4",
     "artist": "Typhee",
     "date": "2027-09-11T20:00:00",
@@ -26180,7 +26168,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Mari%20Froes-22483",
     "source": "zenith-paris",
-    "genre": "Folk / Monde",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a1027807b05f591847834.jpg"
   },
   {
@@ -26316,6 +26304,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_d16be86340.jpg"
   },
   {
+    "id": "9ee57f5e3ccb1a6d",
+    "artist": "Robert Jon & The Wreck",
+    "date": "2027-09-30T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/robert-jon-the-wreck-lo4756.html",
+    "source": "alhambra-paris",
+    "genre": "Rock",
+    "image_url": "https://www.alhambra-paris.com/files/125/2611091119020.png"
+  },
+  {
     "id": "79ee92d8ebcae11c",
     "artist": "Zazie",
     "date": "2027-09-30T20:00:00",
@@ -26326,18 +26326,6 @@
     "source": "zenith-paris",
     "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab63d7025a0e810711775.jpg"
-  },
-  {
-    "id": "a3a96632fe0ae2e2",
-    "artist": "Black Panther in Concert",
-    "date": "2027-10-02T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Cin%C3%A9-concert%20Black%20Panther-22799",
-    "source": "zenith-paris",
-    "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b06e5a8d38b3668111176.jpg"
   },
   {
     "id": "1df7f93d5638c52d",
@@ -26384,7 +26372,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Valery%20Meladze-22657",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b00886035682597442029.jpg"
   },
   {
@@ -26796,6 +26784,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Rename_Event_name_f20a2d861e.jpg"
   },
   {
+    "id": "745cb589d7aadccc",
+    "artist": "Frank Turner & The Sleeping Souls",
+    "date": "2027-10-20T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/frank-turner-the-sleeping-souls-lo4734.html",
+    "source": "alhambra-paris",
+    "genre": "Rock",
+    "image_url": "https://www.alhambra-paris.com/files/125/2610271830460.png"
+  },
+  {
     "id": "704e128a6ec67799",
     "artist": "Loïc Nottet",
     "date": "2027-10-20T20:00:00",
@@ -26806,18 +26806,6 @@
     "source": "zenith-paris",
     "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b0d50daad374511929694.png"
-  },
-  {
-    "id": "dcf7d3a7a57034c7",
-    "artist": "Robert Jon & The Wreck",
-    "date": "2027-10-20T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/robert-jon-the-wreck-lo4756.html",
-    "source": "alhambra-paris",
-    "genre": "Rock",
-    "image_url": "https://www.alhambra-paris.com/files/125/2611091119020.png"
   },
   {
     "id": "423c28de5ec59f47",
@@ -26916,18 +26904,6 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Theodora_aff6631125.jpg"
   },
   {
-    "id": "b2fa2fa2c2e0d7bc",
-    "artist": "Frank Turner & The Sleeping Souls",
-    "date": "2027-10-26T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/frank-turner-the-sleeping-souls-lo4734.html",
-    "source": "alhambra-paris",
-    "genre": "Rock",
-    "image_url": "https://www.alhambra-paris.com/files/125/2610271830460.png"
-  },
-  {
     "id": "05cb495769b0a404",
     "artist": "Frank Turner and the Sleeping Souls",
     "date": "2027-10-26T20:00:00",
@@ -26938,6 +26914,18 @@
     "source": "bataclan",
     "genre": "Jazz / Soul",
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_91c8d47189.jpg"
+  },
+  {
+    "id": "f2cfe0a2dde613fc",
+    "artist": "Ozzy",
+    "date": "2027-10-26T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/ozzy-lo4792.html",
+    "source": "alhambra-paris",
+    "genre": "Rap / Hip-Hop",
+    "image_url": "https://www.alhambra-paris.com/files/125/2612071901040.png"
   },
   {
     "id": "2f1a9bba7eea7e13",
@@ -27396,16 +27384,16 @@
     "image_url": "https://files.offi.fr/programmation/3135419/images/1000/08cdf8d8d7bd2f36ab121471fcc5b583.jpg"
   },
   {
-    "id": "c8584ec247be8c81",
-    "artist": "Ozzy",
+    "id": "99e9d3d2a8078cae",
+    "artist": "No Money Kids",
     "date": "2027-11-18T20:00:00",
     "venue": "L'Alhambra",
     "city": "Paris",
     "price": null,
-    "url": "https://www.alhambra-paris.com/ozzy-lo4792.html",
+    "url": "https://www.alhambra-paris.com/no-money-kids-lo4778.html",
     "source": "alhambra-paris",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://www.alhambra-paris.com/files/125/2612071901040.png"
+    "genre": "Rock",
+    "image_url": "https://www.alhambra-paris.com/files/125/2611231448000.png"
   },
   {
     "id": "0691101c72505d32",
@@ -27576,6 +27564,18 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a8d6bb252883afd1a1df097dc31313cf/500x500-000000-80-0-0.jpg"
   },
   {
+    "id": "64b2c83306bd8f66",
+    "artist": "Ashen",
+    "date": "2027-11-25T20:00:00",
+    "venue": "L'Alhambra",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.alhambra-paris.com/ashen-lo4799.html",
+    "source": "alhambra-paris",
+    "genre": "Metal",
+    "image_url": "https://www.alhambra-paris.com/files/125/2612101611330.png"
+  },
+  {
     "id": "a34abe05dcd31121",
     "artist": "Izia",
     "date": "2027-11-25T20:00:00",
@@ -27598,18 +27598,6 @@
     "source": "rockstore",
     "genre": "Rock",
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/11/2027-11-25-lauracox-682x1024.webp"
-  },
-  {
-    "id": "ac0dae94c91d1e81",
-    "artist": "No Money Kids",
-    "date": "2027-11-25T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/no-money-kids-lo4778.html",
-    "source": "alhambra-paris",
-    "genre": "Rock",
-    "image_url": "https://www.alhambra-paris.com/files/125/2611231448000.png"
   },
   {
     "id": "17cbb9e90b831fd0",
@@ -27816,18 +27804,6 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/b4414a3f81b800fa33d8ae6048c49938/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "9447d7f97be09597",
-    "artist": "Alex Vizorek",
-    "date": "2027-12-03T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Alex%20Vizorek-22025",
-    "source": "zenith-paris",
-    "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aa960a3be6e5301575814.jpg"
-  },
-  {
     "id": "a40c0b7236fe2593",
     "artist": "Eddy de Pretto",
     "date": "2027-12-03T20:00:00",
@@ -28020,18 +27996,6 @@
     "image_url": "https://files.offi.fr/programmation/3265723/images/1000/b7dbbc41ce89b6647193a94505e98e1b.jpg"
   },
   {
-    "id": "c7a62f8575f6893b",
-    "artist": "Ashen",
-    "date": "2027-12-11T20:00:00",
-    "venue": "L'Alhambra",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.alhambra-paris.com/ashen-lo4799.html",
-    "source": "alhambra-paris",
-    "genre": "Metal",
-    "image_url": "https://www.alhambra-paris.com/files/125/2612101611330.png"
-  },
-  {
     "id": "4dfc03c1d977d5cc",
     "artist": "Bouss",
     "date": "2027-12-11T20:00:00",
@@ -28042,18 +28006,6 @@
     "source": "arkea-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Boussjpg_1e2048c468.jpg"
-  },
-  {
-    "id": "725c986f0efabde3",
-    "artist": "Disney en Concert",
-    "date": "2027-12-11T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Disney%20en%20Concert-21587",
-    "source": "zenith-paris",
-    "genre": null,
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ad24418f149f501463168.jpg"
   },
   {
     "id": "b55a92a7708283eb",
@@ -28378,18 +28330,6 @@
     "source": "le-bikini",
     "genre": "Pop",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/fe24dfee67ab5c5176f79a62955cafcf8d1133f3-1320x900.png"
-  },
-  {
-    "id": "2d8a89804cd4e684",
-    "artist": "Titanic le Ciné-Concert",
-    "date": "2028-04-16T20:00:00",
-    "venue": "Zénith Paris - La Villette",
-    "city": "Paris",
-    "price": null,
-    "url": "https://le-zenith.com/shows/Cin%C3%A9-Concert%20Titanic-22128",
-    "source": "zenith-paris",
-    "genre": "Folk / Monde",
-    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6adb95130834f180818316.jpg"
   },
   {
     "id": "ea533ae49bf08d25",
