@@ -1,15 +1,15 @@
 [
   {
-    "id": "5d725df5049ad066",
-    "artist": "Mini Club",
-    "date": "2026-12-25T23:55:00",
-    "venue": "Les Étoiles",
-    "city": "Paris",
+    "id": "f7d020f109a7b94f",
+    "artist": "Kamy",
+    "date": "2026-12-26T19:15:00",
+    "venue": "Moulin Du Rousseau",
+    "city": "Périgueux",
     "price": null,
-    "url": "https://www.etoiles.paris/evenement/mini-club-25-dec/",
-    "source": "les-etoiles",
-    "genre": "Électro",
-    "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/08/6-mini-club-vertical-noel.webp"
+    "url": "https://perigueux.fr/agenda/village-de-noel-concert-de-kamy.html",
+    "source": "moulin-du-rousseau",
+    "genre": "Pop",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/057f98924c82d28282673586ae45cdbd/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "2330ccdaf92d6d30",
@@ -22,6 +22,18 @@
     "source": "la-station",
     "genre": "Électro",
     "image_url": "https://lastation.paris/media/pages/stationgdm/rendez-vous/2026-12-26-baile-trama/bc3388a674-1795098926/bailetrama-paris-1200x630-crop.webp"
+  },
+  {
+    "id": "ef329f8eb782aac4",
+    "artist": "Barbès Café, la Suite",
+    "date": "2026-12-26T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.cabaretsauvage.com/work/barbes-cafe-la-suite-26-12-26",
+    "source": "cabaret-sauvage",
+    "genre": "Chanson",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b0d659806433af847d00715_Site%20I%20BARBE%CC%80S%20CAFE%CC%81%2C%20LA%20SUITE.webp"
   },
   {
     "id": "45c1fd91c577ca8a",
@@ -58,6 +70,30 @@
     "source": "la-machine",
     "genre": "Électro",
     "image_url": "https://www.lamachinedumoulinrouge.com/wp-content/uploads/2026/11/rest-aba65ec91c0ddfbb083c6d7ea3887c12-5q8fkanx.jpg"
+  },
+  {
+    "id": "6eb6d8732ae19e98",
+    "artist": "Dirtyphonics",
+    "date": "2026-12-26T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.cabaretsauvage.com/work/dirtyphonics",
+    "source": "cabaret-sauvage",
+    "genre": "Électro",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b250ef107f3b1eff82d630d_SITE.webp"
+  },
+  {
+    "id": "c643053db9efd067",
+    "artist": "El Perreo ¡Mega Fiesta de Reggaeton!",
+    "date": "2026-12-26T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.cabaretsauvage.com/work/el-perreo-mega-fiesta-de-reggaeton-29",
+    "source": "cabaret-sauvage",
+    "genre": "Reggae / Dub",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b28fdd2d700251860db71ef_site%20webp.webp"
   },
   {
     "id": "f8a79bcf3c98dcb3",
@@ -106,6 +142,30 @@
     "source": "accor-arena",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://files.offi.fr/programmation/3225756/images/1000/913447b13274d8caa2240130696ff489.jpg"
+  },
+  {
+    "id": "eee9ce18a625d226",
+    "artist": "Shrek Rave",
+    "date": "2026-12-26T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.cabaretsauvage.com/work/shrek-rave",
+    "source": "cabaret-sauvage",
+    "genre": "Électro",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b2b9e20fe9d21e1faecb40a_site%20l%C3%A9ger.webp"
+  },
+  {
+    "id": "b3d3fab9b9e52bbf",
+    "artist": "Sol-R : 7 Years Anniversary W/ Raresh & Oliver Romeo",
+    "date": "2026-12-26T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.cabaretsauvage.com/work/sol-r-7-years-anniversary-w-raresh-oliver-romeo",
+    "source": "cabaret-sauvage",
+    "genre": "Électro",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b23ccb32cb086d8d764f5c6_SITE.webp"
   },
   {
     "id": "738972ea70073065",
@@ -178,6 +238,18 @@
     "source": "bien-public",
     "genre": "Jazz / Soul",
     "image_url": "http://www.bienpublic-bordeaux.com/uploads/2026/10/ada.jpg"
+  },
+  {
+    "id": "62f2a5b9317b80b8",
+    "artist": "Dendana & Lilya",
+    "date": "2026-12-27T20:00:00",
+    "venue": "Cabaret Sauvage",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.cabaretsauvage.com/work/dendana-i-lilya-adad-27-12-26",
+    "source": "cabaret-sauvage",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b195e66b3ce07668a15ee68_SITE.webp"
   },
   {
     "id": "46b1f73a2f29d460",
@@ -378,7 +450,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "10/20 €",
-    "url": "https://shotgun.live/fr/events/nouvel-an-balkan-lekip-nomadic-kolectiv-dj-tagada-guests",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/nouvel-an-balkan-lekip-nomadic-kolectiv-dj-tagada-guests&sa=D&source=editors&ust=1798281457469146&usg=AOvVaw0LVTd-WPjaUx1LrMDwP7nD",
     "source": "le-chinois",
     "genre": "Folk / Monde",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/9a49402e30e6f5bb0435ec2d6c7e333a/500x500-000000-80-0-0.jpg"
@@ -500,7 +572,7 @@
     "price": null,
     "url": "https://www.etoiles.paris/evenement/reveillon2027/",
     "source": "les-etoiles",
-    "genre": "Chanson",
+    "genre": "Électro",
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2025/10/fly-reveillon.webp"
   },
   {
@@ -776,7 +848,7 @@
     "price": "Prix libre",
     "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": null
   },
   {
@@ -918,9 +990,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/78/10 €",
-    "url": "https://link.dice.fm/K042b13d5f4e",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/K042b13d5f4e&sa=D&source=editors&ust=1798281457470094&usg=AOvVaw100pMo1NAlWB1c0sz5Dcqa",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-30/a9ce7f1d-cee9-4521-ad4f-9f5ff54055e1.jpg?rect=0%2C496%2C2480%2C1488&w=1300&h=630&auto=compress"
   },
   {
@@ -944,7 +1016,7 @@
     "price": null,
     "url": "https://www.etoiles.paris/evenement/isepbands/",
     "source": "les-etoiles",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/11/833302D2-90C2-4F06-937C-A6A45D33B42D_1_105_c.webp"
   },
   {
@@ -990,7 +1062,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/8 €",
-    "url": "https://www.helloasso.com/associations/steroid-asteroid/evenements/concert-le-chinois-a-void-lisatyd-st-negus?fbclid=IwY2xjawVpIVpleHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfzjUlse0qarnxXxo3HSZGp0G-VNORMRjp7yl2q1HmXQIOzZ0n6Z6p-63bFoE_aem_H3RtLhtvWu4hiKM--sWR9g",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/steroid-asteroid/evenements/concert-le-chinois-a-void-lisatyd-st-negus?fbclid%3DIwY2xjawVpIVpleHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfzjUlse0qarnxXxo3HSZGp0G-VNORMRjp7yl2q1HmXQIOzZ0n6Z6p-63bFoE_aem_H3RtLhtvWu4hiKM--sWR9g&sa=D&source=editors&ust=1798281457470545&usg=AOvVaw3YAzYthlmrXa7BdZtPm_KQ",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/74b9e2624194a33b57d9ea62ada10db4/500x500-000000-80-0-0.jpg"
@@ -1116,8 +1188,8 @@
     "image_url": "https://www.lejam.com/wp-content/uploads/270107-Banniere-site-web.jpg"
   },
   {
-    "id": "7050502da0dbec7e",
-    "artist": "Pagano",
+    "id": "ec67d8bc2668dd4a",
+    "artist": "Sweat #5",
     "date": "2027-01-08T00:00:00",
     "venue": "Le Nouveau Casino",
     "city": "Paris",
@@ -1125,7 +1197,7 @@
     "url": "https://shotgun.live/fr/events/sweat-5",
     "source": "nouveau-casino",
     "genre": "Électro",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/d2e7660d749dd57c8c85a266269e722d/500x500-000000-80-0-0.jpg"
+    "image_url": null
   },
   {
     "id": "5576c2fbd156aa99",
@@ -1386,7 +1458,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "5/8/10 €",
-    "url": "https://dice.fm/event/nvryk9-twat-union-uk-guests-8th-jan-le-chinois-paris-tickets?lng=fr",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/nvryk9-twat-union-uk-guests-8th-jan-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1798281457470899&usg=AOvVaw0952Y5xMYdiO1KeBZTJuh4",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-09-29/da045955-d08e-436c-be90-24230b313e15.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
@@ -1544,7 +1616,7 @@
     "price": null,
     "url": "https://www.eventbrite.com/e/emo-night-brooklyn-at-nouveau-casino-tickets-2000316304915?aff=bw-venue",
     "source": "nouveau-casino",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198689756%252F2531849742951%252F1%252Foriginal.20261125-162014%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3D8419d60a1535adbf4a589c86887c8439&w=940&q=75"
   },
   {
@@ -1604,7 +1676,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/centre-fleury-goutte-dor-3802/bromaz-tray-thousand-3417434.html",
     "source": "fgo-barbara",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/lieu/3802/images/1000/66e236cc36fe17d617d87931d7f38aa9.png"
   },
   {
@@ -1662,9 +1734,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6 €",
-    "url": "https://shotgun.live/fr/events/fosfen-begins",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/fosfen-begins&sa=D&source=editors&ust=1798281457471307&usg=AOvVaw2jJCoXT4eijinz9dHfucwC",
     "source": "le-chinois",
-    "genre": "Électro",
+    "genre": null,
     "image_url": null
   },
   {
@@ -1700,7 +1772,7 @@
     "price": "Prix libre",
     "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/091d40f786e8d7bdde12990e3163d154/500x500-000000-80-0-0.jpg"
   },
   {
@@ -2562,9 +2634,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "11/15 €",
-    "url": "https://www.helloasso.com/associations/2-minutes-sans-soleil/evenements/la-commune-dawnchaser-mangrove-le-chinois-montreuil",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/2-minutes-sans-soleil/evenements/la-commune-dawnchaser-mangrove-le-chinois-montreuil&sa=D&source=editors&ust=1798281457471717&usg=AOvVaw0fUt3BaKR0z5Z1pdNBHEqG",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/df64ca147c6346ccff3d0260cd9ce5a7/500x500-000000-80-0-0.jpg"
   },
   {
@@ -2828,7 +2900,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/G%C3%A9n%C3%A9ration%20C%C3%A9line-21574",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69416bab4d646753986200.jpg"
   },
   {
@@ -2910,9 +2982,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "10/12 €",
-    "url": "https://fb.me/e/5bMTx6vkH",
+    "url": "https://www.google.com/url?q=https://fb.me/e/5bMTx6vkH&sa=D&source=editors&ust=1798281457472278&usg=AOvVaw3ie4uQiDpVU_wpz2sPIcsK",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1144440598118725"
   },
   {
@@ -3282,7 +3354,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6,59 €",
-    "url": "https://shotgun.live/fr/events/bass-emotion-2",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/bass-emotion-2&sa=D&source=editors&ust=1798281457472926&usg=AOvVaw0tQlGh5eErDxFYXacgj7yY",
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/62178c6d419dd8991ccd49e57a1aa719/500x500-000000-80-0-0.jpg"
@@ -3534,9 +3606,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/12 €",
-    "url": "https://www.helloasso.com/associations/musique-de-vieux-pour-les-jeunes/evenements/red-cobra-release-party?fbclid=IwY2xjawVo9D1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf1QEOUr4nOQusKt0QV5GUaT3nvRU45ieDmcvIKHiBjWL8FeC7idHgQRK4YjU_aem_GkcgHUNT-cEMYW-dKbea7A",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/musique-de-vieux-pour-les-jeunes/evenements/red-cobra-release-party?fbclid%3DIwY2xjawVo9D1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf1QEOUr4nOQusKt0QV5GUaT3nvRU45ieDmcvIKHiBjWL8FeC7idHgQRK4YjU_aem_GkcgHUNT-cEMYW-dKbea7A&sa=D&source=editors&ust=1798281457472693&usg=AOvVaw255ggwgump-iHbiPoOO_rH",
     "source": "le-chinois",
-    "genre": "Folk / Monde",
+    "genre": null,
     "image_url": null
   },
   {
@@ -4032,6 +4104,18 @@
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-19/409c1623-bed5-4875-8990-8dd7e964e902.jpg?rect=0%2C400%2C2000%2C1200&w=1300&h=630&auto=compress"
   },
   {
+    "id": "57352802d5ea19ec",
+    "artist": "Noah Gundersen",
+    "date": "2027-01-19T19:00:00",
+    "venue": "Les Étoiles",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.etoiles.paris/evenement/noah-gundersen/",
+    "source": "les-etoiles",
+    "genre": "Folk / Monde",
+    "image_url": "https://www.etoiles.paris/wp-content/uploads/2026/10/NoahGundersen_Bellingham2026_SattvaPhoto.webp"
+  },
+  {
     "id": "6e4506771da980f1",
     "artist": "Jgrrey",
     "date": "2027-01-19T19:30:00",
@@ -4241,7 +4325,7 @@
     "date": "2027-01-20T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
-    "price": null,
+    "price": "tba",
     "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
     "source": "le-chinois",
     "genre": "Pop",
@@ -4324,7 +4408,7 @@
     "artist": "Max & Les Maximonstres",
     "date": "2027-01-20T20:00:00",
     "venue": "Le Montat",
-    "city": "Le Montat",
+    "city": "Cahors",
     "price": null,
     "url": "https://lesdocks-cahors.fr/mer-20-01-27-max-les-maximonstres-au-montat-dans-le-cadre-des-bols-dair-2027/",
     "source": "les-docks-cahors",
@@ -4542,7 +4626,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "18 €",
-    "url": "https://dice.fm/event/ekgmry-leo-gassmann-21st-jan-le-chinois-paris-tickets?lng=fr",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/ekgmry-leo-gassmann-21st-jan-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1798281457473419&usg=AOvVaw1QJ8aMqWAWs5WI_YjVHIHZ",
     "source": "le-chinois",
     "genre": "Pop",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-23/9b728749-fa1b-4b35-a6f3-91e67beb55ec.jpg?rect=0%2C320%2C1600%2C960&w=1300&h=630&auto=compress"
@@ -4556,7 +4640,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Nono%20La%20Grinta-22413",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a2be08d46761798196728.jpg"
   },
   {
@@ -4920,12 +5004,12 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/0e10ea382e6b76440a1f0b193edbe1bdbd2695a4-5500x3750.png"
   },
   {
-    "id": "80743ad7f50e781f",
-    "artist": "Montreuil Is Tropical",
+    "id": "9bf5becbc7eb160f",
+    "artist": "Montreuil Is Tropical #4",
     "date": "2027-01-22T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
-    "price": null,
+    "price": "tba",
     "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
     "source": "le-chinois",
     "genre": "Folk / Monde",
@@ -4986,7 +5070,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "18 €",
-    "url": "https://dice.fm/event/ekgmry-leo-gassmann-21st-jan-le-chinois-paris-tickets?lng=fr",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/ekgmry-leo-gassmann-21st-jan-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1798281457473711&usg=AOvVaw2Z7JtZ-mOegb8oDzLB2gRV",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-23/9b728749-fa1b-4b35-a6f3-91e67beb55ec.jpg?rect=0%2C320%2C1600%2C960&w=1300&h=630&auto=compress"
@@ -5168,7 +5252,7 @@
     "price": null,
     "url": "https://letriton.com/concert/william-te-chin-trio-2027-01-22",
     "source": "le-triton",
-    "genre": "Jazz / Soul",
+    "genre": null,
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M7CRWVPC7V23Q9XEMX5NT4T4.JPG?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261204%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261204T014007Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=84bb2de18dc0a5fc0a7102d4d8e7d5ba3661dd0a6792c4ec653d960f6353c500"
   },
   {
@@ -5382,7 +5466,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "12/14 €",
-    "url": "https://www.helloasso.com/associations/below-the-sun/evenements/cancervo-oda-et-witchbox-au-chinois-montreuil-le-samedi-23-janvier-2027?fbclid=IwY2xjawVLYRpleHRuA2FlbQIxMABwZG9mAWJyaWQRMTJxY2VJcDhuZEJBOWZNdW1zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEecEplNfv8-0Cs-KPhivSCvfW-09tO_uwQkOyJ-cbKG_PGHWh9HFLzNpJx3i0_aem_yBGsb2bRDJ9S1T_kva9tQQ",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/below-the-sun/evenements/cancervo-oda-et-witchbox-au-chinois-montreuil-le-samedi-23-janvier-2027?fbclid%3DIwY2xjawVLYRpleHRuA2FlbQIxMABwZG9mAWJyaWQRMTJxY2VJcDhuZEJBOWZNdW1zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEecEplNfv8-0Cs-KPhivSCvfW-09tO_uwQkOyJ-cbKG_PGHWh9HFLzNpJx3i0_aem_yBGsb2bRDJ9S1T_kva9tQQ&sa=D&source=editors&ust=1798281457474322&usg=AOvVaw1IuvOdu3UDqXY0b6eEilTG",
     "source": "le-chinois",
     "genre": "Metal",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/ae14ac76c41baaafb2641f2623fa6918/500x500-000000-80-0-0.jpg"
@@ -5454,7 +5538,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "8,99/15 €",
-    "url": "https://shotgun.live/fr/events/bardouin-music-hyas-iced-lattina-skwig-xea-kaba",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/bardouin-music-hyas-iced-lattina-skwig-xea-kaba&sa=D&source=editors&ust=1798281457474793&usg=AOvVaw1LUVN42zpVjPHp9eiCpgCV",
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/69f191208ce25023cbda66c22404d909/500x500-000000-80-0-0.jpg"
@@ -5876,7 +5960,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Ayra%20Starr-21894",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6acceb388ab7c821997140.jpg"
   },
   {
@@ -6048,8 +6132,8 @@
     "image_url": "https://supersonic-club.fr/wp-content/uploads/2026/11/Sha-la-lees_paris-copie-2.jpg.jpeg"
   },
   {
-    "id": "d8d5b2ecb0640646",
-    "artist": "Chest.",
+    "id": "e76218b143b3902b",
+    "artist": "Nouveau Mardi #1",
     "date": "2027-01-26T19:00:00",
     "venue": "Le Nouveau Casino",
     "city": "Paris",
@@ -6057,7 +6141,7 @@
     "url": "https://shotgun.live/fr/events/nouveau-mardi-1-chest-basic-partner-knife-crime",
     "source": "nouveau-casino",
     "genre": "Rock",
-    "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/535-field_illustration_id-1793785391.jpg?h=bc49cc3c&itok=FTqlelBR"
+    "image_url": null
   },
   {
     "id": "22fbccddf65b1dcd",
@@ -6402,7 +6486,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
-    "url": "https://link.dice.fm/x31ab30ccde5",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/x31ab30ccde5&sa=D&source=editors&ust=1798281457475249&usg=AOvVaw2PlH6iq1YWoDOZwEj4y2zW",
     "source": "le-chinois",
     "genre": "Folk / Monde",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-05/eb292cbb-8dc2-496c-919f-7080d7930701.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
@@ -6528,15 +6612,27 @@
     "image_url": "https://laboule-noire.fr/wp-content/uploads/2026/10/1800x1800-3-1024x1024.png"
   },
   {
+    "id": "df1a33c41a2f3a37",
+    "artist": "1Verse: Uncharted Territories",
+    "date": "2027-01-28T20:00:00",
+    "venue": "Le Nouveau Casino",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.moiio.co/event/cmwvvki5v000f2un1ha06wfc3",
+    "source": "nouveau-casino",
+    "genre": "Pop",
+    "image_url": "https://vrhzudsqfeqigddtozpr.supabase.co/storage/v1/object/public/images/user_cmv95rok2002m2plmjkumcxcv/1795619193682_mcqyjch1yrm.png"
+  },
+  {
     "id": "096219a52d964e9b",
     "artist": "Bibi Club + D.A. Milburn",
     "date": "2027-01-28T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
-    "url": "https://link.dice.fm/z3be3d0c3f82",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/z3be3d0c3f82&sa=D&source=editors&ust=1798281457475537&usg=AOvVaw2uw5tWjYSYqAmndBxKCER8",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-26/e3c83396-9f4f-4626-8508-394e862356c1.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -6788,7 +6884,7 @@
     "price": null,
     "url": "https://letriton.com/concert/leila-soldevila-line-borders-2027-01-28",
     "source": "le-triton",
-    "genre": "Jazz / Soul",
+    "genre": null,
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M8C78YAPGYANGJ4SEFMYNE5J.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261205%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261205T074008Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6c11852cf9cc9b924e0a0707bf2b26536412627336c2a1d595e51e3e8c948f54"
   },
   {
@@ -6978,9 +7074,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "10 €",
-    "url": "https://shotgun.live/fr/events/godot-lab-records-fete-ses-10-ans",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/godot-lab-records-fete-ses-10-ans&sa=D&source=editors&ust=1798281457476151&usg=AOvVaw2IYVlsgHjlNIbl6LWtzkgM",
     "source": "le-chinois",
-    "genre": "Électro",
+    "genre": null,
     "image_url": null
   },
   {
@@ -7230,9 +7326,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "7/12/14 €",
-    "url": "https://link.dice.fm/nb874d63bb94",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/nb874d63bb94&sa=D&source=editors&ust=1798281457475922&usg=AOvVaw3ozLcNrBtiyBc1oPPiDscm",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-01/a7ffd420-c5c0-4c98-990b-c49dfb8098f3.jpg?rect=0%2C280%2C1400%2C840&w=1300&h=630&auto=compress"
   },
   {
@@ -7272,18 +7368,6 @@
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2026-07/nilspettermolkvaer_visuel_paysage.png?h=f5adaa40&itok=D6K5uA2a"
   },
   {
-    "id": "dff696eca0fdf509",
-    "artist": "Quarte Blanche",
-    "date": "2027-01-29T20:30:00",
-    "venue": "Le Triton",
-    "city": "Les Lilas",
-    "price": null,
-    "url": "https://letriton.com/concert/trio-shooze-2027-01-29",
-    "source": "le-triton",
-    "genre": null,
-    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M785F1M3MC3DN879GRB3CPNC.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261225%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261225T050904Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=a1129ad77c39d287eb5c71198839447feaaf3206a3e9d65664b50eb5c340ca97"
-  },
-  {
     "id": "3226408e488c050d",
     "artist": "Thylacine + Cécile Lacharme",
     "date": "2027-01-29T20:30:00",
@@ -7306,6 +7390,18 @@
     "source": "new-morning",
     "genre": "Rock",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8763.jpg"
+  },
+  {
+    "id": "f3dbdf1d9cdd0c31",
+    "artist": "Trio Shooze",
+    "date": "2027-01-29T20:30:00",
+    "venue": "Le Triton",
+    "city": "Les Lilas",
+    "price": null,
+    "url": "https://letriton.com/concert/trio-shooze-2027-01-29",
+    "source": "le-triton",
+    "genre": null,
+    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M785F1M3MC3DN879GRB3CPNC.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261226%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261226T050904Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6735efd9eb3641975d6ac4c066dedf1b7cb98b304b99f70e2e6b79a9e1758c93"
   },
   {
     "id": "9b29d144cfac3697",
@@ -7380,8 +7476,8 @@
     "image_url": "http://www.tropisme.coop/i/agenda/1023bd4bb821621bf5a0df6c57f185624b01329b751680ad616dd3f589a55ba7dcb58e35227734092897fd5c13c770c06b0f5811727d4c20972d66d6845431f2/SITE_1_.jpg"
   },
   {
-    "id": "e55cd3d2c35d0fef",
-    "artist": "Sunburn&co",
+    "id": "bda1cf591d731e99",
+    "artist": "Sunburn&co - 1St Edition",
     "date": "2027-01-30T18:00:00",
     "venue": "Le Nouveau Casino",
     "city": "Paris",
@@ -7506,9 +7602,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "8/11 €",
-    "url": "https://shotgun.live/fr/events/dancehall-rave-paris",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/dancehall-rave-paris&sa=D&source=editors&ust=1798281457476657&usg=AOvVaw0rbW0dyd_ho8iFEmoKTgML",
     "source": "le-chinois",
-    "genre": "Reggae / Dub",
+    "genre": "Rap / Hip-Hop",
     "image_url": null
   },
   {
@@ -7518,7 +7614,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/11/13 €",
-    "url": "https://link.dice.fm/Yd857838aa2c",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Yd857838aa2c&sa=D&source=editors&ust=1798281457476474&usg=AOvVaw02GLzrExwjCn9PMnFB7g6U",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-12/eea33312-e0d4-4a1d-be28-2e9193efd4c5.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
@@ -8010,9 +8106,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
-    "url": "https://link.dice.fm/Wa158faedeef",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Wa158faedeef&sa=D&source=editors&ust=1798281457477146&usg=AOvVaw1MNlTlxOd8XufQpl-wnMTj",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-12/fca10f8e-40a1-4c1e-b4f3-a64f7a2820c7.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -8076,8 +8172,8 @@
     "image_url": "https://la-sirene.fr/wp-content/uploads/programmation/5557-carre-971.jpg"
   },
   {
-    "id": "6e63174be916e076",
-    "artist": "Bryan's Magic Tears",
+    "id": "e78bce0a44fd602e",
+    "artist": "Nouveau Mardi #2",
     "date": "2027-02-02T19:00:00",
     "venue": "Le Nouveau Casino",
     "city": "Paris",
@@ -8085,7 +8181,7 @@
     "url": "https://shotgun.live/fr/events/nouveau-mardi-2-bryansmagictears-stonks-sarakiniko",
     "source": "nouveau-casino",
     "genre": "Rock",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/cd950c5112edccbd85370b5cd634cf7e/500x500-000000-80-0-0.jpg"
+    "image_url": null
   },
   {
     "id": "910f111299c84b97",
@@ -8154,9 +8250,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "7/12/14 €",
-    "url": "https://link.dice.fm/bd6f10718004",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/bd6f10718004&sa=D&source=editors&ust=1798281457477392&usg=AOvVaw2NuKugwL3Fxt8GJ6OYV6VG",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-20/f0598469-2a56-4ee7-9edf-8e8266ee5c22.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -8264,7 +8360,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Na%C3%AFka-22514",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6abcddc7e46ab709632707.jpg"
   },
   {
@@ -8628,8 +8724,8 @@
     "image_url": "https://files.offi.fr/programmation/3254648/images/1000/4a38e5ed1b3ed6353fe9ac17506919d2.jpg"
   },
   {
-    "id": "0a4ed58d8fd51dc9",
-    "artist": "Dodécadanse",
+    "id": "1f8fd3cf4b8d5fa9",
+    "artist": "Kaori Ito & Lou Renaud-Bailly",
     "date": "2027-02-04T20:30:00",
     "venue": "Le Triton",
     "city": "Les Lilas",
@@ -8637,7 +8733,7 @@
     "url": "https://letriton.com/concert/kaori-ito-lou-renaud-bailly-2027-02-04",
     "source": "le-triton",
     "genre": null,
-    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M8S1P29KR8KJBS6081CKCGXK.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261225%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261225T092404Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=6d51eadff2eae2bfea0487dcaba1777f1415d8af971ac2cceaaf80452790fa27"
+    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M8S1P29KR8KJBS6081CKCGXK.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261226%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261226T092404Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=50a665c54a73ab11b3c9e69c342efd0d4deb67eb8cca8c42ec727bce2c1a21b8"
   },
   {
     "id": "b22fd2dbc78413e5",
@@ -8898,7 +8994,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "15/20 €",
-    "url": "https://my.weezevent.com/one-step-closer-turn-of-phrase-supernova-upxrights-le-chinois?fbclid=IwY2xjawWGIMZleHRuA2FlbQIxMABwZG9mAWJyaWQRMXhrNFBvVG5UaWsxRFFveHdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf9BBVzvkJu-y_Ib-jBp_uzzltMoAVydPpnREZvm9zgWaYj92aL6xpf-RYITc_aem_XKV0NKQwsiKtguIqWhYp0w",
+    "url": "https://www.google.com/url?q=https://my.weezevent.com/one-step-closer-turn-of-phrase-supernova-upxrights-le-chinois?fbclid%3DIwY2xjawWGIMZleHRuA2FlbQIxMABwZG9mAWJyaWQRMXhrNFBvVG5UaWsxRFFveHdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf9BBVzvkJu-y_Ib-jBp_uzzltMoAVydPpnREZvm9zgWaYj92aL6xpf-RYITc_aem_XKV0NKQwsiKtguIqWhYp0w&sa=D&source=editors&ust=1798281457477841&usg=AOvVaw3mzXa2-ezlNHX-RCXqXSDa",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2615631.png"
@@ -9008,7 +9104,7 @@
     "price": null,
     "url": "https://letriton.com/concert/vincent-le-quang-alexandros-markeas-2027-02-05",
     "source": "le-triton",
-    "genre": "Jazz / Soul",
+    "genre": null,
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M9AXAWR3PMH1YS991HDCFC7E.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261211%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261211T192815Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=e7514d9b8b5924f9140f38fc33806783806072416a73f97e6ad0fe0ab6f9749e"
   },
   {
@@ -9162,9 +9258,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "48/81 €",
-    "url": "https://shotgun.live/fr/events/disorder-festival-a-dark-celebration",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/disorder-festival-a-dark-celebration&sa=D&source=editors&ust=1798281457478076&usg=AOvVaw2WWIACqtNKQ5I5eW5QMvub",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Metal",
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/A4-DISORDER-FESTIVAL-Full-Lineup-scaled.jpg"
   },
   {
@@ -9324,6 +9420,18 @@
     "image_url": "https://www.letrabendo.net/wp-content/uploads/2026/10/Image-site-Trabendo-19.jpg"
   },
   {
+    "id": "c0f8be805251db8c",
+    "artist": "The Music of Square Enix",
+    "date": "2027-02-06T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Cin%C3%A9-concert%20Square%20Enix-21328",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6931c4ab790e7100413544.jpg"
+  },
+  {
     "id": "2185047e6f87e459",
     "artist": "Toulouse Dub Club 48: Ondubground, Twan Tee, Roots Raid, Tamilla, MC Dandan, Kandee, Swanga, Odg",
     "date": "2027-02-06T20:00:00",
@@ -9456,18 +9564,6 @@
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab3d434ddc9b697370132.jpg"
   },
   {
-    "id": "4e7e07c168fce51b",
-    "artist": "Disorder Festival",
-    "date": "2027-02-07T20:00:00",
-    "venue": "Le Chinois",
-    "city": "Montreuil",
-    "price": "48/81 €",
-    "url": "https://shotgun.live/fr/events/disorder-festival-a-dark-celebration",
-    "source": "le-chinois",
-    "genre": "Rock",
-    "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/11/A4-DISORDER-FESTIVAL-Full-Lineup-scaled.jpg"
-  },
-  {
     "id": "f72cfeecf3bcc6b6",
     "artist": "Disorder Festival : A Dark Celebration Festival",
     "date": "2027-02-07T20:00:00",
@@ -9558,9 +9654,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/7/8 €",
-    "url": "https://link.dice.fm/J8bdf9c484da",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/J8bdf9c484da&sa=D&source=editors&ust=1798281457478434&usg=AOvVaw3QfaA_UOuMpMdP2jIqZtyK",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-11/c31cb6e6-a55b-41f4-aee8-106d9b8a9e76.jpg?rect=0%2C351%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -9624,8 +9720,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/825e5eda423578c5de76df047c47d020/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "563e1db61d35164e",
-    "artist": "The Wytches",
+    "id": "519bef7633c79708",
+    "artist": "Nouveau Mardi #3",
     "date": "2027-02-09T19:00:00",
     "venue": "Le Nouveau Casino",
     "city": "Paris",
@@ -9633,7 +9729,7 @@
     "url": "https://shotgun.live/fr/events/nouveau-mardi-3-thewytches-holymotors-disarme",
     "source": "nouveau-casino",
     "genre": "Rock",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/30405133b353343bf028f7d25d5dabd2/500x500-000000-80-0-0.jpg"
+    "image_url": null
   },
   {
     "id": "3b5fe6cec97e4cd4",
@@ -9822,7 +9918,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
-    "url": "https://link.dice.fm/v97bd7794de4",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/v97bd7794de4&sa=D&source=editors&ust=1798281457478784&usg=AOvVaw3UmH_8rzBAfR6Zv3S6feSW",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-29/70b188c5-95db-4d78-9fc1-aa67b7c43be3.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
@@ -10038,9 +10134,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "18 €",
-    "url": "https://dice.fm/event/l8m52r-mercy-girl-11th-feb-le-chinois-paris-tickets?lng=fr",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/l8m52r-mercy-girl-11th-feb-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1798281457479077&usg=AOvVaw0tf5FlY_tC0xL8tr1T9xj9",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-09-16/75772903-2e01-499e-b20c-86b691d5be57.jpg?rect=0%2C2003%2C4867%2C2920&w=1300&h=630&auto=compress"
   },
   {
@@ -10352,7 +10448,7 @@
     "price": null,
     "url": "https://lesdocks-cahors.fr/v-12-02-27-la-maison-tellier-marty/",
     "source": "les-docks-cahors",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/958-illustration_id-1771336211-1000x600.webp"
   },
   {
@@ -10398,9 +10494,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
-    "url": "https://link.dice.fm/Ndfcb41aebfd",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Ndfcb41aebfd&sa=D&source=editors&ust=1798281457479392&usg=AOvVaw3y281dAY-CjWyHW-tN6poW",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Folk / Monde",
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-01/bd48b28f-6c2d-4018-8056-0da617f8a7c8.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -10582,6 +10678,18 @@
     "source": "le-bikini",
     "genre": "Électro",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/7c5374decf308e30f5588bb72d78e9846b7b90fa-1320x900.png"
+  },
+  {
+    "id": "7d28b0a1faf61302",
+    "artist": "Amélie et la Métaphysique des Tubes en Ciné-Concert",
+    "date": "2027-02-13T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1821",
+    "source": "grand-rex",
+    "genre": "Folk / Monde",
+    "image_url": "http://www.legrandrex.com/images/evenements/316x4001.jpg"
   },
   {
     "id": "64a26b0310b76c1e",
@@ -10782,7 +10890,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "15 €",
-    "url": "https://www.helloasso.com/associations/association-gentle-spring/evenements/release-party-northerhay-the-gentle-spring?fbclid=IwY2xjawWGIV1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXhrNFBvVG5UaWsxRFFveHdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfP_btoWRx1VQcU9F54jKAbQ6HYnKIkesswErgTiF0CXrAl-383ZK6fHPCDP8_aem_wQxQqJqEWoXYfH7PzYcJEg",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/association-gentle-spring/evenements/release-party-northerhay-the-gentle-spring?fbclid%3DIwY2xjawWGIV1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXhrNFBvVG5UaWsxRFFveHdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfP_btoWRx1VQcU9F54jKAbQ6HYnKIkesswErgTiF0CXrAl-383ZK6fHPCDP8_aem_wQxQqJqEWoXYfH7PzYcJEg&sa=D&source=editors&ust=1798281457479823&usg=AOvVaw2LyDTj53JyfkyoAne6gvGE",
     "source": "le-chinois",
     "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/01db3e4bc27759111e03ed1f6d0b52b7/500x500-000000-80-0-0.jpg"
@@ -11070,7 +11178,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "14/20 €",
-    "url": "https://shotgun.live/fr/events/punk-issues-5-buzz-kull-otto-diva",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/punk-issues-5-buzz-kull-otto-diva&sa=D&source=editors&ust=1798281457480224&usg=AOvVaw2sPNG47ZGaA2NcXjdU0KUc",
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/babfaaf884e221e14b10841480b6b781/500x500-000000-80-0-0.jpg"
@@ -11136,8 +11244,8 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-1024x1024.png"
   },
   {
-    "id": "0ecc2e94acd2fe6c",
-    "artist": "Hallan",
+    "id": "3dddd389d9c4cd4f",
+    "artist": "Nouveau Mardi #4",
     "date": "2027-02-16T19:00:00",
     "venue": "Le Nouveau Casino",
     "city": "Paris",
@@ -11145,7 +11253,7 @@
     "url": "https://shotgun.live/fr/events/nouveau-mardi-4-hallan-paintedvein-romance",
     "source": "nouveau-casino",
     "genre": "Rock",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/ed0115f08bbe346276573eaff3b95119/500x500-000000-80-0-0.jpg"
+    "image_url": null
   },
   {
     "id": "cf61dab1f27d8244",
@@ -11540,7 +11648,7 @@
     "price": null,
     "url": "https://letriton.com/concert/arn-messengers-2027-02-18",
     "source": "le-triton",
-    "genre": "Jazz / Soul",
+    "genre": null,
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M72G475XNNTY604ERACTN533.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261220%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261220T034705Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=19b0b8fd45f167a30a4f2927be67711dbaacb589450f8b0bfbdc9bcc87bbb93f"
   },
   {
@@ -11898,9 +12006,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "17 €",
-    "url": "https://dice.fm/event/bvlmok-aurat-20th-feb-le-chinois-paris-tickets",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/bvlmok-aurat-20th-feb-le-chinois-paris-tickets&sa=D&source=editors&ust=1798281457480531&usg=AOvVaw0Rj0mOEl5XJFUrUXhapKEf",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-11/a57f4790-3d20-49a2-ba35-72453c5dc9c8.jpg?rect=64%2C0%2C1920%2C1152&w=1300&h=630&auto=compress"
   },
   {
@@ -12248,7 +12356,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Malcolm%20Todd-22688",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aa410d0e3d58232668053.png"
   },
   {
@@ -12435,7 +12543,7 @@
     "id": "766b97be50ec3c95",
     "artist": "La Bobine",
     "date": "2027-02-24T14:30:00",
-    "venue": "La Prade",
+    "venue": "LA PRADE",
     "city": "Pradines",
     "price": null,
     "url": "https://lesdocks-cahors.fr/mer-24-02-27-14h30-la-bobine-cine-concert-a-la-prade-pradines/",
@@ -13170,7 +13278,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "15 €",
-    "url": "https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6b1bc96ca6ad32638987b4c5?fbclid=IwY2xjawWIsChleHRuA2FlbQIxMABwZG9mAWJyaWQRMW5SdUhYTXhvbHFwcVdZbjhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfWtYmveNKbCAXpFhEaS1EAPuf_Ei6YYJ_AG8V5s1Zfv5vN6GTdg2Chi8NaZc_aem_LZKZTCtDLHH_WNA996KjBA",
+    "url": "https://www.google.com/url?q=https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6b1bc96ca6ad32638987b4c5?fbclid%3DIwY2xjawWIsChleHRuA2FlbQIxMABwZG9mAWJyaWQRMW5SdUhYTXhvbHFwcVdZbjhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfWtYmveNKbCAXpFhEaS1EAPuf_Ei6YYJ_AG8V5s1Zfv5vN6GTdg2Chi8NaZc_aem_LZKZTCtDLHH_WNA996KjBA&sa=D&source=editors&ust=1798281457481173&usg=AOvVaw3ngj_5Psg6iF-a6Jko3MLv",
     "source": "le-chinois",
     "genre": "Metal",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/5cf569dbc934229dc3ce6901fc4f211d/500x500-000000-80-0-0.jpg"
@@ -13386,9 +13494,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "15 €",
-    "url": "https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6af44b3a978b3167c838047d?fbclid=IwY2xjawViXtRleHRuA2FlbQIxMABwZG9mAWJyaWQRMVBCRWdyTjBYRkF4SHlVSktzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfrXiOTX7ygdTOxsgLrqpdGPmp4JTfulrsVFSF9cPeRz2of6mJNpRpl5COaXs_aem_kmBy2tXnOoJvKRHs_7MkQw",
+    "url": "https://www.google.com/url?q=https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6af44b3a978b3167c838047d?fbclid%3DIwY2xjawViXtRleHRuA2FlbQIxMABwZG9mAWJyaWQRMVBCRWdyTjBYRkF4SHlVSktzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfrXiOTX7ygdTOxsgLrqpdGPmp4JTfulrsVFSF9cPeRz2of6mJNpRpl5COaXs_aem_kmBy2tXnOoJvKRHs_7MkQw&sa=D&source=editors&ust=1798281457481662&usg=AOvVaw3qfCSxBfPgQrEo0x15ag7N",
     "source": "le-chinois",
-    "genre": "Metal",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/5fc53c22eb80c658df1f44cd3cd3bcce/500x500-000000-80-0-0.jpg"
   },
   {
@@ -13536,13 +13644,13 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f19b9d1ca810d87af1247048240aa823/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "14ac754e60f80d3a",
-    "artist": "Dead Butterflies + Sun Sign",
+    "id": "7a848cd6b56f5c9d",
+    "artist": "Dead Butterflies + Prix Libre + Sun Sign",
     "date": "2027-03-02T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "15/18 €",
-    "url": "https://www.helloasso.com/associations/headache-booking/evenements/dead-butterflies-sunsign-prix-libre",
+    "url": "https://www.google.com/url?q=https://www.helloasso.com/associations/headache-booking/evenements/dead-butterflies-sunsign-prix-libre&sa=D&source=editors&ust=1798281457482290&usg=AOvVaw23R9kWkI2aEv6EdY9QVJyX",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/f9fd76f2bd5184ad2b291fe52686853e/500x500-000000-80-0-0.jpg"
@@ -14016,8 +14124,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/30d83221e15597299f1f1cf36804d409/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "80fe1fc6496b27f0",
-    "artist": "Astéréotypie + David Bleu & Walter",
+    "id": "0b0bc972d08d8e2b",
+    "artist": "Astérotypie + David Bleu & Walter",
     "date": "2027-03-05T20:00:00",
     "venue": "Les Docks",
     "city": "Cahors",
@@ -14314,6 +14422,18 @@
     "source": "bataclan",
     "genre": null,
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_9_5256df6136.jpg"
+  },
+  {
+    "id": "ab355f50475babf2",
+    "artist": "Whiplash en Ciné-Concert",
+    "date": "2027-03-05T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1795",
+    "source": "grand-rex",
+    "genre": "Jazz / Soul",
+    "image_url": "http://www.legrandrex.com/images/evenements/6852c36cf9a58739ac1f14f67f129459.jpg"
   },
   {
     "id": "cb1f9e0f5fc44f87",
@@ -14780,7 +14900,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Marine-22096",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69cea11c46eb1776439123.jpg"
   },
   {
@@ -14874,7 +14994,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "16/20 €",
-    "url": "https://www.billetweb.fr/the-vibeke-saugestad-band-primitive-chais?fbclid=IwY2xjawWGIfpleHRuA2FlbQIxMABwZG9mAWJyaWQRMXhrNFBvVG5UaWsxRFFveHdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfxbfWjlAD-fbD3tRK6Rg5vpd51afaflZxraough4K5eP9r6FFWrfDeG0tRI8_aem_BDEQydz4ImlreMfoBo58vw",
+    "url": "https://www.google.com/url?q=https://www.billetweb.fr/the-vibeke-saugestad-band-primitive-chais?fbclid%3DIwY2xjawWGIfpleHRuA2FlbQIxMABwZG9mAWJyaWQRMXhrNFBvVG5UaWsxRFFveHdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfxbfWjlAD-fbD3tRK6Rg5vpd51afaflZxraough4K5eP9r6FFWrfDeG0tRI8_aem_BDEQydz4ImlreMfoBo58vw&sa=D&source=editors&ust=1798281457482807&usg=AOvVaw2QLCneqlbSGymq4Ff8_GTB",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://www.billetweb.fr/files/page/thumb/the-vibeke-saugestad-band-primitive-chais.jpg?v=1796207206"
@@ -14936,7 +15056,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Flo-21930",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ac37f257e073923575252.jpg"
   },
   {
@@ -14958,7 +15078,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/8/10 €",
-    "url": "https://link.dice.fm/kfb019d9b5af",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/kfb019d9b5af&sa=D&source=editors&ust=1798281457483145&usg=AOvVaw1UvnW5MAhwFOV2DApHV5AB",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-12/eed67db1-a9c0-4b84-849c-1f5fc7e3afae.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
@@ -15126,7 +15246,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "20 €",
-    "url": "https://billetterie.seetickets.fr/theocracy-sunburst-signum-regis-concert-le-chinois-montreuil-09-mars-2027-css5-billetterie3ctour-pg101-ri11967417.html",
+    "url": "https://www.google.com/url?q=https://billetterie.seetickets.fr/theocracy-sunburst-signum-regis-concert-le-chinois-montreuil-09-mars-2027-css5-billetterie3ctour-pg101-ri11967417.html&sa=D&source=editors&ust=1798281457483560&usg=AOvVaw1Eedww-JP7CAPp9mhK1lG1",
     "source": "le-chinois",
     "genre": "Metal",
     "image_url": "https://statics.digitick.com/commun/images/upload/events/fd/c1/530x8006_110.png"
@@ -15438,9 +15558,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "7 €",
-    "url": "https://shotgun.live/fr/events/inrocks-superb-club-estelle-mortelle-vs-tessina?utm_source=le-chinois",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/inrocks-superb-club-estelle-mortelle-vs-tessina?utm_source%3Dle-chinois&sa=D&source=editors&ust=1798281457483864&usg=AOvVaw3prbH8-HxYJL2jT_Dnqm_d",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/edd4e78b96e1aed774f0f9a3b9bcb944/500x500-000000-80-0-0.jpg"
   },
   {
@@ -16416,6 +16536,18 @@
     "image_url": "https://www.letrianon.fr/wp-content/uploads/jorge-vercillo-trianon.jpg"
   },
   {
+    "id": "c811e81f3437242e",
+    "artist": "La Légende de Korra",
+    "date": "2027-03-14T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1799",
+    "source": "grand-rex",
+    "genre": null,
+    "image_url": "http://www.legrandrex.com/images/evenements/1080x1350-LegendofKorraInConcert-A1.jpg"
+  },
+  {
     "id": "adabcd3288431a15",
     "artist": "Sanfara Rap Night",
     "date": "2027-03-14T20:00:00",
@@ -16856,7 +16988,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Waxx-22354",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Rock",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a3beac429e3c547374628.jpg"
   },
   {
@@ -16878,7 +17010,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "17 €",
-    "url": "https://shotgun.live/fr/events/ajj",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/ajj&sa=D&source=editors&ust=1798281457484269&usg=AOvVaw1zzQ6vCw6lPLnmgdVnowIc",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/75dd00ced6b5d473bf362b79039881cb/500x500-000000-80-0-0.jpg"
@@ -17196,6 +17328,18 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_2_192a157c41.jpg"
   },
   {
+    "id": "757877ca988cdfb4",
+    "artist": "Edward aux Mains d'Argent en Ciné-Concert",
+    "date": "2027-03-19T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1788",
+    "source": "grand-rex",
+    "genre": "Folk / Monde",
+    "image_url": "http://www.legrandrex.com/images/evenements/ecd58f93c91ba3f01b76eee317208176.jpg"
+  },
+  {
     "id": "9059db655cc19df5",
     "artist": "Elephanz",
     "date": "2027-03-19T20:00:00",
@@ -17346,7 +17490,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "22 €",
-    "url": "https://dice.fm/event/78d6x9-tempers-19th-mar-le-chinois-paris-tickets?lng=fr",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/78d6x9-tempers-19th-mar-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1798281457484529&usg=AOvVaw3KMros5GnMx9sH7Yr3WfXl",
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-04/e9a873b8-a7ec-40b0-838f-d675e0cf3a46.jpg?rect=0%2C200%2C6000%2C3600&w=1300&h=630&auto=compress"
@@ -17622,9 +17766,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
-    "url": "https://link.dice.fm/f54efd4b2450",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/f54efd4b2450&sa=D&source=editors&ust=1798281457484770&usg=AOvVaw1OVqTbp1DuvDRmaHv3-7h9",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-07/a059536b-5894-4efb-a13b-a5db9c1e09b8.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -17922,9 +18066,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "7 €",
-    "url": "https://shotgun.live/fr/events/inrocks-superb-club-george-vs-judy-bloom?utm_source=le-chinois",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/inrocks-superb-club-george-vs-judy-bloom?utm_source%3Dle-chinois&sa=D&source=editors&ust=1798281457485111&usg=AOvVaw3QRfVFed2VsaNKfyPdX3EH",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/0d8b8c34aebd335933cf39f176cc9b2c/500x500-000000-80-0-0.jpg"
   },
   {
@@ -18078,9 +18222,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "7/11/13 €",
-    "url": "https://link.dice.fm/md8de77858b5",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/md8de77858b5&sa=D&source=editors&ust=1798281457485360&usg=AOvVaw1rOXWFQiok7q-d6RAAGG__",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Électro",
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-14/05064772-92ff-46dd-b8d9-c35d3717835d.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -18596,7 +18740,7 @@
     "price": null,
     "url": "https://lesdocks-cahors.fr/v-26-03-27-trois-cafes-gourmands-font-une-pause-aux-docks/",
     "source": "les-docks-cahors",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/visuel-a-prioriser1-1000x600.webp"
   },
   {
@@ -18780,8 +18924,8 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/81cb8478cc6330e50965109df96cd10902b33f6e-8256x5504.jpg"
   },
   {
-    "id": "10ed6afc63f41c8f",
-    "artist": "L'Expédition",
+    "id": "b9522b980e646588",
+    "artist": "L'Expédition : Hommage aux Cowboys Fringants !",
     "date": "2027-03-27T20:00:00",
     "venue": "Le Nouveau Casino",
     "city": "Paris",
@@ -19496,7 +19640,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Aupinard-22333",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a1ee6f216d65672903743.jpg"
   },
   {
@@ -19626,7 +19770,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "15/26 €",
-    "url": "https://www.billetweb.fr/paris-springfest?fbclid=IwY2xjawVqWYRleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQ0TmRUUmNTRHd0Mk50Q25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf6WMsP3mpLXGXcJyRzdIdpMkT9xS7ZOr16zrSuiYOdm6vES3SjDqqX4KuXVQ_aem_-y5It5x7wKFftMUt4_UT_Q",
+    "url": "https://www.google.com/url?q=https://www.billetweb.fr/paris-springfest?fbclid%3DIwY2xjawVqWYRleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQ0TmRUUmNTRHd0Mk50Q25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf6WMsP3mpLXGXcJyRzdIdpMkT9xS7ZOr16zrSuiYOdm6vES3SjDqqX4KuXVQ_aem_-y5It5x7wKFftMUt4_UT_Q&sa=D&source=editors&ust=1798281457485873&usg=AOvVaw3yPuRo1ON69N5QWLGlmvwx",
     "source": "le-chinois",
     "genre": "Pop",
     "image_url": "https://www.billetweb.fr/files/page/thumb/paris-springfest.jpg?v=1794569106"
@@ -19782,7 +19926,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "15/26 €",
-    "url": "https://www.billetweb.fr/paris-springfest?fbclid=IwY2xjawVqWYRleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQ0TmRUUmNTRHd0Mk50Q25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf6WMsP3mpLXGXcJyRzdIdpMkT9xS7ZOr16zrSuiYOdm6vES3SjDqqX4KuXVQ_aem_-y5It5x7wKFftMUt4_UT_Q",
+    "url": "https://www.google.com/url?q=https://www.billetweb.fr/paris-springfest?fbclid%3DIwY2xjawVqWYRleHRuA2FlbQIxMABwZG9mAWJyaWQRMUQ0TmRUUmNTRHd0Mk50Q25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf6WMsP3mpLXGXcJyRzdIdpMkT9xS7ZOr16zrSuiYOdm6vES3SjDqqX4KuXVQ_aem_-y5It5x7wKFftMUt4_UT_Q&sa=D&source=editors&ust=1798281457486155&usg=AOvVaw1hFgAYkRAXZ24BfrZlKD4x",
     "source": "le-chinois",
     "genre": "Pop",
     "image_url": "https://www.billetweb.fr/files/page/thumb/paris-springfest.jpg?v=1794569106"
@@ -20472,6 +20616,18 @@
     "image_url": "https://files.offi.fr/programmation/3260029/images/1000/2ad8e70e60e792baac5f14f5a4ae64cf.jpg"
   },
   {
+    "id": "9ef62a1e0dde20c4",
+    "artist": "Pour Une Poignée de Dollars en Ciné-Concert",
+    "date": "2027-04-09T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1830",
+    "source": "grand-rex",
+    "genre": "Folk / Monde",
+    "image_url": "http://www.legrandrex.com/images/evenements/8f78d8d7b4a3cf8ca8eeb6d1c7a9b92e.jpg"
+  },
+  {
     "id": "5b37b9feba398a90",
     "artist": "Starseed’z",
     "date": "2027-04-09T20:00:00",
@@ -20538,9 +20694,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "7/12/14 €",
-    "url": "https://link.dice.fm/Zff44fc90a16",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Zff44fc90a16&sa=D&source=editors&ust=1798281457486507&usg=AOvVaw2f-E2y8WFSJdcuAqSr8qzC",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-15/3c73ce5b-f87f-4593-a65f-e475ad7d9e28.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -20756,7 +20912,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Alain%20Cave-22811",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Folk / Monde",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b0025e9db67e753790555.png"
   },
   {
@@ -20770,6 +20926,18 @@
     "source": "la-cigale",
     "genre": "Folk / Monde",
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-14-1024x1024.png"
+  },
+  {
+    "id": "e845518beafb0d7f",
+    "artist": "Final Fantasy Xiv Orchestra",
+    "date": "2027-04-11T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1850",
+    "source": "grand-rex",
+    "genre": null,
+    "image_url": "http://www.legrandrex.com/images/evenements/07730c4bb4db8092ff59269d00611540.jpg"
   },
   {
     "id": "69d75954eab1e46d",
@@ -21462,7 +21630,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "19 €",
-    "url": "https://dice.fm/event/nvrgr5-rue-oberkampf-17th-apr-le-chinois-paris-tickets?dice_id=wd0e3bdcaf00&fbclid=IwY2xjawU68VZleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ5MXFZRW52THllMjAySU5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEex8xClIspPz7KiDDMUfSevtd0V6GQLmzQho9QQs2RXTB29btrsg2z0fgqpXE_aem_Ro6tuN9bNzcu4sdwsT8uZQ&_branch_match_id=978738993366403553&utm_source=dice.fm&utm_campaign=event_share&utm_medium=event_share&_branch_referrer=H4sIAAAAAAAAA03IzU6DMAAA4LfZcSM4EEwWU7axoXZaBmNyIUALFMqPLVjowWc33vyOXzWOg3jabBjtmjWmOVkX7UZijTxkOE8LTXv%2By4Ti3f9cFVnOKN558lOf61SGpnWLGTn7E9BdliFvhsCR8cluQfSypBHyYYAMeHdjPzL04MwYrMFyDQ2Vd37ttK7MXXuIHbDA2pNQNfNFlVtYA%2Fl%2BaBYAjmS25j3zxPChHl%2Fp4QDD4kq%2BR6zdzBN6axWqehshofv3wNHtbOSi1JVWlF%2FD%2FZikpE383hyni51dVD5tBZYisKYYrX44KQjntCuTjPdSEL7bV7xvyS8tjdc4GAEAAA%3D%3D&lng=fr",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/nvrgr5-rue-oberkampf-17th-apr-le-chinois-paris-tickets?dice_id%3Dwd0e3bdcaf00%26fbclid%3DIwY2xjawU68VZleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ5MXFZRW52THllMjAySU5zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEex8xClIspPz7KiDDMUfSevtd0V6GQLmzQho9QQs2RXTB29btrsg2z0fgqpXE_aem_Ro6tuN9bNzcu4sdwsT8uZQ%26_branch_match_id%3D978738993366403553%26utm_source%3Ddice.fm%26utm_campaign%3Devent_share%26utm_medium%3Devent_share%26_branch_referrer%3DH4sIAAAAAAAAA03IzU6DMAAA4LfZcSM4EEwWU7axoXZaBmNyIUALFMqPLVjowWc33vyOXzWOg3jabBjtmjWmOVkX7UZijTxkOE8LTXv%252By4Ti3f9cFVnOKN558lOf61SGpnWLGTn7E9BdliFvhsCR8cluQfSypBHyYYAMeHdjPzL04MwYrMFyDQ2Vd37ttK7MXXuIHbDA2pNQNfNFlVtYA%252Fl%252BaBYAjmS25j3zxPChHl%252Fp4QDD4kq%252BR6zdzBN6axWqehshofv3wNHtbOSi1JVWlF%252FD%252FZikpE383hyni51dVD5tBZYisKYYrX44KQjntCuTjPdSEL7bV7xvyS8tjdc4GAEAAA%253D%253D%26lng%3Dfr&sa=D&source=editors&ust=1798281457487149&usg=AOvVaw2eliOWhILBo0KE2YqFyPre",
     "source": "le-chinois",
     "genre": "Électro",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-06/470015ec-47de-45d8-b74a-a65c51a5feda.jpg?rect=0%2C234%2C7008%2C4205&w=1300&h=630&auto=compress"
@@ -21606,9 +21774,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/8/10 €",
-    "url": "https://link.dice.fm/Bc9783fdd9d0",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/Bc9783fdd9d0&sa=D&source=editors&ust=1798281457487483&usg=AOvVaw2-K9BRkiiNmqKwbPuGDJO8",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-30/ca4973b8-b9b3-4d5e-8479-74391edd80ee.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -21668,7 +21836,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/2hollis-22706",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ada1f306a86a547440450.jpg"
   },
   {
@@ -21968,7 +22136,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Johnny%20Jane-22197",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c579613486b215425361.png"
   },
   {
@@ -22722,9 +22890,9 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "19 €",
-    "url": "https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6b229a65936799e5420ebadd?fbclid=IwY2xjawWQhZhleHRuA2FlbQIxMABwZG9mAWJyaWQRMTRNbnc2UGFiUllua0ZKdGJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfD2NDKK-Zz9T8Pttacg8yiER6Q46sXgVAjHdWQ6Oj58_8rK6ZwYm-PDRiclM_aem_cGnDiTcMzJrVyZIvlA05QQ",
+    "url": "https://www.google.com/url?q=https://www.eventim-light.com/fr/a/67eba01db45e6e2c1e6532bf/e/6b229a65936799e5420ebadd?fbclid%3DIwY2xjawWQhZhleHRuA2FlbQIxMABwZG9mAWJyaWQRMTRNbnc2UGFiUllua0ZKdGJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfD2NDKK-Zz9T8Pttacg8yiER6Q46sXgVAjHdWQ6Oj58_8rK6ZwYm-PDRiclM_aem_cGnDiTcMzJrVyZIvlA05QQ&sa=D&source=editors&ust=1798281457487963&usg=AOvVaw34UxCa47Jr1grYYICmTzdF",
     "source": "le-chinois",
-    "genre": "Metal",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/1b723dbc8618201e731b4dbc30731905/500x500-000000-80-0-0.jpg"
   },
   {
@@ -22884,6 +23052,18 @@
     "image_url": "https://www.atabal-biarritz.fr/wp-content/uploads/2026/11/patrice-27-atabal-concert-biarritz.jpg"
   },
   {
+    "id": "c46af30773390e71",
+    "artist": "Rocky in Concert",
+    "date": "2027-04-30T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Rocky%20in%20Concert-22730",
+    "source": "zenith-paris",
+    "genre": "Rock",
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab2840aea69b715224690.jpg"
+  },
+  {
     "id": "7c32f5f6dc2479d3",
     "artist": "Lizz Wright",
     "date": "2027-04-30T20:30:00",
@@ -23036,7 +23216,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23048,7 +23228,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Omah%20Lay-22353",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aede030ddae7192150067.jpg"
   },
   {
@@ -23180,7 +23360,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23204,7 +23384,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Michel%20Bakenda-23031",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1c3ade4667a331240411.jpg"
   },
   {
@@ -23252,7 +23432,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/u2-3400156.html",
     "source": "stade-de-france",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://files.offi.fr/programmation/3400156/images/1000/d6bb04a6f07157b83c13b232e08941b5.png"
   },
   {
@@ -23466,7 +23646,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "25 €",
-    "url": "https://dice.fm/event/l89yex-fischer-z-guest-14th-may-le-chinois-paris-tickets?lng=fr",
+    "url": "https://www.google.com/url?q=https://dice.fm/event/l89yex-fischer-z-guest-14th-may-le-chinois-paris-tickets?lng%3Dfr&sa=D&source=editors&ust=1798281457488442&usg=AOvVaw26K-oaWYkqwYqa_IfSvbaJ",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-02-09/93a55670-e3b7-4b64-a600-40f2ba679510.jpg?rect=0%2C351%2C1080%2C648&w=1300&h=630&auto=compress"
@@ -23778,7 +23958,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "18 €",
-    "url": "https://shotgun.live/fr/events/johnny-delaware",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/johnny-delaware&sa=D&source=editors&ust=1798281457488794&usg=AOvVaw35eimurolIswSIAVuylj_Z",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a08cf8de2500133bf3e609abdca13ca9/500x500-000000-80-0-0.jpg"
@@ -23910,7 +24090,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "6/10/12 €",
-    "url": "https://link.dice.fm/D483632bbe04",
+    "url": "https://www.google.com/url?q=https://link.dice.fm/D483632bbe04&sa=D&source=editors&ust=1798281457489102&usg=AOvVaw0_0aZXYmUuf1CIXFxviEBF",
     "source": "le-chinois",
     "genre": "Folk / Monde",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-09/b28bd140-ab57-407a-876e-53b84b16c9a5.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
@@ -23996,7 +24176,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Hubert%20Felix%20Thiefaine-22041",
     "source": "zenith-paris",
-    "genre": "Rock",
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c6cca8ba209607994512.jpg"
   },
   {
@@ -24548,7 +24728,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Marguerite-21923",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69e7afec6b26d846887355.jpg"
   },
   {
@@ -24762,7 +24942,7 @@
     "venue": "Le Chinois",
     "city": "Montreuil",
     "price": "18 €",
-    "url": "https://shotgun.live/fr/events/oakwood-kerosene-heights",
+    "url": "https://www.google.com/url?q=https://shotgun.live/fr/events/oakwood-kerosene-heights&sa=D&source=editors&ust=1798281457489437&usg=AOvVaw1ouEHUb2VHMaVMVRnJM_pB",
     "source": "le-chinois",
     "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/66e9aaa64ba194f436ea84277f1098a7/500x500-000000-80-0-0.jpg"
@@ -25844,7 +26024,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Paris%20Carib%20Day-22839",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Folk / Monde",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b226fc9c62ea977261568.jpg"
   },
   {
@@ -25918,6 +26098,18 @@
     "source": "le-bikini",
     "genre": null,
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/91fe31c2a7ad6bcf1cd8bced60d60596008d9405-1320x900.png"
+  },
+  {
+    "id": "5e69371090ccda76",
+    "artist": "Frieren - Beyond Journey's End",
+    "date": "2027-07-09T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Frieren-23003",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1bce6871e4c930213794.jpg"
   },
   {
     "id": "0438de470d63ef88",
@@ -26168,7 +26360,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Mari%20Froes-22483",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Folk / Monde",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a1027807b05f591847834.jpg"
   },
   {
@@ -26256,6 +26448,18 @@
     "image_url": "https://krakatoa.org/sites/krakatoa/files/styles/16x9_1920/public/import_billetterie/521-field_illustration_id-1790604938.png?h=57024e64&itok=wtkK4gwi"
   },
   {
+    "id": "785c7342b0fca271",
+    "artist": "Hunter X Hunter",
+    "date": "2027-09-25T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1867",
+    "source": "grand-rex",
+    "genre": null,
+    "image_url": "http://www.legrandrex.com/images/evenements/f1482c91518d4e0bc67d0921f5144db1.jpg"
+  },
+  {
     "id": "94b3273d17f62d95",
     "artist": "Jok’Air",
     "date": "2027-09-25T20:00:00",
@@ -26324,8 +26528,20 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Zazie-22372",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab63d7025a0e810711775.jpg"
+  },
+  {
+    "id": "a3a96632fe0ae2e2",
+    "artist": "Black Panther in Concert",
+    "date": "2027-10-02T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Cin%C3%A9-concert%20Black%20Panther-22799",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b06e5a8d38b3668111176.jpg"
   },
   {
     "id": "1df7f93d5638c52d",
@@ -26372,7 +26588,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Valery%20Meladze-22657",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b00886035682597442029.jpg"
   },
   {
@@ -26650,6 +26866,18 @@
     "source": "zenith-paris",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6aba800648c25323417641.png"
+  },
+  {
+    "id": "020eca868a75e473",
+    "artist": "Harry Potter et la Chambre des Secrets en Ciné-Concert",
+    "date": "2027-10-15T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1836",
+    "source": "grand-rex",
+    "genre": "Folk / Monde",
+    "image_url": "http://www.legrandrex.com/images/evenements/794a195829c4ab6f931ebb4fcf1451e4.jpg"
   },
   {
     "id": "61932872b916c616",
@@ -26938,6 +27166,18 @@
     "source": "le-bikini",
     "genre": "Électro",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/90c9ad28364ba98bc261f65af1c47d431c59a639-1320x900.png"
+  },
+  {
+    "id": "d724d3929fb98ed4",
+    "artist": "La la Land en Ciné-Concert",
+    "date": "2027-10-29T20:00:00",
+    "venue": "Le Grand Rex",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.legrandrex.com/evenement/1832",
+    "source": "grand-rex",
+    "genre": "Folk / Monde",
+    "image_url": "http://www.legrandrex.com/images/evenements/ff18e86b5692bc55f5d1bc7dd09cfd06.jpg"
   },
   {
     "id": "f5080afc3249767b",
@@ -28008,6 +28248,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Boussjpg_1e2048c468.jpg"
   },
   {
+    "id": "725c986f0efabde3",
+    "artist": "Disney en Concert",
+    "date": "2027-12-11T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Disney%20en%20Concert-21587",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ad24418f149f501463168.jpg"
+  },
+  {
     "id": "b55a92a7708283eb",
     "artist": "La Fève",
     "date": "2027-12-11T20:00:00",
@@ -28088,7 +28340,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Joan%20Daus%C3%A0-22630",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b05663518f33692147473.png"
   },
   {
@@ -28124,7 +28376,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Goldmen-22336",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c696e038be1379620099.png"
   },
   {
@@ -28330,6 +28582,18 @@
     "source": "le-bikini",
     "genre": "Pop",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/fe24dfee67ab5c5176f79a62955cafcf8d1133f3-1320x900.png"
+  },
+  {
+    "id": "2d8a89804cd4e684",
+    "artist": "Titanic le Ciné-Concert",
+    "date": "2028-04-16T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Cin%C3%A9-Concert%20Titanic-22128",
+    "source": "zenith-paris",
+    "genre": "Folk / Monde",
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6adb95130834f180818316.jpg"
   },
   {
     "id": "ea533ae49bf08d25",
