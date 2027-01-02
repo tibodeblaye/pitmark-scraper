@@ -1,65 +1,5 @@
 [
   {
-    "id": "be68d43588784235",
-    "artist": "El Perreo ¡Mega Fiesta de Reggaeton!",
-    "date": "2027-01-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/el-perreo-mega-fiesta-de-reggaeton-29",
-    "source": "cabaret-sauvage",
-    "genre": "Reggae / Dub",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b28fdd2d700251860db71ef_site%20webp.webp"
-  },
-  {
-    "id": "fec0700d44b549b7",
-    "artist": "Le Grand Carnaval de Barranquilla",
-    "date": "2027-01-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/le-grand-carnaval-de-barranquilla-skq5y",
-    "source": "cabaret-sauvage",
-    "genre": "Folk / Monde",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b35212174e7c88c83c42ddb_site%20web.webp"
-  },
-  {
-    "id": "59b0a822d8cfb850",
-    "artist": "New Year 2027",
-    "date": "2027-01-01T20:00:00",
-    "venue": "Glazart",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.glazart.com/01-01-27-after-oclock-new-year-2027/",
-    "source": "glazart",
-    "genre": "Électro",
-    "image_url": null
-  },
-  {
-    "id": "a6f89925a65817f5",
-    "artist": "Shrek Rave",
-    "date": "2027-01-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/shrek-rave",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b2b9e20fe9d21e1faecb40a_site%20l%C3%A9ger.webp"
-  },
-  {
-    "id": "523b783065f58843",
-    "artist": "Viken Arman",
-    "date": "2027-01-01T20:00:00",
-    "venue": "Cabaret Sauvage",
-    "city": "Paris",
-    "price": null,
-    "url": "https://www.cabaretsauvage.com/work/viken-arman-all-night-long",
-    "source": "cabaret-sauvage",
-    "genre": "Électro",
-    "image_url": "https://cdn.prod.website-files.com/5f2042d4b94d37519c34f8ae/6b352590af7f7e59fbe798d8_site%20web.webp"
-  },
-  {
     "id": "60cd9312863ddf0f",
     "artist": "Dancing With Myself / Nuit Pop 80S",
     "date": "2027-01-02T20:00:00",
@@ -648,18 +588,6 @@
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/06/2027-01-08-acidarab-tv_proc.webp"
   },
   {
-    "id": "c331b1ceb57e650d",
-    "artist": "Afrobox",
-    "date": "2027-01-08T20:00:00",
-    "venue": "Le Sub",
-    "city": "Vitry-sur-Seine",
-    "price": null,
-    "url": "https://sub.vitry94.fr/sub-event/afrobox-5/",
-    "source": "le-sub-vitry",
-    "genre": "Reggae / Dub",
-    "image_url": "https://sub.vitry94.fr/wp-content/uploads/2025/09/ico-sub.png"
-  },
-  {
     "id": "261c1d1d2abac6d4",
     "artist": "Alexis Evans + Anagora",
     "date": "2027-01-08T20:00:00",
@@ -980,7 +908,7 @@
     "price": "Gratuit",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=1371",
     "source": "crossroad-angoulins",
-    "genre": null,
+    "genre": "Électro",
     "image_url": null
   },
   {
@@ -1176,20 +1104,8 @@
     "image_url": "https://lacabane.bleucitron.net/media/cache/facebook_opengraph/images/0682b3f5f0e9f6d7e28ff41094d2e2a07e41249c.jpg"
   },
   {
-    "id": "915bf4f752a2cbc0",
-    "artist": "El K",
-    "date": "2027-01-09T20:00:00",
-    "venue": "Le Sub",
-    "city": "Vitry-sur-Seine",
-    "price": null,
-    "url": "https://sub.vitry94.fr/sub-event/el-k/",
-    "source": "le-sub-vitry",
-    "genre": null,
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/77e8b170f3e5cee7685b9392325f2552/500x500-000000-80-0-0.jpg"
-  },
-  {
-    "id": "49342618402b3474",
-    "artist": "Fosfen",
+    "id": "dba673e9950068c0",
+    "artist": "Fosfen Begins",
     "date": "2027-01-09T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -1197,7 +1113,7 @@
     "url": "https://shotgun.live/fr/events/fosfen-begins",
     "source": "le-chinois",
     "genre": "Électro",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/8eb4d83e0c368b66923de56599b3cf96/500x500-000000-80-0-0.jpg"
+    "image_url": null
   },
   {
     "id": "8ad488ba75b0cddc",
@@ -1380,10 +1296,10 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/89f26e5bcf2ac6cc8f52e41a10aeb4533d188e41-1320x900.png"
   },
   {
-    "id": "22ce689309e2d2e6",
+    "id": "80c35dd1b98838c5",
     "artist": "Sabry Mosbah + Gultrah Sound System",
     "date": "2027-01-09T20:00:00",
-    "venue": "Le Metronum",
+    "venue": "Grande Salle",
     "city": "Toulouse",
     "price": null,
     "url": "https://lemetronum.fr/evenement/harissa-fest-2027-sabry-mosbah-gultrah-sound-system/",
@@ -1904,7 +1820,7 @@
     "price": "Prix libre",
     "url": "https://docs.google.com/document/d/e/2PACX-1vQbqW5Ajm7gHnl4dHv9nrwVFJhEdU_r01G_n6h1SQ7BrkumiAYmyAGnOUHagzAausK2006Z1_edDt6M/pub",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/81fc0a94aa550cd8007a4d6ff10fa6eb/500x500-000000-80-0-0.jpg"
   },
   {
@@ -2244,8 +2160,8 @@
     "image_url": "https://cdn-images.dzcdn.net/images/artist/a370fb150a27ec83aa60e05109e6297b/500x500-000000-80-0-0.jpg"
   },
   {
-    "id": "232c0031df310e13",
-    "artist": "Scène Ouverte – Style Non Défini",
+    "id": "c1139740d914c098",
+    "artist": "Scène Ouverte",
     "date": "2027-01-14T20:30:00",
     "venue": "Crossroad",
     "city": "Angoulins",
@@ -2444,7 +2360,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/G%C3%A9n%C3%A9ration%20C%C3%A9line-21574",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69416bab4d646753986200.jpg"
   },
   {
@@ -2525,7 +2441,7 @@
     "date": "2027-01-15T20:00:00",
     "venue": "Le Metronum",
     "city": "Toulouse",
-    "price": null,
+    "price": "Gratuit",
     "url": "https://lemetronum.fr/evenement/lipsilk-loic-tran-princess-og/",
     "source": "le-metronum",
     "genre": "Pop",
@@ -2542,18 +2458,6 @@
     "source": "dame-de-canton",
     "genre": "Reggae / Dub",
     "image_url": "https://static.wixstatic.com/media/1b6d2e_2700ba33a4674c64b6b875f870c95ad7~mv2.png/v1/fill/w_1254,h_1254,al_c/1b6d2e_2700ba33a4674c64b6b875f870c95ad7~mv2.png"
-  },
-  {
-    "id": "df55b42e3fa1ca3b",
-    "artist": "L’Afrique a Vitry",
-    "date": "2027-01-15T20:00:00",
-    "venue": "Le Sub",
-    "city": "Vitry-sur-Seine",
-    "price": null,
-    "url": "https://sub.vitry94.fr/sub-event/4279/",
-    "source": "le-sub-vitry",
-    "genre": "Folk / Monde",
-    "image_url": "https://sub.vitry94.fr/wp-content/uploads/2025/09/ico-sub.png"
   },
   {
     "id": "02146d54c59e8e7d",
@@ -2720,7 +2624,7 @@
     "price": "Gratuit",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=1416",
     "source": "crossroad-angoulins",
-    "genre": null,
+    "genre": "Pop",
     "image_url": null
   },
   {
@@ -2916,8 +2820,8 @@
     "image_url": "https://lamarbrerie.fr/wp-content/uploads/2026/12/SOIREE-CF-x-A4_marbrerie_1080x1080.png"
   },
   {
-    "id": "8617483f213ed488",
-    "artist": "Deeper Horizons",
+    "id": "059f77d58fd40da3",
+    "artist": "Deeper Horizons - Bass Emotion",
     "date": "2027-01-16T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -3096,10 +3000,10 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/2d5a497ef70516e9d9b02dda7e550f776086b078-1920x1080.jpg"
   },
   {
-    "id": "c4773cbc1e1846dc",
+    "id": "4c4ae8ab56388290",
     "artist": "Melan + 10Vers + Luigi Vino + Abrazif",
     "date": "2027-01-16T20:00:00",
-    "venue": "Le Metronum",
+    "venue": "Grande Salle",
     "city": "Toulouse",
     "price": "Gratuit",
     "url": "https://lemetronum.fr/evenement/melan-10vers-luigi-vino-abrazif/",
@@ -3176,7 +3080,7 @@
     "price": "6/12 €",
     "url": "https://www.helloasso.com/associations/musique-de-vieux-pour-les-jeunes/evenements/red-cobra-release-party?fbclid=IwY2xjawVo9D1leHRuA2FlbQIxMABwZG9mAWJyaWQRMXF4dzhYOFlOdUx4ZWczOWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf1QEOUr4nOQusKt0QV5GUaT3nvRU45ieDmcvIKHiBjWL8FeC7idHgQRK4YjU_aem_GkcgHUNT-cEMYW-dKbea7A",
     "source": "le-chinois",
-    "genre": "Folk / Monde",
+    "genre": "Rock",
     "image_url": null
   },
   {
@@ -3214,18 +3118,6 @@
     "source": "rocher-de-palmer",
     "genre": "Jazz / Soul",
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2024-12/01182025_action_jazz_tremplin_asura_9_groupe_geraldine.jpg?h=f46c9222&itok=3uCvDmon"
-  },
-  {
-    "id": "89d9c162b07cd4b8",
-    "artist": "Walabok",
-    "date": "2027-01-16T20:00:00",
-    "venue": "Le Sub",
-    "city": "Vitry-sur-Seine",
-    "price": null,
-    "url": "https://sub.vitry94.fr/sub-event/walabok/",
-    "source": "le-sub-vitry",
-    "genre": "Rap / Hip-Hop",
-    "image_url": "https://cdn-images.dzcdn.net/images/artist/edfc929463358066e8e236c40a7a5a19/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "ab8dcd751edff210",
@@ -3380,7 +3272,7 @@
     "price": null,
     "url": "https://petitbain.org/evenement/bass-paradize-3/",
     "source": "petit-bain",
-    "genre": "Reggae / Dub",
+    "genre": "Électro",
     "image_url": "https://petitbain.org/wp-content/uploads/2026/12/1000019792.jpg"
   },
   {
@@ -3476,7 +3368,7 @@
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Garou-Solo-En-Concert-17-Janvier-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Pop",
+    "genre": "Chanson",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/c7a85a87e3ec068025dea28669132ec8/500x500-000000-80-0-0.jpg"
   },
   {
@@ -3968,7 +3860,7 @@
     "price": null,
     "url": "https://lesdocks-cahors.fr/mer-20-01-27-max-les-maximonstres-au-montat-dans-le-cadre-des-bols-dair-2027/",
     "source": "les-docks-cahors",
-    "genre": "Chanson",
+    "genre": null,
     "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/Max-et-les-Maximonstres-Affiche-officielle-1000x600.png"
   },
   {
@@ -4030,18 +3922,6 @@
     "source": "new-morning",
     "genre": "Jazz / Soul",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8448.jpg"
-  },
-  {
-    "id": "e8e9eb2d1f26d065",
-    "artist": "L'After du Crossroad",
-    "date": "2027-01-21T17:00:00",
-    "venue": "Crossroad",
-    "city": "Angoulins",
-    "price": "Gratuit",
-    "url": "https://www.crossroad-larochelle.com/agenda/?event=1423",
-    "source": "crossroad-angoulins",
-    "genre": null,
-    "image_url": null
   },
   {
     "id": "a0edd6be13e6e947",
@@ -4196,7 +4076,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Nono%20La%20Grinta-22413",
     "source": "zenith-paris",
-    "genre": null,
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a2be08d46761798196728.jpg"
   },
   {
@@ -4385,7 +4265,7 @@
     "date": "2027-01-22T19:30:00",
     "venue": "Crossroad",
     "city": "Angoulins",
-    "price": "15 €",
+    "price": "15 € - 25 €",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=1427",
     "source": "crossroad-angoulins",
     "genre": "Rock",
@@ -4572,8 +4452,8 @@
     "image_url": null
   },
   {
-    "id": "9bf5becbc7eb160f",
-    "artist": "Montreuil Is Tropical #4",
+    "id": "450595bad969b553",
+    "artist": "Montreuil Is Tropical #4 - Afro, Caribbean, Latino, Brazil",
     "date": "2027-01-22T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -6512,7 +6392,7 @@
     "price": "Gratuit",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=1520",
     "source": "crossroad-angoulins",
-    "genre": null,
+    "genre": "Jazz / Soul",
     "image_url": null
   },
   {
@@ -6593,7 +6473,7 @@
     "date": "2027-01-29T19:30:00",
     "venue": "Crossroad",
     "city": "Angoulins",
-    "price": "25 €",
+    "price": "25 € - 33 €",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=911",
     "source": "crossroad-angoulins",
     "genre": "Rock",
@@ -6684,8 +6564,8 @@
     "image_url": "https://files.offi.fr/programmation/3169722/images/1000/9c7af331f0f71ebef723c4eebff0d8e5.jpg"
   },
   {
-    "id": "ee12bdcc250c8d8b",
-    "artist": "Godot Lab Records",
+    "id": "aa35063753ad099f",
+    "artist": "Godot Lab Records Fête Ses 10 Ans",
     "date": "2027-01-29T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -6920,7 +6800,7 @@
     "price": "7/12/14 €",
     "url": "https://link.dice.fm/nb874d63bb94",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": null,
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-01/a7ffd420-c5c0-4c98-990b-c49dfb8098f3.jpg?rect=0%2C280%2C1400%2C840&w=1300&h=630&auto=compress"
   },
   {
@@ -6960,18 +6840,6 @@
     "image_url": "https://lerocherdepalmer.fr/sites/lerocherdepalmer/files/styles/16x9_1920/public/2026-07/nilspettermolkvaer_visuel_paysage.png?h=f5adaa40&itok=D6K5uA2a"
   },
   {
-    "id": "dff696eca0fdf509",
-    "artist": "Quarte Blanche",
-    "date": "2027-01-29T20:30:00",
-    "venue": "Le Triton",
-    "city": "Les Lilas",
-    "price": null,
-    "url": "https://letriton.com/concert/trio-shooze-2027-01-29",
-    "source": "le-triton",
-    "genre": null,
-    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M785F1M3MC3DN879GRB3CPNC.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20270101%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20270101T051007Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=bb84e28715701acafac7b4b0a1b1defcc3ea7ce2be7a78c3cd8624d1585cfedf"
-  },
-  {
     "id": "3226408e488c050d",
     "artist": "Thylacine + Cécile Lacharme",
     "date": "2027-01-29T20:30:00",
@@ -6994,6 +6862,18 @@
     "source": "new-morning",
     "genre": "Rock",
     "image_url": "https://www.newmorning.com/photos/evenements/formations/800/8763.jpg"
+  },
+  {
+    "id": "f3dbdf1d9cdd0c31",
+    "artist": "Trio Shooze",
+    "date": "2027-01-29T20:30:00",
+    "venue": "Le Triton",
+    "city": "Les Lilas",
+    "price": null,
+    "url": "https://letriton.com/concert/trio-shooze-2027-01-29",
+    "source": "le-triton",
+    "genre": null,
+    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M785F1M3MC3DN879GRB3CPNC.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20270102%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20270102T051103Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa38da43b864f5ac5ab880321ccba45b19c35f584dcc361a6e02c6935031c985"
   },
   {
     "id": "9b29d144cfac3697",
@@ -7232,7 +7112,7 @@
     "price": "6/11/13 €",
     "url": "https://link.dice.fm/Yd857838aa2c",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-12/eea33312-e0d4-4a1d-be28-2e9193efd4c5.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -7416,6 +7296,18 @@
     "image_url": "https://lacigale.fr/wp-content/uploads/2026/04/resolve-2026-aurelien-mariat-scaled.jpg"
   },
   {
+    "id": "b9c700bd5473fed0",
+    "artist": "Somnam’bal",
+    "date": "2027-01-30T20:00:00",
+    "venue": "Espace d'animation",
+    "city": "Luc-La-Primaube",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/somnambal/",
+    "source": "le-club-rodez",
+    "genre": "Folk / Monde",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/07/Affiches-HLM-5-724x1024.png"
+  },
+  {
     "id": "c15b80e83cdfc0d7",
     "artist": "Sotherion",
     "date": "2027-01-30T20:00:00",
@@ -7508,7 +7400,7 @@
     "price": "Gratuit",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=1448",
     "source": "crossroad-angoulins",
-    "genre": null,
+    "genre": "Électro",
     "image_url": null
   },
   {
@@ -7736,7 +7628,7 @@
     "price": "6/10/12 €",
     "url": "https://link.dice.fm/Wa158faedeef",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-10-12/fca10f8e-40a1-4c1e-b4f3-a64f7a2820c7.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -8376,8 +8268,8 @@
     "image_url": "https://files.offi.fr/programmation/3254648/images/1000/4a38e5ed1b3ed6353fe9ac17506919d2.jpg"
   },
   {
-    "id": "0a4ed58d8fd51dc9",
-    "artist": "Dodécadanse",
+    "id": "1f8fd3cf4b8d5fa9",
+    "artist": "Kaori Ito & Lou Renaud-Bailly",
     "date": "2027-02-04T20:30:00",
     "venue": "Le Triton",
     "city": "Les Lilas",
@@ -8385,7 +8277,7 @@
     "url": "https://letriton.com/concert/kaori-ito-lou-renaud-bailly-2027-02-04",
     "source": "le-triton",
     "genre": null,
-    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M8S1P29KR8KJBS6081CKCGXK.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20270101%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20270101T092407Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=3423972e3b2fb21405ff89fc0bb55eaf53d7d00748be16ec62e41edfb9167bf0"
+    "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M8S1P29KR8KJBS6081CKCGXK.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20270102%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20270102T092503Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=198e24e5e56a62f009a741bbde7f4d863ec76ed9eed509ead9032f35e84227f0"
   },
   {
     "id": "b22fd2dbc78413e5",
@@ -8400,8 +8292,8 @@
     "image_url": "https://www.victoire2.com/wp-content/uploads/2026/05/2027_01-SHRED-FEST-EU-STORY-scaled.png"
   },
   {
-    "id": "6254c98144f79ecc",
-    "artist": "Scène Ouverte – Style Non Défini",
+    "id": "8063897dafb8ff63",
+    "artist": "Scène Ouverte",
     "date": "2027-02-04T20:30:00",
     "venue": "Crossroad",
     "city": "Angoulins",
@@ -8465,7 +8357,7 @@
     "date": "2027-02-05T19:30:00",
     "venue": "Crossroad",
     "city": "Angoulins",
-    "price": "10 €",
+    "price": "10 € - 20 €",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=1453",
     "source": "crossroad-angoulins",
     "genre": "Rock",
@@ -8672,7 +8564,7 @@
     "price": "15/20 €",
     "url": "https://my.weezevent.com/one-step-closer-turn-of-phrase-supernova-upxrights-le-chinois?fbclid=IwY2xjawWGIMZleHRuA2FlbQIxMABwZG9mAWJyaWQRMXhrNFBvVG5UaWsxRFFveHdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf9BBVzvkJu-y_Ib-jBp_uzzltMoAVydPpnREZvm9zgWaYj92aL6xpf-RYITc_aem_XKV0NKQwsiKtguIqWhYp0w",
     "source": "le-chinois",
-    "genre": "Metal",
+    "genre": "Rock",
     "image_url": "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2615631.png"
   },
   {
@@ -9106,6 +8998,18 @@
     "source": "le-magneto",
     "genre": "Metal",
     "image_url": "https://loco-motive.fr/wp-content/uploads/2026/12/SORHOTS-WP.jpg"
+  },
+  {
+    "id": "c0f8be805251db8c",
+    "artist": "The Music of Square Enix",
+    "date": "2027-02-06T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Cin%C3%A9-concert%20Square%20Enix-21328",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6931c4ab790e7100413544.jpg"
   },
   {
     "id": "50ca70b0c29d9f88",
@@ -9696,18 +9600,6 @@
     "image_url": "https://triton-medias.s3.eu-west-par.io.cloud.ovh.net/evenements/01M22R8R4QAC614AG35R10XY0J.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5e9d2de387a4ff08ed1606eaea02ba6%2F20261201%2Feu-west-par%2Fs3%2Faws4_request&X-Amz-Date=20261201T184306Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=2e3df259b0b98b5d18b1ee8c6e6ec1a2d21032a9a602344131bd8d154091caaa"
   },
   {
-    "id": "578ca0ba1dfb85bb",
-    "artist": "L'After du Crossroad",
-    "date": "2027-02-11T17:00:00",
-    "venue": "Crossroad",
-    "city": "Angoulins",
-    "price": "Gratuit",
-    "url": "https://www.crossroad-larochelle.com/agenda/?event=1473",
-    "source": "crossroad-angoulins",
-    "genre": null,
-    "image_url": null
-  },
-  {
     "id": "0cbca7c4a8fdc2b4",
     "artist": "Marguerite Thiam",
     "date": "2027-02-11T19:30:00",
@@ -9836,7 +9728,7 @@
     "price": "18 €",
     "url": "https://dice.fm/event/l8m52r-mercy-girl-11th-feb-le-chinois-paris-tickets?lng=fr",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-09-16/75772903-2e01-499e-b20c-86b691d5be57.jpg?rect=0%2C2003%2C4867%2C2920&w=1300&h=630&auto=compress"
   },
   {
@@ -10148,7 +10040,7 @@
     "price": null,
     "url": "https://lesdocks-cahors.fr/v-12-02-27-la-maison-tellier-marty/",
     "source": "les-docks-cahors",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/958-illustration_id-1771336211-1000x600.webp"
   },
   {
@@ -10184,7 +10076,7 @@
     "price": "6/10/12 €",
     "url": "https://link.dice.fm/Ndfcb41aebfd",
     "source": "le-chinois",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-01/bd48b28f-6c2d-4018-8056-0da617f8a7c8.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -10308,12 +10200,12 @@
     "image_url": null
   },
   {
-    "id": "f509456f9f39b378",
-    "artist": "La Tournée du Coeur 3 | Cachemire X la Phaze X Bob's Not Dead",
+    "id": "50479f355be5f383",
+    "artist": "La Tournée du Coeur 3",
     "date": "2027-02-13T19:00:00",
     "venue": "Crossroad",
     "city": "Angoulins",
-    "price": "25 €",
+    "price": "25 € - 35 €",
     "url": "https://www.crossroad-larochelle.com/agenda/?event=756",
     "source": "crossroad-angoulins",
     "genre": "Rock",
@@ -12252,6 +12144,18 @@
     "image_url": "https://sallenougaro.com/wp-content/uploads/2026/06/Yves-Jamait.png"
   },
   {
+    "id": "766b97be50ec3c95",
+    "artist": "La Bobine",
+    "date": "2027-02-24T14:30:00",
+    "venue": "LA PRADE",
+    "city": "Pradines",
+    "price": null,
+    "url": "https://lesdocks-cahors.fr/mer-24-02-27-14h30-la-bobine-cine-concert-a-la-prade-pradines/",
+    "source": "les-docks-cahors",
+    "genre": null,
+    "image_url": "https://lesdocks-cahors.fr/wp-content/uploads/2026/12/LA-BOBINE-CreditPhoto@JulienPoulain-1000x600.jpg"
+  },
+  {
     "id": "31f60de727dc57b1",
     "artist": "Charli Xcx",
     "date": "2027-02-24T19:30:00",
@@ -12368,7 +12272,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Ga%C3%ABtan%20Roussel-22191",
     "source": "zenith-paris",
-    "genre": "Rock",
+    "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/696e19a483c13083432337.jpg"
   },
   {
@@ -13392,8 +13296,8 @@
     "image_url": null
   },
   {
-    "id": "7a848cd6b56f5c9d",
-    "artist": "Dead Butterflies + Prix Libre + Sun Sign",
+    "id": "cfa6991b9c27e7d4",
+    "artist": "Dead Butterflies + Sun Sign + Prix Libre",
     "date": "2027-03-02T20:00:00",
     "venue": "Le Chinois",
     "city": "Montreuil",
@@ -15240,6 +15144,18 @@
     "image_url": "http://www.legrandrex.com/images/evenements/BethHart_2027_WEB_grandRex_700x900.jpg"
   },
   {
+    "id": "d54331e300a813d0",
+    "artist": "Bollywood Masala",
+    "date": "2027-03-11T20:00:00",
+    "venue": "Casino de Paris",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.casinodeparis.fr/fr/Bollywood-Masala-La-Comedie-Musicale-11-Mars-Au-14-Mars-2027-Billetterie-Paris",
+    "source": "casino-de-paris",
+    "genre": "Folk / Monde",
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/487dded9c052f80f6f01fd252432468d/500x500-000000-80-0-0.jpg"
+  },
+  {
     "id": "5e5614558265ccb5",
     "artist": "Bunt.",
     "date": "2027-03-11T20:00:00",
@@ -16188,6 +16104,18 @@
     "image_url": "https://www.lejam.com/wp-content/uploads/270313-Banniere-site-web.jpg"
   },
   {
+    "id": "158083eec7eb5831",
+    "artist": "Mth Aaron Decay Ben C & Kalsx Azeria",
+    "date": "2027-03-13T23:59:00",
+    "venue": "Petit Bain",
+    "city": "Paris",
+    "price": null,
+    "url": "https://petitbain.org/evenement/mth-2/",
+    "source": "petit-bain",
+    "genre": "Électro",
+    "image_url": "https://petitbain.org/wp-content/uploads/2026/12/template-club-mth-copie.jpg"
+  },
+  {
     "id": "6a769cd29ece4699",
     "artist": "Duo, Trio & Co",
     "date": "2027-03-14T16:00:00",
@@ -16700,7 +16628,7 @@
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Passenger-En-Concert-17-Mars-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Folk / Monde",
+    "genre": "Pop",
     "image_url": null
   },
   {
@@ -16736,7 +16664,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Waxx-22354",
     "source": "zenith-paris",
-    "genre": "Pop",
+    "genre": "Rock",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6a3beac429e3c547374628.jpg"
   },
   {
@@ -16760,7 +16688,7 @@
     "price": "17 €",
     "url": "https://shotgun.live/fr/events/ajj",
     "source": "le-chinois",
-    "genre": "Folk / Monde",
+    "genre": "Rock",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/75dd00ced6b5d473bf362b79039881cb/500x500-000000-80-0-0.jpg"
   },
   {
@@ -17216,7 +17144,7 @@
     "price": "22 €",
     "url": "https://dice.fm/event/78d6x9-tempers-19th-mar-le-chinois-paris-tickets?lng=fr",
     "source": "le-chinois",
-    "genre": "Électro",
+    "genre": "Rock",
     "image_url": "https://dice-media.imgix.net/attachments/2026-12-04/e9a873b8-a7ec-40b0-838f-d675e0cf3a46.jpg?rect=0%2C200%2C6000%2C3600&w=1300&h=630&auto=compress"
   },
   {
@@ -18492,6 +18420,18 @@
     "image_url": "https://rockstore.fr/wp-content/uploads/2026/10/2027-03-26-manulanvin.webp"
   },
   {
+    "id": "24f15ca1839a24c7",
+    "artist": "Nouveaux Voisins, Nouveaux Amis",
+    "date": "2027-03-26T20:00:00",
+    "venue": "MJC",
+    "city": "Rodez",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/nouveaux-voisins-nouveaux-amis-2/",
+    "source": "le-club-rodez",
+    "genre": "Chanson",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/06/12852191.jpeg"
+  },
+  {
     "id": "505dd953037ada54",
     "artist": "St Graal",
     "date": "2027-03-26T20:00:00",
@@ -19045,14 +18985,14 @@
   },
   {
     "id": "740815a48c386b71",
-    "artist": "Caruso, Une Voix pour l'Eternité",
+    "artist": "Caruso, Une Voix pour l'Éternité",
     "date": "2027-03-31T20:00:00",
     "venue": "Casino de Paris",
     "city": "Paris",
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Caruso%2C-Une-Voix-Pour-L-Eternit%C3%A9-En-Concert-31-Mars-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Chanson",
+    "genre": null,
     "image_url": null
   },
   {
@@ -19688,7 +19628,7 @@
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Daan-Junior-En-Concert-Live-03-Avril-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Pop",
+    "genre": "Folk / Monde",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/56353bf17c7785a198693c6c9e09a744/500x500-000000-80-0-0.jpg"
   },
   {
@@ -21464,7 +21404,7 @@
     "price": null,
     "url": "https://www.offi.fr/concerts/stade-de-france-3801/sofiane-pamart-3143676.html",
     "source": "stade-de-france",
-    "genre": "Jazz / Soul",
+    "genre": null,
     "image_url": "https://files.offi.fr/programmation/3143676/images/1000/0828fc8c209156398b306fe9c44d2889.png"
   },
   {
@@ -21596,7 +21536,7 @@
     "price": "6/8/10 €",
     "url": "https://link.dice.fm/Bc9783fdd9d0",
     "source": "le-chinois",
-    "genre": "Rock",
+    "genre": "Pop",
     "image_url": "https://dice-media.imgix.net/attachments/2026-11-30/ca4973b8-b9b3-4d5e-8479-74391edd80ee.jpg?rect=0%2C216%2C1080%2C648&w=1300&h=630&auto=compress"
   },
   {
@@ -21656,7 +21596,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/2hollis-22706",
     "source": "zenith-paris",
-    "genre": "Rap / Hip-Hop",
+    "genre": "Électro",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ada1f306a86a547440450.jpg"
   },
   {
@@ -22210,6 +22150,18 @@
     "source": "ublo",
     "genre": "Chanson",
     "image_url": "https://ezvawfgetkxkstuxducz.supabase.co/storage/v1/render/image/public/media/ce8ae194-eaed-46dc-9086-c24201ea4f79.png?width=1200&height=630&quality=85&resize=cover"
+  },
+  {
+    "id": "5d9e0f73712bc1e2",
+    "artist": "Mouss & Hakim + Tioura Kindy",
+    "date": "2027-04-24T20:00:00",
+    "venue": "Espace Yves Roques",
+    "city": "Decazeville",
+    "price": null,
+    "url": "https://leclubrodez.com/etn/mouss-hakim/",
+    "source": "le-club-rodez",
+    "genre": "Chanson",
+    "image_url": "https://leclubrodez.com/wp-content/uploads/2026/09/183452-4-3-scaled.jpg"
   },
   {
     "id": "0f3da50ebb3eb812",
@@ -23264,7 +23216,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Michel%20Bakenda-23031",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Folk / Monde",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1c3ade4667a331240411.jpg"
   },
   {
@@ -23300,7 +23252,7 @@
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Dydy-Yeman-En-Concert-9-Mai-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Rap / Hip-Hop",
+    "genre": null,
     "image_url": "https://cdn-images.dzcdn.net/images/artist/1b788abe200dbecc0d1078d266b2e526/500x500-000000-80-0-0.jpg"
   },
   {
@@ -24068,7 +24020,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Hubert%20Felix%20Thiefaine-22041",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Rock",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69c6cca8ba209607994512.jpg"
   },
   {
@@ -24620,7 +24572,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Marguerite-21923",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69e7afec6b26d846887355.jpg"
   },
   {
@@ -26004,6 +25956,18 @@
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/91fe31c2a7ad6bcf1cd8bced60d60596008d9405-1320x900.png"
   },
   {
+    "id": "5e69371090ccda76",
+    "artist": "Frieren - Beyond Journey's End",
+    "date": "2027-07-09T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Frieren-23003",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b1bce6871e4c930213794.jpg"
+  },
+  {
     "id": "0438de470d63ef88",
     "artist": "Jamiroquai",
     "date": "2027-07-09T20:00:00",
@@ -26424,8 +26388,8 @@
     "image_url": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/1920x1080_d16be86340.jpg"
   },
   {
-    "id": "481d8d39454dbec1",
-    "artist": "Monetochka in Paris",
+    "id": "cb7e3e270a103866",
+    "artist": "Monetochka",
     "date": "2027-09-27T20:00:00",
     "venue": "Casino de Paris",
     "city": "Paris",
@@ -26433,7 +26397,7 @@
     "url": "https://www.casinodeparis.fr/fr/Monetochka-In-Paris-En-Concert-27-Septembre-2027-Billetterie-Paris",
     "source": "casino-de-paris",
     "genre": "Pop",
-    "image_url": null
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/9260a30b382ca7b18b44110b9e965f12/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "9ee57f5e3ccb1a6d",
@@ -26458,6 +26422,18 @@
     "source": "zenith-paris",
     "genre": "Chanson",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ab63d7025a0e810711775.jpg"
+  },
+  {
+    "id": "a3a96632fe0ae2e2",
+    "artist": "Black Panther in Concert",
+    "date": "2027-10-02T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Cin%C3%A9-concert%20Black%20Panther-22799",
+    "source": "zenith-paris",
+    "genre": null,
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b06e5a8d38b3668111176.jpg"
   },
   {
     "id": "849e13dfe9238b66",
@@ -26485,14 +26461,14 @@
   },
   {
     "id": "6fcb9427dd516a1e",
-    "artist": "Blue Stars Feroces",
+    "artist": "Blue Stars Féroces",
     "date": "2027-10-03T16:00:00",
     "venue": "Casino de Paris",
     "city": "Paris",
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Blue-Stars-Feroces-En-Concert-03-Octobre-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": null,
+    "genre": "Folk / Monde",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/93922b03f1fd6955091b3a2fc10b5fba/500x500-000000-80-0-0.jpg"
   },
   {
@@ -26504,7 +26480,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Valery%20Meladze-22657",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b00886035682597442029.jpg"
   },
   {
@@ -26912,7 +26888,7 @@
     "price": null,
     "url": "https://www.casinodeparis.fr/fr/Cem-Adrian-En-Concert-17-Ocotobre-2027-Billetterie-Paris",
     "source": "casino-de-paris",
-    "genre": "Folk / Monde",
+    "genre": "Pop",
     "image_url": "https://cdn-images.dzcdn.net/images/artist/eb3231ea3ca901fbd90cf6e4f17a18f3/500x500-000000-80-0-0.jpg"
   },
   {
@@ -27082,6 +27058,18 @@
     "source": "alhambra-paris",
     "genre": "Rap / Hip-Hop",
     "image_url": "https://www.alhambra-paris.com/files/125/2612071901040.png"
+  },
+  {
+    "id": "280523b0f7ca513b",
+    "artist": "Crime",
+    "date": "2027-10-27T20:00:00",
+    "venue": "Casino de Paris",
+    "city": "Paris",
+    "price": null,
+    "url": "https://www.casinodeparis.fr/fr/Crime-Le-Polar-Musical-En-Spectacle-27-Octobre-Au-14-Novembre-2027-Billetterie-Paris",
+    "source": "casino-de-paris",
+    "genre": null,
+    "image_url": "https://cdn-images.dzcdn.net/images/artist/316534c8d89b529055ec80b1fe2a339e/500x500-000000-80-0-0.jpg"
   },
   {
     "id": "2f1a9bba7eea7e13",
@@ -27320,7 +27308,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Blaiz%20Fayah-22097",
     "source": "zenith-paris",
-    "genre": "Rap / Hip-Hop",
+    "genre": "Reggae / Dub",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/69fb0c704da9d314720541.jpg"
   },
   {
@@ -28176,6 +28164,18 @@
     "image_url": "https://content.arkeaarena.com/uploads/large_Site_Boussjpg_1e2048c468.jpg"
   },
   {
+    "id": "725c986f0efabde3",
+    "artist": "Disney en Concert",
+    "date": "2027-12-11T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Disney%20en%20Concert-21587",
+    "source": "zenith-paris",
+    "genre": "Pop",
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6ad24418f149f501463168.jpg"
+  },
+  {
     "id": "b55a92a7708283eb",
     "artist": "La Fève",
     "date": "2027-12-11T20:00:00",
@@ -28237,7 +28237,7 @@
   },
   {
     "id": "e604bda650680d6e",
-    "artist": "Chimene Badi",
+    "artist": "Chimène Badi",
     "date": "2027-12-17T20:00:00",
     "venue": "Casino de Paris",
     "city": "Paris",
@@ -28256,7 +28256,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Joan%20Daus%C3%A0-22630",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Pop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b05663518f33692147473.png"
   },
   {
@@ -28508,7 +28508,7 @@
     "price": null,
     "url": "https://le-zenith.com/shows/Fredz-22924",
     "source": "zenith-paris",
-    "genre": "Chanson",
+    "genre": "Rap / Hip-Hop",
     "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6b05c580eb859427749354.jpg"
   },
   {
@@ -28546,6 +28546,18 @@
     "source": "le-bikini",
     "genre": "Pop",
     "image_url": "https://cdn.sanity.io/images/rf3cqo3h/production/fe24dfee67ab5c5176f79a62955cafcf8d1133f3-1320x900.png"
+  },
+  {
+    "id": "2d8a89804cd4e684",
+    "artist": "Titanic le Ciné-Concert",
+    "date": "2028-04-16T20:00:00",
+    "venue": "Zénith Paris - La Villette",
+    "city": "Paris",
+    "price": null,
+    "url": "https://le-zenith.com/shows/Cin%C3%A9-Concert%20Titanic-22128",
+    "source": "zenith-paris",
+    "genre": "Folk / Monde",
+    "image_url": "https://le-zenith.com/media/cache/og_image/media/uploads/show-cover/6adb95130834f180818316.jpg"
   },
   {
     "id": "ea533ae49bf08d25",
